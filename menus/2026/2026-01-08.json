@@ -1,0 +1,533 @@
+{
+  "date": "2026-01-08",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Breakfast",
+      "categories": [
+        {
+          "name": "Breakfast Bakery",
+          "items": [
+            {
+              "dish_id": "60b7fd56a783",
+              "name": "Honeybun Cake"
+            }
+          ]
+        },
+        {
+          "name": "Soup n Co.",
+          "items": [
+            {
+              "dish_id": "fc3bb37d0f2e",
+              "name": "Hot Hearty Oatmeal"
+            },
+            {
+              "dish_id": "c9b01a0307a2",
+              "name": "Oatmeal Topping Bar"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "85400f2bd0e4",
+              "name": "Fresh Strawberries"
+            },
+            {
+              "dish_id": "7bf14d945820",
+              "name": "Fruit Cocktail"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "da083e11d7c6",
+              "name": "Mango"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "8cea52e9d78a",
+              "name": "Chicken Cordon Bleu w/ White Wine Sauce"
+            },
+            {
+              "dish_id": "6eb6d5afbc4d",
+              "name": "Chuckwagon Corn"
+            },
+            {
+              "dish_id": "0c7c152a68b3",
+              "name": "Ranch Mashed Potatoes"
+            },
+            {
+              "dish_id": "c290d9489064",
+              "name": "Seasoned Plant-based Fajita Mix"
+            },
+            {
+              "dish_id": "79323904dd0c",
+              "name": "Southwest Black Beans"
+            },
+            {
+              "dish_id": "bad9598dc2ad",
+              "name": "Steamed Vegetable Blend"
+            },
+            {
+              "dish_id": "d62e1dcef639",
+              "name": "Tostada Shell"
+            },
+            {
+              "dish_id": "84f7c3a273a2",
+              "name": "Zucchini & Tomato Gratin"
+            }
+          ]
+        },
+        {
+          "name": "JCL Deli Spot",
+          "items": [
+            {
+              "dish_id": "95bd79fbfb3f",
+              "name": "Italian Sub Sandwich"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "9e4d0386c587",
+              "name": "Fresh Tomato Slices"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "102d8879f9db",
+              "name": "Shredded Romaine"
+            },
+            {
+              "dish_id": "da47594ae6b7",
+              "name": "Spicy Curly Fries"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "a3661243e961",
+              "name": "Chopped Hard Boiled Egg"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "767c553e0023",
+              "name": "Shredded Cheddar Cheese"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            },
+            {
+              "dish_id": "d29df0f8a7cb",
+              "name": "Tuna"
+            }
+          ]
+        },
+        {
+          "name": "JCL Soup n. Co.",
+          "items": [
+            {
+              "dish_id": "97b14b72801a",
+              "name": "Beef Chili with Beans"
+            },
+            {
+              "dish_id": "ae4294cfb020",
+              "name": "Cornbread"
+            },
+            {
+              "dish_id": "821975c1d15e",
+              "name": "Whipped Margarine"
+            }
+          ]
+        },
+        {
+          "name": "JCL Fresh Fruit",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
+              "dish_id": "7bf14d945820",
+              "name": "Fruit Cocktail"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "da083e11d7c6",
+              "name": "Mango"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "f86e3b444894",
+              "name": "Rocky Road Rice Krispie Treats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "d06d57707273",
+              "name": "Beef Au Jus"
+            },
+            {
+              "dish_id": "0f2ce15e024c",
+              "name": "Beef Pot Roast w/ Vegetables"
+            },
+            {
+              "dish_id": "b91a84b79685",
+              "name": "Broccoli, Carrot & Cauliflower"
+            },
+            {
+              "dish_id": "853d3461369e",
+              "name": "Carrot Coins"
+            },
+            {
+              "dish_id": "601091575aa3",
+              "name": "Chipotle Marinated Portobello Mushrooms"
+            },
+            {
+              "dish_id": "db0431a14c99",
+              "name": "Fried Green Beans"
+            },
+            {
+              "dish_id": "c8fcabf53de1",
+              "name": "Roasted Rutabaga"
+            }
+          ]
+        },
+        {
+          "name": "JCL Deli Spot",
+          "items": [
+            {
+              "dish_id": "95bd79fbfb3f",
+              "name": "Italian Sub Sandwich"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "9e4d0386c587",
+              "name": "Fresh Tomato Slices"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "102d8879f9db",
+              "name": "Shredded Romaine"
+            },
+            {
+              "dish_id": "da47594ae6b7",
+              "name": "Spicy Curly Fries"
+            },
+            {
+              "dish_id": "e63db817d4a0",
+              "name": "Tater Tots"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "a3661243e961",
+              "name": "Chopped Hard Boiled Egg"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "767c553e0023",
+              "name": "Shredded Cheddar Cheese"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            },
+            {
+              "dish_id": "c5ffd4988ef6",
+              "name": "Tofu"
+            },
+            {
+              "dish_id": "d29df0f8a7cb",
+              "name": "Tuna"
+            }
+          ]
+        },
+        {
+          "name": "JCL Soup n. Co.",
+          "items": [
+            {
+              "dish_id": "97b14b72801a",
+              "name": "Beef Chili with Beans"
+            },
+            {
+              "dish_id": "ae4294cfb020",
+              "name": "Cornbread"
+            },
+            {
+              "dish_id": "821975c1d15e",
+              "name": "Whipped Margarine"
+            }
+          ]
+        },
+        {
+          "name": "JCL Fresh Fruit",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
+              "dish_id": "7bf14d945820",
+              "name": "Fruit Cocktail"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "da083e11d7c6",
+              "name": "Mango"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "cdbb0dfbc533",
+              "name": "Pineapple Upside-Down Cup Cake"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

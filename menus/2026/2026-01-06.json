@@ -1,0 +1,267 @@
+{
+  "date": "2026-01-06",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "4a79dfd42426",
+              "name": "Broccoli Spears"
+            },
+            {
+              "dish_id": "6f2a0d929f1d",
+              "name": "Lemon Chicken"
+            },
+            {
+              "dish_id": "3e9395588906",
+              "name": "Plant-based \"Fish\" Fillet"
+            },
+            {
+              "dish_id": "06cd65cf051a",
+              "name": "Roasted Cauliflower"
+            },
+            {
+              "dish_id": "c0ce2f9d75d7",
+              "name": "Spinach Feta Rice"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "0f741fab8006",
+              "name": "Steak Cut French Fries"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "50bd3c2b88e7",
+              "name": "Fresh Broccoli Floret"
+            },
+            {
+              "dish_id": "d258306a0aed",
+              "name": "Hidden Valley Ranch Dressing"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "883cbf6a672a",
+              "name": "Rice Krispie Treats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "e07b327c8f6b",
+              "name": "BBQ Grilled Seitan"
+            },
+            {
+              "dish_id": "09beb0ad77c3",
+              "name": "Pork Loin w/ Blueberry BBQ Sauce"
+            },
+            {
+              "dish_id": "bad9598dc2ad",
+              "name": "Steamed Vegetable Blend"
+            },
+            {
+              "dish_id": "7c1ee5fbfc7c",
+              "name": "Tarragon Carrots"
+            },
+            {
+              "dish_id": "ac331ca8bea0",
+              "name": "Tarragon Rice"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "0f741fab8006",
+              "name": "Steak Cut French Fries"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "50bd3c2b88e7",
+              "name": "Fresh Broccoli Floret"
+            },
+            {
+              "dish_id": "d258306a0aed",
+              "name": "Hidden Valley Ranch Dressing"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "36a5b61b73ee",
+              "name": "Marble Cake w/ Chocolate Icing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

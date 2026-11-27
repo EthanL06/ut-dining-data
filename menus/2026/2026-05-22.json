@@ -1,0 +1,280 @@
+{
+  "date": "2026-05-22",
+  "menus": [
+    {
+      "location": "Cypress Bend Cafe",
+      "location_id": "29708e40-624a-4ae2-b391-43855055a880",
+      "meal": "Breakfast",
+      "categories": [
+        {
+          "name": "Breakfast Entrees",
+          "items": [
+            {
+              "dish_id": "a530b1a971a4",
+              "name": "Bacon Egg & Cheese Sandwich"
+            },
+            {
+              "dish_id": "c3b04d63048f",
+              "name": "Bacon, Egg  & Cheese Burrito"
+            },
+            {
+              "dish_id": "5e1c971281f7",
+              "name": "Bacon, Egg & Cheese Breakfast Taco"
+            },
+            {
+              "dish_id": "009f0d145cc0",
+              "name": "Bean & Cheese Breakfast Taco"
+            },
+            {
+              "dish_id": "a6163aa18f8a",
+              "name": "Brisket, Egg & Cheese Burrito w/ Arbol Sauce"
+            },
+            {
+              "dish_id": "a56317d955ca",
+              "name": "Chorizo & Egg Breakfast Taco"
+            },
+            {
+              "dish_id": "6327a9773f5d",
+              "name": "Chorizo, Egg & Cheese Burrito"
+            },
+            {
+              "dish_id": "eb8d81b2e5ee",
+              "name": "Plant Based Sausage Breakfast Sandwich"
+            },
+            {
+              "dish_id": "23cbffe8ac59",
+              "name": "Plant Based Sausage Breakfast Burrito"
+            },
+            {
+              "dish_id": "d325e4e0b3a3",
+              "name": "Potato, Egg & Cheese Breakfast Taco"
+            }
+          ]
+        },
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "dish_id": "f5d335f805c4",
+              "name": "Chocolate Chip Brownie"
+            },
+            {
+              "dish_id": "a864b7fdfd33",
+              "name": "Chocolate Croissant"
+            },
+            {
+              "dish_id": "652349f65092",
+              "name": "Cinnamon Coffee Cake"
+            },
+            {
+              "dish_id": "40d26c0c3c16",
+              "name": "Fresh Butter Croissant"
+            },
+            {
+              "dish_id": "eae56c2fd87b",
+              "name": "Sausage Jalapeno Cheddar Kolache"
+            },
+            {
+              "dish_id": "2f6cc39f3699",
+              "name": "Sausage Kolache"
+            },
+            {
+              "dish_id": "ce195a18f4d9",
+              "name": "Spinach & Feta Bistro Pastry"
+            },
+            {
+              "dish_id": "b740a407914c",
+              "name": "Triple Chocolate Cookie"
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go Salads",
+          "items": [
+            {
+              "dish_id": "1a32aacccb2a",
+              "name": "Baja Bowl"
+            },
+            {
+              "dish_id": "80d0432a5ff3",
+              "name": "Cobb Salad"
+            },
+            {
+              "dish_id": "6c044857432e",
+              "name": "Grilled Chicken Caesar Salad"
+            },
+            {
+              "dish_id": "d4066b2a0dd9",
+              "name": "Strawberry Spinach Salad w/ Grilled Chicken"
+            }
+          ]
+        },
+        {
+          "name": "G&G Sandwiches",
+          "items": [
+            {
+              "dish_id": "792c36107f85",
+              "name": "Egg Salad Sandwich"
+            },
+            {
+              "dish_id": "0ab0edd5255c",
+              "name": "Lemon Chicken Shawarma Wrap"
+            },
+            {
+              "dish_id": "875ea00378f3",
+              "name": "Peanut Butter & Jelly Sandwich"
+            },
+            {
+              "dish_id": "f3b890070d51",
+              "name": "Turkey, Ham & Swiss Wedge Sandwich"
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go Snacks & Mega Boxes",
+          "items": [
+            {
+              "dish_id": "8a80133d8636",
+              "name": "Mango & Granola Vanilla Yogurt Parfait"
+            },
+            {
+              "dish_id": "90e7f80b1bcd",
+              "name": "Melon Fruit Cup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Cypress Bend Cafe",
+      "location_id": "29708e40-624a-4ae2-b391-43855055a880",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "Grill Entrees",
+          "items": [
+            {
+              "dish_id": "363e4ee3c6fb",
+              "name": "Beef Patty"
+            },
+            {
+              "dish_id": "470f03111f73",
+              "name": "Black Bean Burger"
+            },
+            {
+              "dish_id": "831ea65a5a3f",
+              "name": "Caprese Grilled Cheese Sandwich"
+            },
+            {
+              "dish_id": "66586317d098",
+              "name": "Chicken Parmesan Sandwich"
+            },
+            {
+              "dish_id": "a7e64f0c2fd7",
+              "name": "Grilled Chicken Tender Sandwich"
+            },
+            {
+              "dish_id": "52548fbd57d4",
+              "name": "Hamburger"
+            },
+            {
+              "dish_id": "28a7d6d32987",
+              "name": "Hot Italian Sandwich"
+            },
+            {
+              "dish_id": "6802d073f71c",
+              "name": "House-Made Chicken Tenders"
+            },
+            {
+              "dish_id": "02fd516391cb",
+              "name": "Nashville Hot Chicken Sandwich"
+            },
+            {
+              "dish_id": "26be026a6d5f",
+              "name": "Tater Tot Nachos w/ Beef Brisket"
+            },
+            {
+              "dish_id": "b1cbf038ff2c",
+              "name": "Turkey Burger"
+            },
+            {
+              "dish_id": "958367d5a8be",
+              "name": "Turkey Patty"
+            }
+          ]
+        },
+        {
+          "name": "Grill Sides",
+          "items": [
+            {
+              "dish_id": "d249eecbede2",
+              "name": "American Cheese Slices"
+            },
+            {
+              "dish_id": "54ef59871960",
+              "name": "Cheddar Cheese"
+            },
+            {
+              "dish_id": "10d5e9234c33",
+              "name": "Fried Jalapenos"
+            },
+            {
+              "dish_id": "eb9fb1607d8c",
+              "name": "Guacamole"
+            },
+            {
+              "dish_id": "79989bf37858",
+              "name": "Pepper Jack Cheese"
+            },
+            {
+              "dish_id": "6b71d526b71c",
+              "name": "Queso Blanco"
+            },
+            {
+              "dish_id": "3bc912813af1",
+              "name": "Sauteed Onions"
+            },
+            {
+              "dish_id": "53e58c0b2096",
+              "name": "Sweet Potato Fries"
+            },
+            {
+              "dish_id": "0e9349b9fed5",
+              "name": "Tater Tots"
+            },
+            {
+              "dish_id": "0bdfd2a90c26",
+              "name": "Waffle Fries"
+            }
+          ]
+        },
+        {
+          "name": "Lunch Special",
+          "items": [
+            {
+              "dish_id": "f17e7ec55658",
+              "name": "Buffalo Chicken Snack Wrap"
+            },
+            {
+              "dish_id": "2a2de429efe4",
+              "name": "Chicken Snack Wrap"
+            }
+          ]
+        },
+        {
+          "name": "Grill Specials",
+          "items": [
+            {
+              "dish_id": "4c16706a4b3a",
+              "name": "Barbeque Sauce"
+            },
+            {
+              "dish_id": "b98c4490e2a0",
+              "name": "Buffalo Sauce"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

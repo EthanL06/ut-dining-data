@@ -1,0 +1,954 @@
+{
+  "date": "2026-06-13",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Breakfast",
+      "categories": [
+        {
+          "name": "Breakfast Plant Based",
+          "items": [
+            {
+              "dish_id": "df46dde85841",
+              "name": "Breakfast Quinoa"
+            },
+            {
+              "dish_id": "ae486d5e76e0",
+              "name": "Lentil and Mushroom Ragu"
+            },
+            {
+              "dish_id": "1f3075a30413",
+              "name": "Plant-based Breakfast Patty"
+            },
+            {
+              "dish_id": "c8aeb9ad9cc8",
+              "name": "Roasted Italian Vegetables"
+            },
+            {
+              "dish_id": "e38963a20967",
+              "name": "Tofu Scramble"
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Bakery",
+          "items": [
+            {
+              "dish_id": "ff23c7a2ba2c",
+              "name": "Donut Holes"
+            },
+            {
+              "dish_id": "df0f75a35c80",
+              "name": "Vegan Blueberry Coffee Cake Muffin"
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Offerings",
+          "items": [
+            {
+              "dish_id": "3bda7783121c",
+              "name": "6\" Flour Tortilla"
+            },
+            {
+              "dish_id": "5a13d3bcd116",
+              "name": "Country Style Gravy"
+            },
+            {
+              "dish_id": "940e184dba70",
+              "name": "Hard Boiled Egg"
+            },
+            {
+              "dish_id": "c5a9bc68eb46",
+              "name": "Pancake Syrup"
+            },
+            {
+              "dish_id": "a7509df3e8d6",
+              "name": "Pancakes"
+            },
+            {
+              "dish_id": "b1cdd27de961",
+              "name": "Sausage Patty"
+            },
+            {
+              "dish_id": "81b4e7dfb8fa",
+              "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "932c0cf6437e",
+              "name": "Southern Buttermilk Biscuit"
+            },
+            {
+              "dish_id": "80ec7cb51ab4",
+              "name": "Sweet Potato Tater Tots"
+            }
+          ]
+        },
+        {
+          "name": "Soup n Co.",
+          "items": [
+            {
+              "dish_id": "fc3bb37d0f2e",
+              "name": "Hot Hearty Oatmeal"
+            },
+            {
+              "dish_id": "c9b01a0307a2",
+              "name": "Oatmeal Topping Bar"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "90ff3afbe323",
+              "name": "Blueberries"
+            },
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "d39573738a5d",
+              "name": "Sliced Peaches"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "dish_id": "a2c273b3c353",
+              "name": "Maple Syrup"
+            },
+            {
+              "dish_id": "d9f3d6036f9a",
+              "name": "Overnight Oats"
+            },
+            {
+              "dish_id": "a7509df3e8d6",
+              "name": "Pancakes"
+            },
+            {
+              "dish_id": "5a4bf66bb236",
+              "name": "Powdered Sugar"
+            },
+            {
+              "dish_id": "49bab65eda1d",
+              "name": "Sausage Link"
+            },
+            {
+              "dish_id": "32939f60d1ba",
+              "name": "Shredded Hash Browns"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "Soup n Co.",
+          "items": [
+            {
+              "dish_id": "00b5ca858ce0",
+              "name": "Hot and Sour Soup"
+            },
+            {
+              "dish_id": "6d9f5017fd85",
+              "name": "Italian Wedding Soup"
+            },
+            {
+              "dish_id": "93cf59f70a3f",
+              "name": "Sweet Yeast Roll"
+            }
+          ]
+        },
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "f0976e22d25e",
+              "name": "Black Beans"
+            },
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "3c3ed3a953f6",
+              "name": "Chopped Hard Boiled Eggs"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "ae27f45447ec",
+              "name": "Diced Ham"
+            },
+            {
+              "dish_id": "725d732ff3ce",
+              "name": "Fresh Spinach"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "767c553e0023",
+              "name": "Shredded Cheddar Cheese"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            },
+            {
+              "dish_id": "c5ffd4988ef6",
+              "name": "Tofu"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "90ff3afbe323",
+              "name": "Blueberries"
+            },
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "d39573738a5d",
+              "name": "Sliced Peaches"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "Pasta",
+          "items": [
+            {
+              "dish_id": "482c53704a8f",
+              "name": "Alfredo Sauce"
+            },
+            {
+              "dish_id": "23e33d5511a9",
+              "name": "Garlic Breadsticks"
+            },
+            {
+              "dish_id": "e24de531dea8",
+              "name": "Italian Sausage"
+            },
+            {
+              "dish_id": "f302a5f553eb",
+              "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "856968390dc4",
+              "name": "Rigatoni Pasta"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "dish_id": "557bf4d2ab46",
+              "name": "Assorted Cookies"
+            },
+            {
+              "dish_id": "7a8679541b6a",
+              "name": "Chocolate Cupcake"
+            }
+          ]
+        },
+        {
+          "name": "Comfort Table",
+          "items": [
+            {
+              "dish_id": "5a54170c74c6",
+              "name": "Cilantro Zucchini w/ Tomatoes"
+            },
+            {
+              "dish_id": "8069d60678ef",
+              "name": "Creamed Corn w/ Jalapeno"
+            },
+            {
+              "dish_id": "802ba2445220",
+              "name": "Dirty Rice"
+            },
+            {
+              "dish_id": "985a45d2fd1b",
+              "name": "Honey Ginger Roasted Brussels Sprouts"
+            },
+            {
+              "dish_id": "1d3b6eb9d4fe",
+              "name": "Smoked Beef & Pork Rope Sausage"
+            }
+          ]
+        },
+        {
+          "name": "Plant Point",
+          "items": [
+            {
+              "dish_id": "95d6aac6e4cf",
+              "name": "Beans de Charro"
+            },
+            {
+              "dish_id": "f53e94e764a3",
+              "name": "Black Bean Enchilada with Chili Sauce"
+            },
+            {
+              "dish_id": "f218f462a687",
+              "name": "Cabbage with Lime and Sambal"
+            },
+            {
+              "dish_id": "76db82c084ff",
+              "name": "Fideo Noodles"
+            },
+            {
+              "dish_id": "18594b888798",
+              "name": "Roasted Corn Kernels"
+            },
+            {
+              "dish_id": "3e0395a09d4d",
+              "name": "Vegan Quinoa Stuffed Bell Pepper"
+            }
+          ]
+        },
+        {
+          "name": "The Texas Grill",
+          "items": [
+            {
+              "dish_id": "d249eecbede2",
+              "name": "American Cheese Slices"
+            },
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "9e4d0386c587",
+              "name": "Fresh Tomato Slices"
+            },
+            {
+              "dish_id": "74f1f7853425",
+              "name": "Halal Grilled Chicken"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "102d8879f9db",
+              "name": "Shredded Romaine"
+            },
+            {
+              "dish_id": "525e1307a4a1",
+              "name": "Sliced Onion"
+            },
+            {
+              "dish_id": "c2dd92d64fcb",
+              "name": "Waffle Fries"
+            },
+            {
+              "dish_id": "7fca8b6e2df6",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "Pizza Station",
+          "items": [
+            {
+              "dish_id": "6d6fa3f87c8a",
+              "name": "Cheese Pizza"
+            },
+            {
+              "dish_id": "23e33d5511a9",
+              "name": "Garlic Breadsticks"
+            },
+            {
+              "dish_id": "7def621aa7c3",
+              "name": "Pepperoni Pizza"
+            },
+            {
+              "dish_id": "1a9721f619ab",
+              "name": "Plant-based \"Cheese\" Pizza"
+            },
+            {
+              "dish_id": "ad8a18b72354",
+              "name": "Veggie Pizza"
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "dish_id": "57f9b6fb6311",
+              "name": "6\" Corn Tortilla"
+            },
+            {
+              "dish_id": "2331af39640d",
+              "name": "Beef Picadillo"
+            },
+            {
+              "dish_id": "bc9ecee4282b",
+              "name": "Housemade Spanish Rice"
+            },
+            {
+              "dish_id": "098d78157587",
+              "name": "Pico de Gallo"
+            },
+            {
+              "dish_id": "53848896acfb",
+              "name": "Sauteed Peppers and Onions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "Soup n Co.",
+          "items": [
+            {
+              "dish_id": "00b5ca858ce0",
+              "name": "Hot and Sour Soup"
+            },
+            {
+              "dish_id": "6d9f5017fd85",
+              "name": "Italian Wedding Soup"
+            },
+            {
+              "dish_id": "93cf59f70a3f",
+              "name": "Sweet Yeast Roll"
+            }
+          ]
+        },
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "f0976e22d25e",
+              "name": "Black Beans"
+            },
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "3c3ed3a953f6",
+              "name": "Chopped Hard Boiled Eggs"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "ae27f45447ec",
+              "name": "Diced Ham"
+            },
+            {
+              "dish_id": "725d732ff3ce",
+              "name": "Fresh Spinach"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "767c553e0023",
+              "name": "Shredded Cheddar Cheese"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            },
+            {
+              "dish_id": "c5ffd4988ef6",
+              "name": "Tofu"
+            },
+            {
+              "dish_id": "bbf92dc1245c",
+              "name": "Tuna Salad"
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "90ff3afbe323",
+              "name": "Blueberries"
+            },
+            {
+              "dish_id": "03c86a88afda",
+              "name": "Cantaloupe"
+            },
+            {
+              "dish_id": "bce5248b1743",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "d39573738a5d",
+              "name": "Sliced Peaches"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "Pasta",
+          "items": [
+            {
+              "dish_id": "482c53704a8f",
+              "name": "Alfredo Sauce"
+            },
+            {
+              "dish_id": "23e33d5511a9",
+              "name": "Garlic Breadsticks"
+            },
+            {
+              "dish_id": "e24de531dea8",
+              "name": "Italian Sausage"
+            },
+            {
+              "dish_id": "f302a5f553eb",
+              "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "856968390dc4",
+              "name": "Rigatoni Pasta"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "dish_id": "d1593d6442fd",
+              "name": "Carrot Cake w/ Cream Cheese Icing"
+            },
+            {
+              "dish_id": "7a8679541b6a",
+              "name": "Chocolate Cupcake"
+            },
+            {
+              "dish_id": "9cb567f58180",
+              "name": "Pumpkin Pie"
+            }
+          ]
+        },
+        {
+          "name": "Action Station",
+          "items": [
+            {
+              "dish_id": "50b9e6a2b6b4",
+              "name": "Tater Tots"
+            }
+          ]
+        },
+        {
+          "name": "Comfort Table",
+          "items": [
+            {
+              "dish_id": "482c53704a8f",
+              "name": "Alfredo Sauce"
+            },
+            {
+              "dish_id": "4e8aee6959be",
+              "name": "Broccoli Cheese Stuffed Chicken"
+            },
+            {
+              "dish_id": "298177d7207d",
+              "name": "Caribbean Vegetables"
+            },
+            {
+              "dish_id": "1575a7613d24",
+              "name": "Deluxe Peas"
+            },
+            {
+              "dish_id": "0c09588d0054",
+              "name": "Roasted Greek Potatoes"
+            }
+          ]
+        },
+        {
+          "name": "Plant Point",
+          "items": [
+            {
+              "dish_id": "aaa0be7b0ee2",
+              "name": "Buttered Parsley New Potatoes"
+            },
+            {
+              "dish_id": "690e0b755846",
+              "name": "Cowboy Beans"
+            },
+            {
+              "dish_id": "fa283f8d2e46",
+              "name": "German Style Plant-based Bratwurst"
+            },
+            {
+              "dish_id": "0199a924c9db",
+              "name": "Plant-based BBQ Strips"
+            },
+            {
+              "dish_id": "4e1dad77f980",
+              "name": "Roasted Italian Broccoli"
+            },
+            {
+              "dish_id": "50100ad25e2e",
+              "name": "Sweet Potato Tater Tots"
+            }
+          ]
+        },
+        {
+          "name": "The Texas Grill",
+          "items": [
+            {
+              "dish_id": "d249eecbede2",
+              "name": "American Cheese Slices"
+            },
+            {
+              "dish_id": "8025dbbe43e4",
+              "name": "Black Bean Quinoa Veggie Patty"
+            },
+            {
+              "dish_id": "9e4d0386c587",
+              "name": "Fresh Tomato Slices"
+            },
+            {
+              "dish_id": "74f1f7853425",
+              "name": "Halal Grilled Chicken"
+            },
+            {
+              "dish_id": "7e95cf62ee00",
+              "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "102d8879f9db",
+              "name": "Shredded Romaine"
+            },
+            {
+              "dish_id": "525e1307a4a1",
+              "name": "Sliced Onion"
+            },
+            {
+              "dish_id": "c2dd92d64fcb",
+              "name": "Waffle Fries"
+            },
+            {
+              "dish_id": "7fca8b6e2df6",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "Pizza Station",
+          "items": [
+            {
+              "dish_id": "6d6fa3f87c8a",
+              "name": "Cheese Pizza"
+            },
+            {
+              "dish_id": "23e33d5511a9",
+              "name": "Garlic Breadsticks"
+            },
+            {
+              "dish_id": "7def621aa7c3",
+              "name": "Pepperoni Pizza"
+            },
+            {
+              "dish_id": "1a9721f619ab",
+              "name": "Plant-based \"Cheese\" Pizza"
+            },
+            {
+              "dish_id": "ad8a18b72354",
+              "name": "Veggie Pizza"
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "dish_id": "8bf7ac2f3f44",
+              "name": "Green Beans"
+            },
+            {
+              "dish_id": "700e4904ea5c",
+              "name": "Halal Carved Leg of Lamb"
+            },
+            {
+              "dish_id": "444e503622ea",
+              "name": "Mushroom Bordelaise Sauce"
+            },
+            {
+              "dish_id": "cc387872e350",
+              "name": "Oven Baked Root Vegetables"
+            },
+            {
+              "dish_id": "f6aa228d0c7c",
+              "name": "Purple Rice & Quinoa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Breakfast",
+      "categories": [
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "5e787e387199",
+              "name": "Raw Broccoli Florets"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+date,location,location_id,meal,category,dish_id,dish_name
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,43b5d3259f74,Bacon Egg & Cheese Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,8b656fd9168c,"Bacon, Egg  & Cheese Burrito"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,5e1c971281f7,"Bacon, Egg & Cheese Breakfast Taco"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,009f0d145cc0,Bean & Cheese Breakfast Taco
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,356d515855d7,"Brisket, Egg & Cheese Burrito w/ Arbol Sauce"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,a56317d955ca,Chorizo & Egg Breakfast Taco
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,6327a9773f5d,"Chorizo, Egg & Cheese Burrito"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,43dfbd803176,Ham Egg & Cheese Breakfast Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,eb8d81b2e5ee,Plant Based Sausage Breakfast Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,23cbffe8ac59,Plant Based Sausage Breakfast Burrito
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Breakfast Entrees,d325e4e0b3a3,"Potato, Egg & Cheese Breakfast Taco"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,8a77f78502c1,Chocolate Chip Brownie
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,a864b7fdfd33,Chocolate Croissant
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,4a92261be4d9,Cinnamon Coffee Cake
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,de01946c5750,Cinnamon Roll  Homemade
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,e302732a7a0d,Curved Butter Croissant
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,4e7444e86130,Ham and Cheese Croissant
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,3ebde369ddde,Lemon Bar
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,86c816b08629,Lemon Blueberry Scone
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,176c62d6be57,Peach Danish
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,eae56c2fd87b,Sausage Jalapeno Cheddar Kolache
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,2f6cc39f3699,Sausage Kolache
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,ce195a18f4d9,Spinach & Feta Bistro Pastry
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,6acda793f757,Strawberry Cream Cheese Danish
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Bakery,b740a407914c,Triple Chocolate Cookie
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Salads,7f6cfb47964a,Baja Bowl
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Salads,f50483a85676,Cobb Salad
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Salads,783b250c0941,Thai Noodle Salad
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,cec5822fbd10,Chicken Caesar Wrap
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,b08358771690,Egg Salad Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,fa7c754d1837,Italian Grinder Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,ed5e56ae2fa0,Lemon Chicken Shawarma Wrap
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,543c416cfa02,Peanut Butter & Jelly Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,d0a1ccfa7d91,Sesame Chop Wrap
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,059b96fd9d45,Turkey Club Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,G&G Sandwiches,e48ad09fae17,"Turkey, Ham & Swiss Wedge Sandwich"
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Snacks & Mega Boxes,86f51bba23f5,Carrot Cake Cup with Caramel Cream Filling
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Snacks & Mega Boxes,03d405c702d8,Greek Yogurt w/ Blueberry Compote & Granola
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Snacks & Mega Boxes,fc412040dceb,Melon Fruit Cup
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Breakfast,Grab & Go Snacks & Mega Boxes,cde332251ba6,Red Grape Cup
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,363e4ee3c6fb,Beef Patty
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,470f03111f73,Black Bean Burger
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,6f283c3a47ba,Caprese Grilled Cheese Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,66586317d098,Chicken Parmesan Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,a7e64f0c2fd7,Grilled Chicken Tender Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,52548fbd57d4,Hamburger
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,129e801864f9,Hot Italian Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,6802d073f71c,House-Made Chicken Tenders
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,02fd516391cb,Nashville Hot Chicken Sandwich
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,911d918291cc,Tater Tot Nachos w/ Beef Brisket
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,703e8f1e59d8,Turkey Burger
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Entrees,180df628acec,Turkey Patty
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,d249eecbede2,American Cheese Slices
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,54ef59871960,Cheddar Cheese
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,10d5e9234c33,Fried Jalapenos
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,74ea56479424,Guacamole
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,79989bf37858,Pepper Jack Cheese
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,6b71d526b71c,Queso Blanco
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,3bc912813af1,Sauteed Onions
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,53e58c0b2096,Sweet Potato Fries
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,0e9349b9fed5,Tater Tots
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Sides,c8cd122b7514,Waffle Fries
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Lunch Special,f17e7ec55658,Buffalo Chicken Snack Wrap
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Lunch Special,2a2de429efe4,Chicken Snack Wrap
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Specials,4c16706a4b3a,Barbeque Sauce
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Specials,b98c4490e2a0,Buffalo Sauce
+2025-09-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Grill Specials,7d5774e700ad,Made to Order Southwest Chicken Salad
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,1f3075a30413,Plant-based Breakfast Patty
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,e3d6d1ebb155,Roasted Italian Vegetables
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,a50969641d32,Cranberry Almond Coffee Cake
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,636cc9848077,Peach Coffee Cake Muffin
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,3bda7783121c,"6"" Flour Tortilla"
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,940e184dba70,Hard Boiled Egg
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,c5a9bc68eb46,Pancake Syrup
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,448300d9628d,Pancakes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,c069fd4dcd34,Peppered Cream Gravy
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,81b4e7dfb8fa,Scrambled Eggs
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,98973173eefb,Shredded Hash Browns
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,a22476c9dbfb,Sliced Breakfast Ham
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,932c0cf6437e,Southern Buttermilk Biscuit
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Soup n Co.,fc3bb37d0f2e,Hot Hearty Oatmeal
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Soup n Co.,c9b01a0307a2,Oatmeal Topping Bar
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,90ff3afbe323,Blueberries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,03c86a88afda,Cantaloupe
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,b3bd0f17c83b,Plain Greek Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,079dc4ba6a90,Sliced Canned Pears
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,007742510903,Breakfast Dragon Bowl
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,7373191b2696,Breakfast Topping Bar
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,d9f3d6036f9a,Overnight Oats
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,4e6bb67349e0,Baked Potato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,061b418baf94,Crispy Chopped Bacon
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,610bb87d9d70,Roasted Italian Broccoli
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,9d335601dcad,Sliced Green Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,cdd09e0e8eef,Sour Cream
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,07fadadb746a,Whipped Butter
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Soup n Co.,a4b1cf2e66c2,Cauliflower & Cheese Soup
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Soup n Co.,ae4294cfb020,Cornbread
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Soup n Co.,5415208b8e06,Mexican Beef Stew
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Soup n Co.,07fadadb746a,Whipped Butter
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,51139dcbf2ff,Black Beans
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,cb5408597cc4,Cherry Tomatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,33fd28825e0c,Chopped Romaine Lettuce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,753d597eccec,Coleslaw
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,ae27f45447ec,Diced Ham
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,10cabab9b615,Hard Boiled Eggs
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,0ad24b863e2c,Raw Broccoli Florets
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,7cba68057675,Shredded Carrots
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,e91b14452c2f,Sliced Red Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,01669be6a944,Tofu
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,90ff3afbe323,Blueberries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,03c86a88afda,Cantaloupe
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,387adb83ad92,Plain Greek Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,389d7df96b92,Sliced Canned Pears
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,716b4d172535,Vanilla Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Mezze,d3596777b013,Carrot Sticks
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,7290a2ffb07c,Alfredo Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,5edcb4578c3c,Breadstick
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,d17aa5327b4c,Marinara Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,856968390dc4,Rigatoni Pasta
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,3b59df844369,Turkey Meatballs
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,7156f47900ce,Carmel Cheesecake Bar
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,f1e31d610397,Chocolate Cupcake
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,d2a6f0360cf3,Oatmeal Raisin Cookies
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,331a19d3b4d5,Breaded Chicken Bites
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,d087329fb777,Buffalo Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,d6a63a4f45ad,Diced Tomato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,d258306a0aed,Hidden Valley Ranch Dressing
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,0c7c152a68b3,Ranch Mashed Potatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,bff77ae163b9,Carrots & Italian Green Bean Medley
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,d1180c86ce04,Lemon Baked Flounder
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,48ccf1f3608e,Okra & Tomatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,f41695cf05c9,Roasted Cauliflower
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,faa8215fb290,Spinach Feta Rice
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,0f2292de02aa,Baked Sesame Tofu
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,d721864f4a7c,Bean Sprouts
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,84070caeb8eb,Cilantro
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,764e484258aa,Lime Wedges
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,3f2633187a40,Pho Soup Broth
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,073e804ab9b4,Rice Stick Noodles
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,1cc766dd946d,Sliced Jalapeno Pepper
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,dd5ffcdda2f0,Sriracha Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,f15f9235880d,Thai Chicken
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,3bda7783121c,"6"" Flour Tortilla"
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,734ce86083c7,Chile Con Queso
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,ecac76616448,Chipotle Chicken Filling
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,81e17587b5db,Nacho Toppings
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,14c094d83edb,Refried Beans
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,e398344e92bf,Tortilla Chips
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,d62e1dcef639,Tostada Shell
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,93c72fdeab01,Basmati Rice
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,8b85f1db933a,Corn on the Cob
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,fbb8272af5c1,Dal Palak
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,e71894f9bcc9,Gobi Aloo (Cauliflower & Potatoes)
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,73f1d6e26f5d,Mushroom and Vegetable Tikka Masala
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,aea6527e5fee,Tofu Vegetable Curry
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,d249eecbede2,American Cheese Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,ac3f6605d8b2,California Veggie Patty
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,56f062828626,Hamburger Patty
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,72a27b79cde0,Italian Roasted Chicken Breast
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,102d8879f9db,Shredded Romaine
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,525e1307a4a1,Sliced Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,b18c8c583617,Waffle Fries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,dd668da93ced,White Hamburger Bun
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,5edcb4578c3c,Breadstick
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,a2625363a3e7,Buffalo Chicken Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,27aabb2a4e76,Cheese Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,1788b95e9c06,Chicken & Spinach Penne Alfredo
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,91aeb02fa9e6,Pepperoni Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,5795eb993b02,"Plant-based ""Cheese"" Pizza"
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,239a8a1b9943,Veggie Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,e2a77e3b25d4,Baked Sweet Potato Fries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,60111e238440,Black Bean Burger
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,455c82884fd4,Crispy Bacon
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,1aaf0ebb787a,Hamburger
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,ed8af2f64464,Jerk Chicken
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,7c697ece391b,Kosher Dill Pickle Spear
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,a7f4c3a818b1,Sauteed Mushrooms
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,5a07d2bdd8f8,Sauteed Onions
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,453773cff2a3,Shredded Lettuce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,0d3e0c91f5da,Tomato Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,4e6bb67349e0,Baked Potato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,061b418baf94,Crispy Chopped Bacon
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,610bb87d9d70,Roasted Italian Broccoli
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,9d335601dcad,Sliced Green Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,cdd09e0e8eef,Sour Cream
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,07fadadb746a,Whipped Butter
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Soup n Co.,a4b1cf2e66c2,Cauliflower & Cheese Soup
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Soup n Co.,ae4294cfb020,Cornbread
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Soup n Co.,5415208b8e06,Mexican Beef Stew
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Soup n Co.,07fadadb746a,Whipped Butter
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,51139dcbf2ff,Black Beans
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,cb5408597cc4,Cherry Tomatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,33fd28825e0c,Chopped Romaine Lettuce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,753d597eccec,Coleslaw
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,ae27f45447ec,Diced Ham
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,10cabab9b615,Hard Boiled Eggs
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,0ad24b863e2c,Raw Broccoli Florets
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,7cba68057675,Shredded Carrots
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,e91b14452c2f,Sliced Red Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,01669be6a944,Tofu
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,90ff3afbe323,Blueberries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,03c86a88afda,Cantaloupe
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,387adb83ad92,Plain Greek Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,389d7df96b92,Sliced Canned Pears
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,716b4d172535,Vanilla Yogurt
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Mezze,d3596777b013,Carrot Sticks
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,7290a2ffb07c,Alfredo Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,5edcb4578c3c,Breadstick
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,d17aa5327b4c,Marinara Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,856968390dc4,Rigatoni Pasta
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,3b59df844369,Turkey Meatballs
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,57a8f97f81b9,Black Forest Brownies
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,479da22d52e0,Blueberry Cookie Bar
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,7156f47900ce,Carmel Cheesecake Bar
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,82e85ec5de04,Cherry Cobbler
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,daedbf5e6b69,Strawberry Shortcake Parfait
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,331a19d3b4d5,Breaded Chicken Bites
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,d087329fb777,Buffalo Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,d6a63a4f45ad,Diced Tomato
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,d258306a0aed,Hidden Valley Ranch Dressing
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,0c7c152a68b3,Ranch Mashed Potatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,abf85a30631b,California Mixed Vegetables
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,098beea95087,Honey Glazed Baby Carrots
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,8bdde39ac20f,Oven Browned Potatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,99ddb9092498,Roasted Brussels Sprouts
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,d65dac5baa75,Turkey Pot Pie
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,0f2292de02aa,Baked Sesame Tofu
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,d721864f4a7c,Bean Sprouts
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,84070caeb8eb,Cilantro
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,764e484258aa,Lime Wedges
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,3f2633187a40,Pho Soup Broth
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,66ce5901ec36,Rice Stick Noodles
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,1cc766dd946d,Sliced Jalapeno Pepper
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,dd5ffcdda2f0,Sriracha Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,f15f9235880d,Thai Chicken
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,3bda7783121c,"6"" Flour Tortilla"
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,734ce86083c7,Chile Con Queso
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,ecac76616448,Chipotle Chicken Filling
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,81e17587b5db,Nacho Toppings
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,14c094d83edb,Refried Beans
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,e398344e92bf,Tortilla Chips
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,d62e1dcef639,Tostada Shell
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,93c72fdeab01,Basmati Rice
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,b838730b29ec,Garlic Edamame
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,beda9538f7d9,Orange Lentil Tempeh and Vegetables
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,84d6aac76a15,Sesame Ginger Salad Dressing
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,b7ddf66ee42c,Teriyaki Plant-based Stir Fry
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,32ab84b1111c,Vegetable & Pineapple Stir-Fry
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,c24d60a330ff,Vegetable Spring Rolls
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,d249eecbede2,American Cheese Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,ac3f6605d8b2,California Veggie Patty
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,56f062828626,Hamburger Patty
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,72a27b79cde0,Italian Roasted Chicken Breast
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,102d8879f9db,Shredded Romaine
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,525e1307a4a1,Sliced Onion
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,b18c8c583617,Waffle Fries
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,dd668da93ced,White Hamburger Bun
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,5edcb4578c3c,Breadstick
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,a2625363a3e7,Buffalo Chicken Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,27aabb2a4e76,Cheese Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,1788b95e9c06,Chicken & Spinach Penne Alfredo
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,91aeb02fa9e6,Pepperoni Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,5795eb993b02,"Plant-based ""Cheese"" Pizza"
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pizza Station,239a8a1b9943,Veggie Pizza
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,e70e96be04e7,Cranberry Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,0b6cb4af2fcf,Honey Mashed Sweet Potatoes
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,ed8af2f64464,Jerk Chicken
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,444e503622ea,Mushroom Bordelaise Sauce
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,c0de45600646,Oven Roasted Butternut Squash Wedges
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,99ddb9092498,Roasted Brussels Sprouts
+2025-09-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,FAST Line,b32fd864b4db,Roasted Turkey Breast
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,c5a9bc68eb46,Pancake Syrup
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,6edc905771df,Pancakes
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,c069fd4dcd34,Peppered Cream Gravy
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,1f3075a30413,Plant-based Breakfast Patty
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,81b4e7dfb8fa,Scrambled Eggs
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,98973173eefb,Shredded Hash Browns
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,a22476c9dbfb,Sliced Breakfast Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Breakfast All Day,932c0cf6437e,Southern Buttermilk Biscuit
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,8191615610fa,Asian Stir Fry Veg Mix
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,f8a3feb80c6b,Brown Rice
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,2030533d51c9,Chicken Dumpling
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,0889f07d3bc3,Orange Tofu and Vegetables
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,9e22b258291c,Shrimp Pancit
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,e5c9504ede3c,Steamed White Rice
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,82ff54e381bc,Szechuan Sauce
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,1f0219d9e95b,Udon Noodles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,149198180f6c,Continental Zucchini
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,1575a7613d24,Deluxe Peas
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,6c613e57a7dc,Garlic & Herb Roasted Pork Chop
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,2fe513719bc8,Garlic Roasted New Potatoes
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,be40b8a7f7ed,Sauteed Cabbage w/ Bacon
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,f7d5872b6f5d,Celery Sticks
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,f69d4a4c5849,House Pickled Red Onions
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,2fe5e167a4aa,Kalamata Olive Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,c59bd308f024,"12"" Flour Tortilla"
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,7526d1057c31,"12"" Tomato Tortilla"
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,d249eecbede2,American Cheese Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,359775280f75,Chicken Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,57e974ec4804,Chickpea & Grape Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,743811b83e57,Deli Sliced Roast Turkey Breast
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,c089c09eb635,Egg-free Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,20014c01123b,Fresh Tomato Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,5560114d753f,Guacamole
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,819c6fa2c3cb,Honey Wheat Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,fe182ffd6ba7,Housemade Hummus
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,0495685a3160,Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,bfc893e43abd,Mustard
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,102d8879f9db,Shredded Romaine
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,f27274ba9c8c,Sliced Pickles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,a5aa770fee31,Sliced Provolone Cheese
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,e91b14452c2f,Sliced Red Onion
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,30bf89fa55e9,Sriracha Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,43df2488af05,Thinly Sliced Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Deli Spot,316cf5908a63,White Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,d249eecbede2,American Cheese Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,09f0ce08dae0,Hamburger Slider
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,d5f57ff28e07,Potato Slider Bun
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,3bc912813af1,Sauteed Onions
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,3fd46de7bc41,Seasoned French Fries
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,102d8879f9db,Shredded Romaine
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Grill,f27274ba9c8c,Sliced Pickles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,1d79f5dff792,Banana
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,eb4d04e2d982,Black Beans
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,90ff3afbe323,Blueberries
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,03c86a88afda,Cantaloupe
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,d3596777b013,Carrot Sticks
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,ae27f45447ec,Diced Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,adce70e127e5,Fresh Orange
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,10cabab9b615,Hard Boiled Eggs
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,387adb83ad92,Plain Greek Yogurt
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,389d7df96b92,Sliced Canned Pears
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,01669be6a944,Tofu
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Salad Bar,716b4d172535,Vanilla Yogurt
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Soup n. Co.,a4b1cf2e66c2,Cauliflower & Cheese Soup
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Soup n. Co.,ae4294cfb020,Cornbread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Soup n. Co.,5415208b8e06,Mexican Beef Stew
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Soup n. Co.,07fadadb746a,Whipped Butter
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Dessert,7156f47900ce,Carmel Cheesecake Bar
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Dessert,f1e31d610397,Chocolate Cupcake
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Dessert,d2a6f0360cf3,Oatmeal Raisin Cookies
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,c5a9bc68eb46,Pancake Syrup
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,6edc905771df,Pancakes
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,c069fd4dcd34,Peppered Cream Gravy
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,1f3075a30413,Plant-based Breakfast Patty
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,81b4e7dfb8fa,Scrambled Eggs
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,98973173eefb,Shredded Hash Browns
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,a22476c9dbfb,Sliced Breakfast Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Breakfast All Day,932c0cf6437e,Southern Buttermilk Biscuit
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,8191615610fa,Asian Stir Fry Veg Mix
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,f8a3feb80c6b,Brown Rice
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,2030533d51c9,Chicken Dumpling
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,0889f07d3bc3,Orange Tofu and Vegetables
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,9e22b258291c,Shrimp Pancit
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,e5c9504ede3c,Steamed White Rice
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,82ff54e381bc,Szechuan Sauce
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Wok,1f0219d9e95b,Udon Noodles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Comfort Table,d06d57707273,Beef Au Jus
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Comfort Table,e1694f42ecb0,Collard Greens w/ Bacon
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Comfort Table,098beea95087,Honey Glazed Baby Carrots
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Comfort Table,8bdde39ac20f,Oven Browned Potatoes
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Comfort Table,c2bb81f30639,Smoked Beef Brisket
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,f7d5872b6f5d,Celery Sticks
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,f69d4a4c5849,House Pickled Red Onions
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,2fe5e167a4aa,Kalamata Olive Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,c59bd308f024,"12"" Flour Tortilla"
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,7526d1057c31,"12"" Tomato Tortilla"
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,d249eecbede2,American Cheese Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,359775280f75,Chicken Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,57e974ec4804,Chickpea & Grape Salad
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,743811b83e57,Deli Sliced Roast Turkey Breast
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,c089c09eb635,Egg-free Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,20014c01123b,Fresh Tomato Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,5560114d753f,Guacamole
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,819c6fa2c3cb,Honey Wheat Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,fe182ffd6ba7,Housemade Hummus
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,0495685a3160,Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,bfc893e43abd,Mustard
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,102d8879f9db,Shredded Romaine
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,f27274ba9c8c,Sliced Pickles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,a5aa770fee31,Sliced Provolone Cheese
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,e91b14452c2f,Sliced Red Onion
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,30bf89fa55e9,Sriracha Mayonnaise
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,43df2488af05,Thinly Sliced Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Deli Spot,316cf5908a63,White Bread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,d249eecbede2,American Cheese Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,09f0ce08dae0,Hamburger Slider
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,d5f57ff28e07,Potato Slider Bun
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,3bc912813af1,Sauteed Onions
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,3fd46de7bc41,Seasoned French Fries
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,102d8879f9db,Shredded Romaine
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Grill,f27274ba9c8c,Sliced Pickles
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,1d79f5dff792,Banana
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,eb4d04e2d982,Black Beans
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,90ff3afbe323,Blueberries
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,03c86a88afda,Cantaloupe
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,d3596777b013,Carrot Sticks
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,ae27f45447ec,Diced Ham
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,adce70e127e5,Fresh Orange
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,10cabab9b615,Hard Boiled Eggs
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,387adb83ad92,Plain Greek Yogurt
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,389d7df96b92,Sliced Canned Pears
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,01669be6a944,Tofu
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,716b4d172535,Vanilla Yogurt
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Soup n. Co.,a4b1cf2e66c2,Cauliflower & Cheese Soup
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Soup n. Co.,ae4294cfb020,Cornbread
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Soup n. Co.,5415208b8e06,Mexican Beef Stew
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Soup n. Co.,07fadadb746a,Whipped Butter
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Dessert,57a8f97f81b9,Black Forest Brownies
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Dessert,479da22d52e0,Blueberry Cookie Bar
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Dessert,7156f47900ce,Carmel Cheesecake Bar
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Dessert,82e85ec5de04,Cherry Cobbler
+2025-09-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Dessert,daedbf5e6b69,Strawberry Shortcake Parfait
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,f04c24ef9e19,Artichoke Hearts
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,30ba9df037aa,Beef Crumbles
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,043080312952,Chicken Breast Strip
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,c7eaab734d62,Diced Bacon
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,b2e5a61f7a0b,Feta Cheese
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,2079b79ea000,Five Cheese Blend
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,cc75ec802384,Gouda Cheese
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,08aa41dbedca,Housemade Sriracha Chicken
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,22c392fb9876,Italian Pork Sausage
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,ed65c1f9edbb,Pepperoni Slices
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,1d570c817b8b,Pineapple Tidbits
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,00b7b71b6f15,Plant Based Chorizo Crumbles
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,f9febb41528a,Plant-based Mozzarella Cheese
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Toppings,5a580bbb2387,Sliced Ripe Olives
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Crusts,16298ec46100,"Pizza Crust 10"""
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Crusts,52582300bdc4,"Pizza Crust 16"""
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Sauces,155f5fd82f7d,Alfredo Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Sauces,5af95c3e3b14,BBQ Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Sauces,80bdacecf287,Chipotle Pesto Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Pizza Sauces,8471ce8932f8,Tomato Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Finishing Sauces,6890c23d903d,Garlic Parmasan Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Finishing Sauces,f500aeb74517,Red Hot Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Finishing Sauces,1f264761c970,Sriracha Ranch
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,a623e887f112,Cheesy Breadsticks
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,0c93f19cb118,Chicken Five Cheese  Alfredo Pasta
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,3ac82ee84c50,Garlic Cheese Bread
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,1bd7f56bb97b,Italian Meatball Sub Sandwich
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,7264473bf82e,Jesta Wings - 10 Pieces
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,28addc333adc,Jesta Wings - 6 Pieces
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,02c72e017975,Pasta & Spicy Marinara Sauce
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Sides,5033f48678aa,Pasta Meatball Marinara
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Jesta Specials,f9f040757590,"Cheese Pizza 16"""
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Jesta Specials,7b0fb779107d,Cheese Pizza
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Jesta Specials,aca5db65832a,"Meat Lovers Pizza 10"""
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Jesta Specials,1c92b3c143a7,"Pepperoni Pizza 16"""
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Jesta Specials,5f1ec9774392,Pepperoni Pizza
+2025-09-03,Jesta' Pizza,640f2995-7a36-44e0-9962-2114596470f8,Lunch,Desserts,e1cec6f3e637,Cinnamon Breadsticks
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,COLD GRAB & GO,86f51bba23f5,Carrot Cake Cup with Caramel Cream Filling
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,COLD GRAB & GO,03d405c702d8,Greek Yogurt w/ Blueberry Compote & Granola
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,COLD GRAB & GO,fc412040dceb,Melon Fruit Cup
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,COLD GRAB & GO,cde332251ba6,Red Grape Cup
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: SALADS,7f6cfb47964a,Baja Bowl
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: SALADS,f50483a85676,Cobb Salad
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: SALADS,783b250c0941,Thai Noodle Salad
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,cec5822fbd10,Chicken Caesar Wrap
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,b08358771690,Egg Salad Sandwich
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,fa7c754d1837,Italian Grinder Sandwich
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,ed5e56ae2fa0,Lemon Chicken Shawarma Wrap
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,543c416cfa02,Peanut Butter & Jelly Sandwich
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,d0a1ccfa7d91,Sesame Chop Wrap
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,059b96fd9d45,Turkey Club Sandwich
+2025-09-03,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: WRAPS & SANDWICHES,e48ad09fae17,"Turkey, Ham & Swiss Wedge Sandwich"
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Plant Based,7cea29ba90a0,Chipotle Meatless Chorizo with Fajita Vegetables
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Plant Based,c012e187c104,Roasted Broccolini
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Plant Based,db909418d1cb,Roasted Maple Sweet Potatoes
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Plant Based,603d70a43e92,Texas Brown Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Plant Based,a91574e2c9f3,Vegan Chilaquiles
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Soup n Co.,fc3bb37d0f2e,Hot Hearty Oatmeal
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Soup n Co.,c9b01a0307a2,Oatmeal Topping Bar
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,88c4bc1290f4,Blueberries
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,7012c9f9103b,Cantaloupe
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,e7cd69c1ae27,Fresh Cubed Pineapple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,b3bd0f17c83b,Plain Greek Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,079dc4ba6a90,Sliced Canned Pears
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Desserts,d32aa616be81,Blueberry Coffee Cake Muffin
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Desserts,1fee7e9db6be,Pear Coffee Cake Muffin
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,940e184dba70,Hard Boiled Egg
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,c5a9bc68eb46,Pancake Syrup
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,448300d9628d,Pancakes
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,c069fd4dcd34,Peppered Cream Gravy
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,1f3075a30413,Plant-based Breakfast Patty
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,26fd928ce5dd,Scrambled Eggs
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,98973173eefb,Shredded Hash Browns
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,a22476c9dbfb,Sliced Breakfast Ham
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Offerings,932c0cf6437e,Southern Buttermilk Biscuit
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Action Station,5be7d7753531,Made to Order Stuffed Omelet
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,1c4b56238e98,Brown Sugar Baked Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,7eb9c51913e0,Fried Plantains
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,648d1f907e95,Ginger Garlic Jasmine Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,fce41db52450,Mediterranean Lemon Chicken
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,ad0d23c36f27,Oak Smoked Kalua Pork
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,3c5769117960,Pineapple BBQ Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,610bb87d9d70,Roasted Italian Broccoli
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,d1a622b38ac3,BBQ Grilled Tofu
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,e029dc4e2a08,Rice Stuffed Bell Pepper
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,18594b888798,Roasted Corn Kernels
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,b2d614cfd4e7,Rosemary Wild Rice Pilaf
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,d9445a4eba3c,Sesame Broccoli
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,2750145c36a6,Zesty Garlic & Herb Potatoes
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,d249eecbede2,American Cheese Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,ac3f6605d8b2,California Veggie Patty
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,56f062828626,Hamburger Patty
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,72a27b79cde0,Italian Roasted Chicken Breast
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,102d8879f9db,Shredded Romaine
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,525e1307a4a1,Sliced Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,b18c8c583617,Waffle Fries
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,dd668da93ced,White Hamburger Bun
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,68f38335da83,Cajun Garden Gumbo
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,af67257f0714,Dinner Roll
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,30900ba14633,Steak and Potato Soup
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,07fadadb746a,Whipped Butter
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,51139dcbf2ff,Black Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,cb5408597cc4,Cherry Tomatoes
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,a3661243e961,Chopped Hard Boiled Egg
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,33fd28825e0c,Chopped Romaine Lettuce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,753d597eccec,Coleslaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,ae27f45447ec,Diced Ham
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,0ad24b863e2c,Raw Broccoli Florets
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,7cba68057675,Shredded Carrots
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,e91b14452c2f,Sliced Red Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,2ab84dd2ae63,Tofu
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,90ff3afbe323,Blueberries
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,03c86a88afda,Cantaloupe
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,b3bd0f17c83b,Plain Greek Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,079dc4ba6a90,Sliced Canned Pears
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,b3a02e3ede10,Blueberry Cheesecake Pie
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,bc54b8633a76,Chocolate Chip Cookie
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,1c5c064b2fe5,Peach Crisp
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,d3596777b013,Carrot Sticks
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,8fda2a282cc8,Asian Cabbage Slaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,52eeba4c58c2,Fresh Asian Basil
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,4c32f552b732,Fried Brussels Sprouts
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,764e484258aa,Lime Wedges
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,0c1b7c6f4a42,Mint
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,84d6aac76a15,Sesame Ginger Salad Dressing
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Green Assembling,3061c37c9b1e,Steamed Jasmine Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,322b78a616c6,Cheese Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,253b2c3a9319,Philly Steak Meat Filling
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,d2ac17605b5b,Sauteed Mushrooms
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,3bc912813af1,Sauteed Onions
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,ef4e7d1999a4,Sauteed Red & Green Peppers
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,5d03d76c7a8b,Steak Bun
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,98f005b4cdb1,BBQ Baked Lentils
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,763f1513d51f,Baja Cole Slaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1c4b56238e98,Brown Sugar Baked Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,01557cd01942,Cornbread Crumbles
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,28b0d3f534d0,Jalapeno Corn
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,3591bfaf3e70,Jalapeno Pepper
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,ce10ec4cd07b,Seasoned Pulled Pork
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,5d6c50895cdb,Shredded Monterey Jack Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,94d3611bdfbd,Texas Brown Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,4e6bb67349e0,Baked Potato
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,498b69f9166f,Beef Chili w/out Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,9d335601dcad,Sliced Green Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,33bb869a683f,Sour Cream
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,07fadadb746a,Whipped Butter
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,c59bd308f024,"12"" Flour Tortilla"
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,d249eecbede2,American Cheese Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,359775280f75,Chicken Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,57e974ec4804,Chickpea & Grape Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,3bef91240ac9,Deli Sliced Roast Turkey Breast
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,c089c09eb635,Egg-free Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,20014c01123b,Fresh Tomato Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,5560114d753f,Guacamole
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,819c6fa2c3cb,Honey Wheat Bread
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,fe182ffd6ba7,Housemade Hummus
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,0495685a3160,Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,bfc893e43abd,Mustard
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,102d8879f9db,Shredded Romaine
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,a5aa770fee31,Sliced Provolone Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,e91b14452c2f,Sliced Red Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,30bf89fa55e9,Sriracha Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,43df2488af05,Thinly Sliced Ham
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Deli Spot,316cf5908a63,White Bread
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,27aabb2a4e76,Cheese Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,ff0e678fdb98,Mushroom  Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,91aeb02fa9e6,Pepperoni Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,5795eb993b02,"Plant-based ""Cheese"" Pizza"
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,33c7f7d60af8,Rigatoni Marinara
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,239a8a1b9943,Veggie Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,e49a993d8727,Alfredo Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,5edcb4578c3c,Breadstick
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,326cb628c3d4,Marinara Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,856968390dc4,Rigatoni Pasta
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,3b59df844369,Turkey Meatballs
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,fcda3e674987,Garlic Texas Toast
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,c7e8a76e370f,Green Beans w/ Tomatoes & Mushrooms
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,1f6597a1d218,Italian Sausage
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,326cb628c3d4,Marinara Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,fce41db52450,Mediterranean Lemon Chicken
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,90f86abc0d37,Orzo Pasta
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,e3d6d1ebb155,Roasted Italian Vegetables
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,648d1f907e95,Ginger Garlic Jasmine Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,e0edf31eff43,Miso Eggplant Steaks
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,5c9440f022c0,Mixed Vegetables
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,9b4ab5002483,Steamed Edamame
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,0030af32765e,Teriyaki Lentil Tempeh w/ Vegetables
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,c24d60a330ff,Vegetable Spring Rolls
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,d249eecbede2,American Cheese Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,ac3f6605d8b2,California Veggie Patty
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,20014c01123b,Fresh Tomato Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,56f062828626,Hamburger Patty
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,72a27b79cde0,Italian Roasted Chicken Breast
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,102d8879f9db,Shredded Romaine
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,525e1307a4a1,Sliced Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,b18c8c583617,Waffle Fries
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,dd668da93ced,White Hamburger Bun
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,68f38335da83,Cajun Garden Gumbo
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,af67257f0714,Dinner Roll
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,30900ba14633,Steak and Potato Soup
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,07fadadb746a,Whipped Butter
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,9cb92c4fff8d,Acadian Lettuce Blend
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,51139dcbf2ff,Black Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,cb5408597cc4,Cherry Tomatoes
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,a3661243e961,Chopped Hard Boiled Egg
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,33fd28825e0c,Chopped Romaine Lettuce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,753d597eccec,Coleslaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,f3b7a56cbf8b,Cucumber Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,ae27f45447ec,Diced Ham
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,0ad24b863e2c,Raw Broccoli Florets
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,7cba68057675,Shredded Carrots
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,fd791851b540,Shredded Mozzarella Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,e91b14452c2f,Sliced Red Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,2ab84dd2ae63,Tofu
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,1d79f5dff792,Banana
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,90ff3afbe323,Blueberries
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,03c86a88afda,Cantaloupe
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,adce70e127e5,Fresh Orange
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,a55e8e0f4ce8,Gala Apple
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,b3bd0f17c83b,Plain Greek Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,079dc4ba6a90,Sliced Canned Pears
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,b3a02e3ede10,Blueberry Cheesecake Pie
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,d3e2a2b13d92,Mango Tapioca Pudding
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,16d61d287478,Peach Cobbler
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,1c5c064b2fe5,Peach Crisp
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,66c4c1d2d437,Black Bean Hummus
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,d3596777b013,Carrot Sticks
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,3c1b9eb141c6,Tabouli Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,20417fbb58b9,Teardrop Flat Bread
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,8fda2a282cc8,Asian Cabbage Slaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,52eeba4c58c2,Fresh Asian Basil
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,4c32f552b732,Fried Brussels Sprouts
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,764e484258aa,Lime Wedges
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,0c1b7c6f4a42,Mint
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,84d6aac76a15,Sesame Ginger Salad Dressing
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Green Assembling,3061c37c9b1e,Steamed Jasmine Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,23913282216b,Cheese Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,72c46f27cc65,Philly Steak Meat Filling
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,d2ac17605b5b,Sauteed Mushrooms
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,3c5dd0a82b27,Sauteed Onions
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,ef4e7d1999a4,Sauteed Red & Green Peppers
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,5d03d76c7a8b,Steak Bun
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,98f005b4cdb1,BBQ Baked Lentils
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,763f1513d51f,Baja Cole Slaw
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,1c4b56238e98,Brown Sugar Baked Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,01557cd01942,Cornbread Crumbles
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,3979d35e8d59,Jalapeno Corn
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,3591bfaf3e70,Jalapeno Pepper
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,ce10ec4cd07b,Seasoned Pulled Pork
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,5d6c50895cdb,Shredded Monterey Jack Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,94d3611bdfbd,Texas Brown Rice
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,4e6bb67349e0,Baked Potato
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,498b69f9166f,Beef Chili w/out Beans
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,767c553e0023,Shredded Cheddar Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,9d335601dcad,Sliced Green Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,33bb869a683f,Sour Cream
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,07fadadb746a,Whipped Butter
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,c59bd308f024,"12"" Flour Tortilla"
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,d249eecbede2,American Cheese Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,359775280f75,Chicken Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,57e974ec4804,Chickpea & Grape Salad
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,3bef91240ac9,Deli Sliced Roast Turkey Breast
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,c089c09eb635,Egg-free Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,20014c01123b,Fresh Tomato Slices
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,5560114d753f,Guacamole
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,819c6fa2c3cb,Honey Wheat Bread
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,fe182ffd6ba7,Housemade Hummus
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,0495685a3160,Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,bfc893e43abd,Mustard
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,78b0b013695c,Potato Chip w/Trail Dust Seasoning
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,102d8879f9db,Shredded Romaine
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,a5aa770fee31,Sliced Provolone Cheese
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,e91b14452c2f,Sliced Red Onion
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,30bf89fa55e9,Sriracha Mayonnaise
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Deli Spot,c18adf89e185,Thinly Sliced Ham
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,27aabb2a4e76,Cheese Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,ff0e678fdb98,Mushroom  Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,91aeb02fa9e6,Pepperoni Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,5795eb993b02,"Plant-based ""Cheese"" Pizza"
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,33c7f7d60af8,Rigatoni Marinara
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pizza,239a8a1b9943,Veggie Pizza
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pasta,7290a2ffb07c,Alfredo Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pasta,5edcb4578c3c,Breadstick
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pasta,326cb628c3d4,Marinara Sauce
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pasta,856968390dc4,Rigatoni Pasta
+2025-09-03,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Pasta,3b59df844369,Turkey Meatballs
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,4a619bf7acda,"Bacon, Egg & Cheese Biscuit"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,5e1c971281f7,"Bacon, Egg & Cheese Breakfast Taco"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,a56317d955ca,Chorizo & Egg Breakfast Taco
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,cb3a57e130ef,Egg & Cheese Biscuit
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,1f3075a30413,Plant-based Breakfast Patty
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,d325e4e0b3a3,"Potato, Egg & Cheese Breakfast Taco"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,049fec541b65,Sausage Patty
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Breakfast Offerings,d5a74cbb7143,"Sausage, Egg & Cheese Biscuit"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,5be477d34a2d,Blueberry Cream Cheese Filled Danish
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,3fc20f899bab,Caramel Almond Danish
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,8a77f78502c1,Chocolate Chip Brownie
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,a864b7fdfd33,Chocolate Croissant
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,4a92261be4d9,Cinnamon Coffee Cake
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,de01946c5750,Cinnamon Roll  Homemade
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,e302732a7a0d,Curved Butter Croissant
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,4e7444e86130,Ham and Cheese Croissant
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,3ebde369ddde,Lemon Bar
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,86c816b08629,Lemon Blueberry Scone
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,eae56c2fd87b,Sausage Jalapeno Cheddar Kolache
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,2f6cc39f3699,Sausage Kolache
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,ce195a18f4d9,Spinach & Feta Bistro Pastry
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Bakery,b740a407914c,Triple Chocolate Cookie
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,7f6cfb47964a,Baja Bowl
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,f50483a85676,Cobb Salad
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,03d405c702d8,Greek Yogurt w/ Blueberry Compote & Granola
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,fc412040dceb,Melon Fruit Cup
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,cde332251ba6,Red Grape Cup
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go Salads,783b250c0941,Thai Noodle Salad
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,86f51bba23f5,Carrot Cake Cup with Caramel Cream Filling
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,cec5822fbd10,Chicken Caesar Wrap
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,b08358771690,Egg Salad Sandwich
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,fa7c754d1837,Italian Grinder Sandwich
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,ed5e56ae2fa0,Lemon Chicken Shawarma Wrap
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,543c416cfa02,Peanut Butter & Jelly Sandwich
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,d0a1ccfa7d91,Sesame Chop Wrap
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,059b96fd9d45,Turkey Club Sandwich
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Breakfast,Grab & Go,e48ad09fae17,"Turkey, Ham & Swiss Wedge Sandwich"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,e018d5ce0233,ABC Burger
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,363e4ee3c6fb,Beef Patty
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,b84cdfc92299,Cheeseburger
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,9ca0a01b8663,Chicken Club Sandwich
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,f8724fd1aa58,Crinkle Cut French Fries
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,7bab97e31108,Grilled Chicken Caesar Salad
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,52548fbd57d4,Hamburger
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,4633d895ebd5,House-Made Chicken Tenders
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Grill,21fbb8394139,Spicy Black Bean Burger
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,d43bc327137d,"12"" Spinach Tortilla"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,7526d1057c31,"12"" Tomato Tortilla"
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,d249eecbede2,American Cheese Slices
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,aa81552e8c86,Baby Swiss Cheese
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,a78b3c82ef41,Banana Pepper Rings
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,54ef59871960,Cheddar Cheese
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,9cbe8b8fcb50,Chicken Salad
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,4e17eea9d61e,Ciabatta Bun
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,cf889bd7c310,Dijon Mustard
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,725d732ff3ce,Fresh Spinach
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,876aeb71e59a,Ham Slices
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,19f9fc9a9e5c,Jalapeno Pepper Slices
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,35aa58070e70,Leaf Lettuce
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,0495685a3160,Mayonnaise
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,bfc893e43abd,Mustard
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,cba3d0b12ffa,Sliced Green Pepper
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,a5aa770fee31,Sliced Provolone Cheese
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,ca72c59cd8f8,Sliced Sourdough Bread
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,e4bbda008453,Smoked Turkey Breast
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,f88c4eb092ce,Thin Sliced Red Onion
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,bbf92dc1245c,Tuna Salad
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,4b491d8a7426,White Bread
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,be68485c35d0,Whole Wheat Sliced Bread
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Pizza,7dfa8c698b18,Cheese Pizza
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Pizza,a5129f73b785,Pepperoni Pizza
+2025-09-03,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Pizza,2705549c2f1d,Vegetable Pizza

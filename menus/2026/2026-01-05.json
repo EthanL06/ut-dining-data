@@ -1,0 +1,136 @@
+{
+  "date": "2026-01-05",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "d1a622b38ac3",
+              "name": "BBQ Grilled Tofu"
+            },
+            {
+              "dish_id": "ad78893d218d",
+              "name": "Chicken Fried Steak"
+            },
+            {
+              "dish_id": "e06670e99949",
+              "name": "Chuckwagon Corn"
+            },
+            {
+              "dish_id": "17a494b50c54",
+              "name": "Green Beans w/ Sauteed Onion"
+            },
+            {
+              "dish_id": "18a397f5121d",
+              "name": "Homestyle Mashed Potatoes"
+            },
+            {
+              "dish_id": "c069fd4dcd34",
+              "name": "Peppered Cream Gravy"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "cfd7b75f3f25",
+              "name": "Golden Battered French Fries"
+            },
+            {
+              "dish_id": "74f1f7853425",
+              "name": "Halal Grilled Chicken"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "50bd3c2b88e7",
+              "name": "Fresh Broccoli Floret"
+            },
+            {
+              "dish_id": "d258306a0aed",
+              "name": "Hidden Valley Ranch Dressing"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "ab7299ee6320",
+              "name": "Sugar Cookies"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "date": "2026-01-07",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "Garden Bar",
+          "items": [
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "cba3d0b12ffa",
+              "name": "Sliced Green Pepper"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "JCL Dining",
+      "location_id": "de91ad3b-8fac-4494-9629-a6bb25eea48b",
+      "meal": "Dinner",
+      "categories": [
+        {
+          "name": "JCL Comfort Table",
+          "items": [
+            {
+              "dish_id": "d1edbf723ee7",
+              "name": "Collard Greens w/ Bacon"
+            },
+            {
+              "dish_id": "39b0d1c415cc",
+              "name": "Honey Glazed Baby Carrots"
+            },
+            {
+              "dish_id": "416375ffe83b",
+              "name": "Orange Lentil Tempeh and Vegetables"
+            },
+            {
+              "dish_id": "af2290d0bc33",
+              "name": "Oven Browned Potatoes"
+            },
+            {
+              "dish_id": "c2bb81f30639",
+              "name": "Smoked Beef Brisket"
+            },
+            {
+              "dish_id": "1baf26180c99",
+              "name": "Teriyaki Plant-based Stir Fry"
+            },
+            {
+              "dish_id": "c24d60a330ff",
+              "name": "Vegetable Spring Rolls"
+            }
+          ]
+        },
+        {
+          "name": "JCL Grill",
+          "items": [
+            {
+              "dish_id": "9e4d0386c587",
+              "name": "Fresh Tomato Slices"
+            },
+            {
+              "dish_id": "74f1f7853425",
+              "name": "Halal Grilled Chicken"
+            },
+            {
+              "dish_id": "3fd46de7bc41",
+              "name": "Seasoned French Fries"
+            },
+            {
+              "dish_id": "102d8879f9db",
+              "name": "Shredded Romaine"
+            },
+            {
+              "dish_id": "dd668da93ced",
+              "name": "White Hamburger Bun"
+            }
+          ]
+        },
+        {
+          "name": "JCL Salad Bar",
+          "items": [
+            {
+              "dish_id": "1e02d8ab2c84",
+              "name": "Black Beans"
+            },
+            {
+              "dish_id": "546e2b6c4ab6",
+              "name": "Cherry Tomatoes"
+            },
+            {
+              "dish_id": "a3661243e961",
+              "name": "Chopped Hard Boiled Egg"
+            },
+            {
+              "dish_id": "33fd28825e0c",
+              "name": "Chopped Romaine Lettuce"
+            },
+            {
+              "dish_id": "e636261236ad",
+              "name": "Cucumber Slices"
+            },
+            {
+              "dish_id": "7cba68057675",
+              "name": "Shredded Carrots"
+            },
+            {
+              "dish_id": "767c553e0023",
+              "name": "Shredded Cheddar Cheese"
+            },
+            {
+              "dish_id": "e91b14452c2f",
+              "name": "Sliced Red Onion"
+            },
+            {
+              "dish_id": "c5ffd4988ef6",
+              "name": "Tofu"
+            },
+            {
+              "dish_id": "d29df0f8a7cb",
+              "name": "Tuna"
+            }
+          ]
+        },
+        {
+          "name": "JCL Soup n. Co.",
+          "items": [
+            {
+              "dish_id": "99a4a5c04980",
+              "name": "Baked Potato Soup"
+            },
+            {
+              "dish_id": "93cf59f70a3f",
+              "name": "Sweet Yeast Roll"
+            },
+            {
+              "dish_id": "821975c1d15e",
+              "name": "Whipped Margarine"
+            }
+          ]
+        },
+        {
+          "name": "JCL Fresh Fruit",
+          "items": [
+            {
+              "dish_id": "1d79f5dff792",
+              "name": "Banana"
+            },
+            {
+              "dish_id": "90ff3afbe323",
+              "name": "Blueberries"
+            },
+            {
+              "dish_id": "adce70e127e5",
+              "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "5b5fd5e59af4",
+              "name": "Gala Apple"
+            },
+            {
+              "dish_id": "948f9dfdc718",
+              "name": "Plain Greek Yogurt"
+            },
+            {
+              "dish_id": "389d7df96b92",
+              "name": "Sliced Canned Pears"
+            },
+            {
+              "dish_id": "f0605e411ff7",
+              "name": "Vanilla Yogurt"
+            }
+          ]
+        },
+        {
+          "name": "JCL Dessert",
+          "items": [
+            {
+              "dish_id": "93a4c2c99c01",
+              "name": "Black Forest Brownies"
+            },
+            {
+              "dish_id": "7156f47900ce",
+              "name": "Carmel Cheesecake Bar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
