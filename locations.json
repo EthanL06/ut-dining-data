@@ -93,17 +93,17 @@
     "meal_times": [
       {
         "name": "Breakfast",
-        "end_time": 1000,
+        "end_time": 1100,
         "start_time": 700
       },
       {
         "name": "Lunch",
-        "end_time": 1400,
+        "end_time": 1630,
         "start_time": 1100
       },
       {
         "name": "Dinner",
-        "end_time": 2300,
+        "end_time": 2200,
         "start_time": 1630
       }
     ]
@@ -194,13 +194,13 @@
     "meal_times": [
       {
         "name": "Lunch",
-        "end_time": 1500,
+        "end_time": 1630,
         "start_time": 1030
       },
       {
         "name": "Dinner",
-        "end_time": 2100,
-        "start_time": 1500
+        "end_time": 2200,
+        "start_time": 1630
       }
     ]
   },
@@ -308,7 +308,7 @@
       },
       {
         "name": "Dinner",
-        "end_time": 2300,
+        "end_time": 2200,
         "start_time": 1630
       }
     ]
@@ -391,7 +391,13 @@
         ]
       }
     },
-    "meal_times": []
+    "meal_times": [
+      {
+        "name": "Lunch",
+        "end_time": 2359,
+        "start_time": 1600
+      }
+    ]
   },
   {
     "id": "29708e40-624a-4ae2-b391-43855055a880",
@@ -478,13 +484,13 @@
     "meal_times": [
       {
         "name": "Breakfast",
-        "end_time": 1200,
+        "end_time": 1100,
         "start_time": 700
       },
       {
         "name": "Lunch",
         "end_time": 1700,
-        "start_time": 1200
+        "start_time": 1100
       }
     ]
   },
@@ -545,8 +551,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1200,
+            "close": 2100
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -569,14 +580,9 @@
     },
     "meal_times": [
       {
-        "name": "Lunch",
-        "end_time": 1800,
-        "start_time": 1000
-      },
-      {
-        "name": "Dinner",
+        "name": "Lunch/Dinner",
         "end_time": 2359,
-        "start_time": 1900
+        "start_time": 900
       }
     ]
   },
@@ -655,13 +661,13 @@
     "meal_times": [
       {
         "name": "Breakfast",
-        "end_time": 1200,
+        "end_time": 1100,
         "start_time": 700
       },
       {
         "name": "Lunch",
-        "end_time": 1900,
-        "start_time": 1200
+        "end_time": 1700,
+        "start_time": 1100
       }
     ]
   },
@@ -878,8 +884,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1600
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -1781,8 +1792,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -2923,8 +2939,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -3498,8 +3519,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1200,
+            "close": 1700
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -3663,8 +3689,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 2000
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -3904,8 +3935,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1200,
+            "close": 2100
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
@@ -4130,8 +4166,13 @@
         ]
       },
       "saturday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 900,
+            "close": 1400
+          }
+        ]
       },
       "thursday": {
         "isClosed": false,
