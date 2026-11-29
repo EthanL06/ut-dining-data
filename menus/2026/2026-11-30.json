@@ -3286,8 +3286,24 @@
           "name": "FAST Pantry",
           "items": [
             {
+              "dish_id": "ba7188cfe11a",
+              "name": "Beans de Charro"
+            },
+            {
+              "dish_id": "2546b3e531af",
+              "name": "Cilantro Lime Brown Rice"
+            },
+            {
               "dish_id": "6ef4c7714c91",
               "name": "Gluten-Free Penne Pasta"
+            },
+            {
+              "dish_id": "48fa8e1b58cd",
+              "name": "Green & Gold Squash"
+            },
+            {
+              "dish_id": "bdd2d21db1b5",
+              "name": "Honey Chipotle Chicken Taco"
             },
             {
               "dish_id": "c214e5e4e746",
@@ -3296,22 +3312,6 @@
             {
               "dish_id": "664b6f96e5b2",
               "name": "Marinara Sauce"
-            },
-            {
-              "dish_id": "e6ec8a8f16d5",
-              "name": "Ruby Wild Rice"
-            },
-            {
-              "dish_id": "9045110d624c",
-              "name": "Sauteed Cabbage w/ Bacon"
-            },
-            {
-              "dish_id": "093e0324da64",
-              "name": "Sauteed Sliced Mushrooms"
-            },
-            {
-              "dish_id": "c8ade53177b1",
-              "name": "Shepherds Pie"
             }
           ]
         }

@@ -831,10 +831,6 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "f73950a187e5",
-              "name": "Broccoli & Cauliflower Blend"
-            },
-            {
               "dish_id": "87723f7ed072",
               "name": "Dinner Roll"
             },
@@ -845,6 +841,10 @@
             {
               "dish_id": "ff3597d7d8b2",
               "name": "Ruby Wild Rice Pilaf"
+            },
+            {
+              "dish_id": "45d3b44dc3fe",
+              "name": "Sambharo Cabbage"
             },
             {
               "dish_id": "823bbfb87dcf",
@@ -929,10 +929,6 @@
             {
               "dish_id": "5a4c1768e9b9",
               "name": "Plant-based Meatballs with Marinara"
-            },
-            {
-              "dish_id": "25317b39e622",
-              "name": "Whole Sauteed Mushrooms"
             }
           ]
         },
@@ -1765,28 +1761,28 @@
           "name": "FAST Pantry",
           "items": [
             {
-              "dish_id": "f37d8a8a45c6",
-              "name": "Beans de Charro"
+              "dish_id": "d6d3dce3d6d6",
+              "name": "Baked Chicken Tender"
             },
             {
-              "dish_id": "ec7e254d2e80",
-              "name": "Cilantro Lime Brown Rice"
+              "dish_id": "cf04aa24be74",
+              "name": "Baked Sweet Potato Tater Tots"
             },
             {
               "dish_id": "6ef4c7714c91",
               "name": "Gluten-Free Penne Pasta"
             },
             {
-              "dish_id": "48fa8e1b58cd",
-              "name": "Green & Gold Squash"
-            },
-            {
-              "dish_id": "bdd2d21db1b5",
-              "name": "Honey Chipotle Chicken Taco"
-            },
-            {
               "dish_id": "664b6f96e5b2",
               "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "0594940f60a0",
+              "name": "Sauteed Vegetable Blend"
+            },
+            {
+              "dish_id": "36827c006b9e",
+              "name": "Steamed Fresh Broccoli Florets"
             }
           ]
         }
