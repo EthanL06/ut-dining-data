@@ -27,12 +27,16 @@
           "name": "Breakfast Bakery",
           "items": [
             {
-              "dish_id": "7ed2decadd52",
-              "name": "Assorted Danish"
+              "dish_id": "90c755c6d6c8",
+              "name": "Blueberry Coffee Cake"
             },
             {
               "dish_id": "f66e4b5f1f49",
               "name": "Peach Coffee Cake"
+            },
+            {
+              "dish_id": "9e315bfb0427",
+              "name": "Peach Crisp Bar"
             }
           ]
         },
@@ -110,10 +114,6 @@
               "name": "Gala Apple"
             },
             {
-              "dish_id": "4ffee07ab70c",
-              "name": "Honeydew"
-            },
-            {
               "dish_id": "da083e11d7c6",
               "name": "Mango"
             },
@@ -171,6 +171,35 @@
       "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
       "meal": "Lunch",
       "categories": [
+        {
+          "name": "Additional Offerings",
+          "items": [
+            {
+              "dish_id": "7d341749135d",
+              "name": "Belgian Waffle"
+            },
+            {
+              "dish_id": "9ca698de531a",
+              "name": "Country Style Gravy"
+            },
+            {
+              "dish_id": "94a04bd6d19b",
+              "name": "Sausage Link"
+            },
+            {
+              "dish_id": "81b4e7dfb8fa",
+              "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "932c0cf6437e",
+              "name": "Southern Buttermilk Biscuit"
+            },
+            {
+              "dish_id": "1455b0333fef",
+              "name": "Western Style Potatoes"
+            }
+          ]
+        },
         {
           "name": "Baked Potato Bar",
           "items": [
@@ -273,16 +302,16 @@
               "name": "Sliced Green Pepper"
             },
             {
+              "dish_id": "870cb04985f1",
+              "name": "Sliced Mushrooms"
+            },
+            {
               "dish_id": "e91b14452c2f",
               "name": "Sliced Red Onion"
             },
             {
               "dish_id": "d29df0f8a7cb",
               "name": "Tuna"
-            },
-            {
-              "dish_id": "960849645539",
-              "name": "Tuna Salad"
             }
           ]
         },
@@ -304,10 +333,6 @@
             {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
-            },
-            {
-              "dish_id": "4ffee07ab70c",
-              "name": "Honeydew"
             },
             {
               "dish_id": "da083e11d7c6",
@@ -360,12 +385,32 @@
               "name": "Assorted Cookies"
             },
             {
+              "dish_id": "c88c367a5361",
+              "name": "Bananas Foster"
+            },
+            {
+              "dish_id": "8a31a3f8313d",
+              "name": "Caramel Cheesecake Bar"
+            },
+            {
               "dish_id": "08efd8af89ab",
               "name": "Chocolate Chip Bar"
             },
             {
+              "dish_id": "7c56e13e06a6",
+              "name": "Fresh Pear Crisp"
+            },
+            {
               "dish_id": "430496edb215",
               "name": "Fruity Pebbles Treat Bar"
+            },
+            {
+              "dish_id": "a0a8b3f194f4",
+              "name": "Red Velvet Cake with Vanilla Icing"
+            },
+            {
+              "dish_id": "3f7820cddc9d",
+              "name": "Tiramisu Cake"
             }
           ]
         },
@@ -535,12 +580,12 @@
               "name": "Ruby Wild Rice"
             },
             {
-              "dish_id": "9045110d624c",
-              "name": "Sauteed Cabbage w/ Bacon"
-            },
-            {
               "dish_id": "093e0324da64",
               "name": "Sauteed Sliced Mushrooms"
+            },
+            {
+              "dish_id": "0594940f60a0",
+              "name": "Sauteed Vegetable Blend"
             },
             {
               "dish_id": "c8ade53177b1",
@@ -1393,6 +1438,10 @@
               "name": "Pesto Grilled Eggplant"
             },
             {
+              "dish_id": "fdd6310f276b",
+              "name": "Seafood Paella"
+            },
+            {
               "dish_id": "f9098dfe40c5",
               "name": "Sugar Snap Peas"
             }
@@ -1475,10 +1524,6 @@
         {
           "name": "Soup n Co.",
           "items": [
-            {
-              "dish_id": "a3b2a7990e90",
-              "name": "Assorted Dinner Rolls"
-            },
             {
               "dish_id": "968d1ed050b9",
               "name": "Chicken and Rice Soup"
@@ -1996,8 +2041,8 @@
           "name": "Craft and Crave",
           "items": [
             {
-              "dish_id": "a91f891dc3a7",
-              "name": "Fresh Sauteed Kale"
+              "dish_id": "e29746a49df3",
+              "name": "Fresh Sauteed Spinach"
             },
             {
               "dish_id": "f5aa21b5cb64",

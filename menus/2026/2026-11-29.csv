@@ -2,8 +2,9 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,95d6aac6e4cf,Beans de Charro
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,f9683cbf9356,Oven Baked Root Vegetables
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,1f3075a30413,Plant-based Breakfast Patty
-2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,7ed2decadd52,Assorted Danish
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,90c755c6d6c8,Blueberry Coffee Cake
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,f66e4b5f1f49,Peach Coffee Cake
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,9e315bfb0427,Peach Crisp Bar
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,c4f74f32758c,"6"" Flour Tortilla"
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,beaeb80d024e,Belgian Waffle
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,9ca698de531a,Country Style Gravy
@@ -19,7 +20,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,03c86a88afda,Cantaloupe
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,adce70e127e5,Fresh Orange
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,54eb1f19e1c9,Gala Apple
-2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,4ffee07ab70c,Honeydew
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,da083e11d7c6,Mango
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,11d42f90ace1,Plain Greek Yogurt
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,d39573738a5d,Sliced Peaches
@@ -31,6 +31,12 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,8760d50d670e,Roasted Maple Sweet Potatoes
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,6e02b8b4027d,Sausage Link
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,d527f8de966f,Waffle
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,7d341749135d,Belgian Waffle
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,9ca698de531a,Country Style Gravy
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,94a04bd6d19b,Sausage Link
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,81b4e7dfb8fa,Scrambled Eggs
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,932c0cf6437e,Southern Buttermilk Biscuit
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Additional Offerings,1455b0333fef,Western Style Potatoes
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,168bfff36115,Crispy Chopped Bacon
@@ -53,14 +59,13 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,7cba68057675,Shredded Carrots
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,abd1062e6948,Shredded Mozzarella Cheese
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,cba3d0b12ffa,Sliced Green Pepper
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,870cb04985f1,Sliced Mushrooms
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,e91b14452c2f,Sliced Red Onion
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,d29df0f8a7cb,Tuna
-2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Garden Bar,960849645539,Tuna Salad
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,1d79f5dff792,Banana
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,03c86a88afda,Cantaloupe
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,adce70e127e5,Fresh Orange
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,54eb1f19e1c9,Gala Apple
-2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,4ffee07ab70c,Honeydew
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,da083e11d7c6,Mango
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,11d42f90ace1,Plain Greek Yogurt
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,d39573738a5d,Sliced Peaches
@@ -71,8 +76,13 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,d0118aca9b97,Tri-Color Fusilli Noodles
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,b96cdd22ad96,Turkey Meatballs
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,557bf4d2ab46,Assorted Cookies
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,c88c367a5361,Bananas Foster
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,8a31a3f8313d,Caramel Cheesecake Bar
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,08efd8af89ab,Chocolate Chip Bar
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,7c56e13e06a6,Fresh Pear Crisp
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,430496edb215,Fruity Pebbles Treat Bar
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,a0a8b3f194f4,Red Velvet Cake with Vanilla Icing
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,3f7820cddc9d,Tiramisu Cake
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,e8adb0c29470,"6"" Flour Tortilla"
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,ea28e19156b4,Chicken Fajita
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,1ea75a49d916,Guacamole
@@ -106,8 +116,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,f5a98710c8dc,Pepperoni Pizza
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pizza Station,1a9721f619ab,"Plant-based ""Cheese"" Pizza"
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,c5e1ec07580e,Ruby Wild Rice
-2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,9045110d624c,Sauteed Cabbage w/ Bacon
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,093e0324da64,Sauteed Sliced Mushrooms
+2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,0594940f60a0,Sauteed Vegetable Blend
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,c8ade53177b1,Shepherds Pie
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-11-29,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
@@ -272,6 +282,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,e536bd402eba,Cavatappi Pasta
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,81ab72eeb440,Meatball Cacciatore
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,8219d6395cb6,Pesto Grilled Eggplant
+2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,fdd6310f276b,Seafood Paella
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,f9098dfe40c5,Sugar Snap Peas
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,381b63c7e947,"6"" Corn Tortilla"
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,c8e43b5d7268,Chickpea Pilaf
@@ -289,7 +300,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,525e1307a4a1,Sliced Onion
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,0f741fab8006,Steak Cut French Fries
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,dd668da93ced,White Hamburger Bun
-2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,a3b2a7990e90,Assorted Dinner Rolls
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,968d1ed050b9,Chicken and Rice Soup
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,18d88ff14a01,Chinese Egg Drop Soup
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,89e43672bc21,Acadian Lettuce Blend
@@ -396,7 +406,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,024682cb1efc,Rum Cake
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,8f47254371b6,Potato Chip w/Trail Dust Seasoning
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,7fcb2a59b0ba,Turkey Patty Melt
-2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,a91f891dc3a7,Fresh Sauteed Kale
+2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,e29746a49df3,Fresh Sauteed Spinach
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,f5aa21b5cb64,Greek Lemon Garlic Meatballs
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,4eabd87b4e51,Herbed Couscous
 2026-11-29,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,3933e36195c0,Roasted Yellow Italian Cauliflower
