@@ -328,7 +328,6 @@
     "has_menus": true,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -337,7 +336,7 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1030,
+            "open": 1600,
             "close": 2359
           }
         ]
@@ -346,17 +345,17 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1030,
+            "open": 1600,
             "close": 2359
           }
         ]
       },
       "sunday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 1600,
-            "close": 2200
+            "open": 1700,
+            "close": 2359
           }
         ]
       },
@@ -364,25 +363,20 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1030,
+            "open": 1600,
             "close": 2359
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 1030,
-            "close": 0
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1030,
+            "open": 1600,
             "close": 2359
           }
         ]
@@ -391,7 +385,7 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1030,
+            "open": 1600,
             "close": 2359
           }
         ]
@@ -414,9 +408,7 @@
     "has_menus": true,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
-      "Credit/Debit",
-      "Dine In Dollars"
+      "Credit/Debit"
     ],
     "regular_service_hours": {
       "friday": {
@@ -511,7 +503,6 @@
     "has_menus": true,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Cash",
       "Credit/Debit",
       "Dine In Dollars"
@@ -554,13 +545,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -609,9 +595,7 @@
     "has_menus": true,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
-      "Credit/Debit",
-      "Dine In Dollars"
+      "Credit/Debit"
     ],
     "regular_service_hours": {
       "friday": {
@@ -619,7 +603,7 @@
         "timeRanges": [
           {
             "open": 700,
-            "close": 1800
+            "close": 1700
           }
         ]
       },
@@ -628,43 +612,33 @@
         "timeRanges": [
           {
             "open": 700,
-            "close": 1900
+            "close": 1700
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
             "open": 700,
-            "close": 1900
+            "close": 1700
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
             "open": 700,
-            "close": 1900
+            "close": 1700
           }
         ]
       },
@@ -673,7 +647,7 @@
         "timeRanges": [
           {
             "open": 700,
-            "close": 1900
+            "close": 1700
           }
         ]
       }
@@ -791,17 +765,17 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Cash",
-      "Credit/Debit"
+      "Credit/Debit",
+      "Dine In Dollars"
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1000,
+            "close": 1700
           }
         ]
       },
@@ -810,43 +784,33 @@
         "timeRanges": [
           {
             "open": 1000,
-            "close": 1600
+            "close": 1700
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
             "open": 1000,
-            "close": 1600
+            "close": 1700
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
             "open": 1000,
-            "close": 1600
+            "close": 1700
           }
         ]
       },
@@ -855,7 +819,7 @@
         "timeRanges": [
           {
             "open": 1000,
-            "close": 1600
+            "close": 1700
           }
         ]
       }
@@ -877,7 +841,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Cash",
       "Credit/Debit",
       "Dine In Dollars"
@@ -896,19 +859,14 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1200
+            "open": 800,
+            "close": 1900
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -920,13 +878,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1100,
-            "close": 1600
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -1204,7 +1157,7 @@
     "longitude": -97.7412303551798,
     "google_maps_link": null,
     "apple_maps_link": "https://maps.apple.com/?address=2021%20Guadalupe%20St,%20Austin,%20TX%20%2078705,%20United%20States&ll=30.283252,-97.741631&q=2021%20Guadalupe%20St",
-    "image": "https://gong-cha-usa.com/wp-content/uploads/Gong-cha-vertical-logo-symbol-mark-banner.png",
+    "image": "https://yrmylgizphirqqkzgbth.supabase.co/storage/v1/object/public/location-images/gong-cha.jpg",
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
@@ -1718,7 +1671,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -1727,7 +1679,7 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
+            "open": 1000,
             "close": 1600
           }
         ]
@@ -1743,37 +1695,27 @@
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 1500
+            "open": 1000,
+            "close": 1800
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 1500
+            "open": 1000,
+            "close": 1800
           }
         ]
       },
@@ -1781,8 +1723,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 1500
+            "open": 1000,
+            "close": 1800
           }
         ]
       }
@@ -1804,7 +1746,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit"
     ],
     "regular_service_hours": {
@@ -1812,8 +1753,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 930,
+            "close": 1700
           }
         ]
       },
@@ -1821,44 +1762,34 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 930,
+            "close": 1700
           }
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1100,
-            "close": 2000
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 930,
+            "close": 1700
           }
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1100,
-            "close": 2000
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 930,
+            "close": 1700
           }
         ]
       },
@@ -1866,8 +1797,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 930,
+            "close": 1700
           }
         ]
       }
@@ -1889,7 +1820,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -2060,8 +1990,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
-      "Cash",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -2070,8 +1998,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1900
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
@@ -2079,44 +2007,34 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1900
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1900
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1900
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
@@ -2124,8 +2042,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1900
+            "open": 1100,
+            "close": 2000
           }
         ]
       }
@@ -2272,7 +2190,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -2560,11 +2477,11 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1400
           }
         ]
       },
@@ -2572,53 +2489,43 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1400
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1400
           }
         ]
       },
       "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1300,
-            "close": 1700
-          }
-        ]
-      },
-      "thursday": {
-        "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1400
           }
         ]
       },
       "wednesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1400
           }
         ]
       }
@@ -2645,11 +2552,15 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1030
+          },
+          {
+            "open": 1100,
+            "close": 1400
           }
         ]
       },
@@ -2657,44 +2568,46 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1500
+            "open": 800,
+            "close": 1030
+          },
+          {
+            "open": 1100,
+            "close": 1400
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1500
+            "open": 800,
+            "close": 1030
+          },
+          {
+            "open": 1100,
+            "close": 1400
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1500
+            "open": 800,
+            "close": 1030
+          },
+          {
+            "open": 1100,
+            "close": 1400
           }
         ]
       },
@@ -2702,8 +2615,12 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1500
+            "open": 800,
+            "close": 1030
+          },
+          {
+            "open": 1100,
+            "close": 1400
           }
         ]
       }
@@ -2730,11 +2647,11 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
@@ -2742,53 +2659,43 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1100,
+            "close": 2000
           }
         ]
       },
       "wednesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1100,
+            "close": 2000
           }
         ]
       }
@@ -2895,7 +2802,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -2981,7 +2887,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -3005,13 +2910,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3023,13 +2923,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1000,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -3322,8 +3217,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
-      "Cash",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -3333,7 +3226,7 @@
         "timeRanges": [
           {
             "open": 900,
-            "close": 1700
+            "close": 1500
           }
         ]
       },
@@ -3348,12 +3241,7 @@
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 630,
-            "close": 1300
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3366,12 +3254,7 @@
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1700
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -3579,7 +3462,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -3588,8 +3470,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 1800
+            "open": 730,
+            "close": 1600
           }
         ]
       },
@@ -3597,43 +3479,33 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
+            "open": 730,
             "close": 1800
           }
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
+            "open": 730,
             "close": 1800
           }
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
+            "open": 730,
             "close": 1800
           }
         ]
@@ -3642,7 +3514,7 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
+            "open": 730,
             "close": 1800
           }
         ]
@@ -3665,7 +3537,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -3751,7 +3622,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -3760,8 +3630,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 2000
+            "open": 630,
+            "close": 2200
           }
         ]
       },
@@ -3769,17 +3639,17 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 2000
+            "open": 630,
+            "close": 2200
           }
         ]
       },
       "sunday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 1000,
+            "close": 1900
           }
         ]
       },
@@ -3787,26 +3657,21 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 2000
+            "open": 630,
+            "close": 2200
           }
         ]
       },
       "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 1400
-          }
-        ]
-      },
-      "thursday": {
-        "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 800,
-            "close": 2000
+            "open": 630,
+            "close": 2200
           }
         ]
       },
@@ -3814,8 +3679,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 2000
+            "open": 630,
+            "close": 2200
           }
         ]
       }
@@ -3837,17 +3702,16 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1500
           }
         ]
       },
@@ -3855,53 +3719,43 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1500
           }
         ]
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1500
           }
         ]
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1500
           }
         ]
       },
       "wednesday": {
-        "isClosed": true,
+        "isClosed": false,
         "timeRanges": [
           {
-            "open": 700,
-            "close": 1000
+            "open": 800,
+            "close": 1500
           }
         ]
       }
@@ -3923,7 +3777,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Credit/Debit",
       "Dine In Dollars"
     ],
@@ -4009,7 +3862,6 @@
     "has_menus": false,
     "temporarily_closed": false,
     "methods_of_payment": [
-      "Bevo Pay",
       "Cash",
       "Credit/Debit",
       "Dine In Dollars"
@@ -4052,13 +3904,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -4102,32 +3949,57 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 1500
+          }
+        ]
       },
       "monday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 1500
+          }
+        ]
       },
       "sunday": {
         "isClosed": true,
         "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 1500
+          }
+        ]
       },
       "saturday": {
         "isClosed": true,
         "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 1500
+          }
+        ]
       },
       "wednesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 1500
+          }
+        ]
       }
     },
     "meal_times": []
@@ -4152,32 +4024,57 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       },
       "monday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       },
       "sunday": {
         "isClosed": true,
         "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       },
       "saturday": {
         "isClosed": true,
         "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       },
       "wednesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1000,
+            "close": 1700
+          }
+        ]
       }
     },
     "meal_times": []
@@ -4202,32 +4099,57 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1800
+          }
+        ]
       },
       "monday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1800
+          }
+        ]
       },
       "sunday": {
         "isClosed": true,
         "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1800
+          }
+        ]
       },
       "saturday": {
         "isClosed": true,
         "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1800
+          }
+        ]
       },
       "wednesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1800
+          }
+        ]
       }
     },
     "meal_times": []
@@ -4252,32 +4174,57 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       },
       "monday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       },
       "sunday": {
         "isClosed": true,
         "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       },
       "saturday": {
         "isClosed": true,
         "timeRanges": []
       },
       "thursday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       },
       "wednesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 1700
+          }
+        ]
       }
     },
     "meal_times": []
