@@ -63,14 +63,16 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Add-ons,add80da88153,Chili Sweet Sauce
 2026-11-30,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Add-ons,17c83177df13,Chipotle Ranch Dressing
 2026-11-30,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Add-ons,d258306a0aed,Hidden Valley Ranch Dressing
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,f41bfe10e5bb,Italian Zucchini & Tomatoes
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,d121660b5a19,Lentil and Mushroom Ragu
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,2f576fb00b41,"Pea-Chorizo, Sweet Potato & Kale Taco Filling"
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,601fe5847ddd,Pesto Tofu Scramble
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,1f3075a30413,Plant-based Breakfast Patty
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,c8aeb9ad9cc8,Roasted Italian Vegetables
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,0496d03a1dc3,Spiced Plant-based Masala
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,86d16c9e186b,Blueberry Coffee Cake Muffin
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,90c755c6d6c8,Blueberry Coffee Cake
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,5a3e847c52ca,Donut Holes
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,c4f74f32758c,"6"" Flour Tortilla"
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,f66e4b5f1f49,Peach Coffee Cake
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,7094fa018acd,"6"" Corn Tortilla"
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,9ca698de531a,Country Style Gravy
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,02e4ee3ae472,French Style Waffles
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,7f9b14714718,Hard Boiled Egg
@@ -624,12 +626,10 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,dcb499a77c3c,Hummus
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,9e66325036e7,Ranch Style Dip
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,203c83813828,Teardrop Naan Bread
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,a6d2f356ba6a,Ballpark Hot Dog Frank
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,f79fe690be87,Chipotle Mayonnaise
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,61ca014f53e3,Hotdog Bun
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,55c4700e37e5,Quick Kimchi Slaw
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,deb616b73c63,Sauteed Green Peppers and Onions
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,1cc766dd946d,Sliced Jalapeno Pepper
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,e5c7e59903c4,Breaded Fried Okra
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,fdd223341442,Cajun Grilled Pork Chop
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,97d9cfa85a94,Cajun New Potatoes
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,753d597eccec,Coleslaw
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,a44b0d75fed7,Chili Garlic Edamame
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,26ed891f0b48,Ginger Garlic Jasmine Rice
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,6272249f7d01,Lemongrass Chicken Thigh
@@ -743,13 +743,10 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,dcb499a77c3c,Hummus
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,9e66325036e7,Ranch Style Dip
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Mezze,203c83813828,Teardrop Naan Bread
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,a6d2f356ba6a,Ballpark Hot Dog Frank
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,f79fe690be87,Chipotle Mayonnaise
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,61ca014f53e3,Hotdog Bun
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,8f47254371b6,Potato Chip w/Trail Dust Seasoning
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,55c4700e37e5,Quick Kimchi Slaw
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,deb616b73c63,Sauteed Green Peppers and Onions
-2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,1cc766dd946d,Sliced Jalapeno Pepper
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,e5c7e59903c4,Breaded Fried Okra
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,fdd223341442,Cajun Grilled Pork Chop
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,97d9cfa85a94,Cajun New Potatoes
+2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,753d597eccec,Coleslaw
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,a44b0d75fed7,Chili Garlic Edamame
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,26ed891f0b48,Ginger Garlic Jasmine Rice
 2026-11-30,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,6272249f7d01,Lemongrass Chicken Thigh

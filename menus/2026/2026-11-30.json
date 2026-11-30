@@ -330,6 +330,10 @@
           "name": "Breakfast Plant Based",
           "items": [
             {
+              "dish_id": "f41bfe10e5bb",
+              "name": "Italian Zucchini & Tomatoes"
+            },
+            {
               "dish_id": "d121660b5a19",
               "name": "Lentil and Mushroom Ragu"
             },
@@ -338,16 +342,12 @@
               "name": "Pea-Chorizo, Sweet Potato & Kale Taco Filling"
             },
             {
-              "dish_id": "601fe5847ddd",
-              "name": "Pesto Tofu Scramble"
-            },
-            {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
             },
             {
-              "dish_id": "c8aeb9ad9cc8",
-              "name": "Roasted Italian Vegetables"
+              "dish_id": "0496d03a1dc3",
+              "name": "Spiced Plant-based Masala"
             }
           ]
         },
@@ -359,8 +359,16 @@
               "name": "Blueberry Coffee Cake Muffin"
             },
             {
+              "dish_id": "90c755c6d6c8",
+              "name": "Blueberry Coffee Cake"
+            },
+            {
               "dish_id": "5a3e847c52ca",
               "name": "Donut Holes"
+            },
+            {
+              "dish_id": "f66e4b5f1f49",
+              "name": "Peach Coffee Cake"
             }
           ]
         },
@@ -368,8 +376,8 @@
           "name": "Breakfast Offerings",
           "items": [
             {
-              "dish_id": "c4f74f32758c",
-              "name": "6\" Flour Tortilla"
+              "dish_id": "7094fa018acd",
+              "name": "6\" Corn Tortilla"
             },
             {
               "dish_id": "9ca698de531a",
@@ -3035,28 +3043,20 @@
           "name": "Action Station",
           "items": [
             {
-              "dish_id": "a6d2f356ba6a",
-              "name": "Ballpark Hot Dog Frank"
+              "dish_id": "e5c7e59903c4",
+              "name": "Breaded Fried Okra"
             },
             {
-              "dish_id": "f79fe690be87",
-              "name": "Chipotle Mayonnaise"
+              "dish_id": "fdd223341442",
+              "name": "Cajun Grilled Pork Chop"
             },
             {
-              "dish_id": "61ca014f53e3",
-              "name": "Hotdog Bun"
+              "dish_id": "97d9cfa85a94",
+              "name": "Cajun New Potatoes"
             },
             {
-              "dish_id": "55c4700e37e5",
-              "name": "Quick Kimchi Slaw"
-            },
-            {
-              "dish_id": "deb616b73c63",
-              "name": "Sauteed Green Peppers and Onions"
-            },
-            {
-              "dish_id": "1cc766dd946d",
-              "name": "Sliced Jalapeno Pepper"
+              "dish_id": "753d597eccec",
+              "name": "Coleslaw"
             }
           ]
         },
@@ -3598,32 +3598,20 @@
           "name": "Action Station",
           "items": [
             {
-              "dish_id": "a6d2f356ba6a",
-              "name": "Ballpark Hot Dog Frank"
+              "dish_id": "e5c7e59903c4",
+              "name": "Breaded Fried Okra"
             },
             {
-              "dish_id": "f79fe690be87",
-              "name": "Chipotle Mayonnaise"
+              "dish_id": "fdd223341442",
+              "name": "Cajun Grilled Pork Chop"
             },
             {
-              "dish_id": "61ca014f53e3",
-              "name": "Hotdog Bun"
+              "dish_id": "97d9cfa85a94",
+              "name": "Cajun New Potatoes"
             },
             {
-              "dish_id": "8f47254371b6",
-              "name": "Potato Chip w/Trail Dust Seasoning"
-            },
-            {
-              "dish_id": "55c4700e37e5",
-              "name": "Quick Kimchi Slaw"
-            },
-            {
-              "dish_id": "deb616b73c63",
-              "name": "Sauteed Green Peppers and Onions"
-            },
-            {
-              "dish_id": "1cc766dd946d",
-              "name": "Sliced Jalapeno Pepper"
+              "dish_id": "753d597eccec",
+              "name": "Coleslaw"
             }
           ]
         },
