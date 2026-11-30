@@ -101,7 +101,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,a986c5985fb2,S'mores French Toast
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,168bfff36115,Crispy Chopped Bacon
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,3d7324c3a176,Pork Carnitas
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -141,9 +141,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Mezze,6603a1ed93c1,Tomato Basil & Bowtie Salad
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,482c53704a8f,Alfredo Sauce
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,23e33d5511a9,Garlic Breadsticks
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,c3ddf64a04bd,Italian Meatballs
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,9cd36193f184,Marinara Sauce
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,da8ba6d49490,Penne Pasta
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,d0118aca9b97,Tri-Color Fusilli Noodles
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,557bf4d2ab46,Assorted Cookies
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,91e630380e36,Dulce de Leche Fudge Brownies
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,4093f9f48efb,Lemon Drop Cupcake
@@ -151,7 +150,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,97d9cfa85a94,Cajun New Potatoes
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,753d597eccec,Coleslaw
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,47a3fa5454dd,Creole Sauce
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,e081b1f3bb38,Sauteed Cabbage w/ Bacon
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,3933e36195c0,Roasted Yellow Italian Cauliflower
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,344d72ed27af,Rotisserie Chicken 1/8
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,f0c4b65bd1f8,Cajun Corn
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,dcb91791d44d,Creole Spinach & Artichokes
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,b6abd0049ab5,Jalapeno Cornbread
@@ -159,8 +159,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,565d85d5349d,Spicy Cajun Eggplant
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,ebdd7b22295d,Bulgogi Barbecue Beef Strips
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,f09f211e86de,Roasted Ginger Bok Choy
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,2c8599b56a12,Ruby Wild Rice with Berries
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,d554b16e3d30,Sauteed Zucchini
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave,15f1b1cd6557,Steamed White Rice
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,af7ff10a89a4,Fresh Matchstick Carrots
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,374898487669,Quick Kimchi Slaw
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,5cfc111f45d3,Sliced Green Onion
@@ -168,7 +168,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,7d39a714d4dc,White Sesame Seeds
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,e3b63957c19d,"6"" Flour Tortilla"
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,13bd305e9efd,Baja Cole Slaw
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,14c06edadb41,Beer Battered Pollock Fillets
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,73c67e791ef1,Chicken Fajita
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,97ab89ce6497,Chile Con Queso
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,96c3273b41c1,Corn Tortillas
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,3652b631a44c,Nacho Toppings
@@ -176,7 +176,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,2a2564cf2191,Tortilla Chips
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,407aa6f8a2ba,Brown Sugar Baked Beans
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,815f52ecb94b,Butternut Pasta
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,48104f791608,Fire Roasted Corn and Jalapeno
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,344357f74385,Green and Gold Squash
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,3361804f721b,Plant-based BBQ Mushrooms
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,cb899a98ab38,Seasoned Lentils
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,The Texas Grill,d249eecbede2,American Cheese Slices
@@ -265,9 +265,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,5cfc111f45d3,Sliced Green Onion
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,bc914befc49d,Umami Chili Sauce
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,7d39a714d4dc,White Sesame Seeds
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,e3b63957c19d,"6"" Flour Tortilla"
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,13bd305e9efd,Baja Cole Slaw
-2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,14c06edadb41,Beer Battered Pollock Fillets
+2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,73c67e791ef1,Chicken Fajita
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,97ab89ce6497,Chile Con Queso
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,96c3273b41c1,Corn Tortillas
 2026-11-30,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,3652b631a44c,Nacho Toppings
