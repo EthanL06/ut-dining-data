@@ -169,7 +169,7 @@
               "name": "Tuna Salad Sandwich"
             },
             {
-              "dish_id": "1cf11c4e4ad3",
+              "dish_id": "4612c36f6c43",
               "name": "Turkey & Provolone Sandwich"
             },
             {
@@ -330,8 +330,12 @@
           "name": "Breakfast Plant Based",
           "items": [
             {
-              "dish_id": "f9683cbf9356",
-              "name": "Oven Baked Root Vegetables"
+              "dish_id": "2678b3e8a9f2",
+              "name": "Baked Italian Seasoned Zucchini & Tomatoes"
+            },
+            {
+              "dish_id": "da56f7b6b82d",
+              "name": "Green and Gold Squash"
             },
             {
               "dish_id": "1f3075a30413",
@@ -344,10 +348,6 @@
             {
               "dish_id": "32fee34981f8",
               "name": "Tofu Scramble a la Mexicana"
-            },
-            {
-              "dish_id": "c228fd463568",
-              "name": "Vegan Chilaquiles"
             }
           ]
         },
@@ -372,8 +372,8 @@
               "name": "6\" Flour Tortilla"
             },
             {
-              "dish_id": "22b20a9e063e",
-              "name": "Bacon"
+              "dish_id": "fdd223341442",
+              "name": "Cajun Grilled Pork Chop"
             },
             {
               "dish_id": "9ca698de531a",
@@ -717,8 +717,8 @@
               "name": "Assorted Cookies"
             },
             {
-              "dish_id": "fff2049470a3",
-              "name": "Blueberry Cheesecake Pie"
+              "dish_id": "5a6c612d73bd",
+              "name": "Cherry Cheesecake Pie"
             },
             {
               "dish_id": "8c43f6de6084",
@@ -1200,8 +1200,8 @@
           "name": "Desserts",
           "items": [
             {
-              "dish_id": "fff2049470a3",
-              "name": "Blueberry Cheesecake Pie"
+              "dish_id": "5a6c612d73bd",
+              "name": "Cherry Cheesecake Pie"
             },
             {
               "dish_id": "8c43f6de6084",
@@ -1886,8 +1886,8 @@
               "name": "Assorted Cookies"
             },
             {
-              "dish_id": "220d51aa0cf0",
-              "name": "Blueberry Cheesecake Pie"
+              "dish_id": "90c8f7321c60",
+              "name": "Cherry Cheesecake Pie"
             },
             {
               "dish_id": "5eb4b849a82d",
@@ -2303,8 +2303,8 @@
           "name": "JCL Dessert",
           "items": [
             {
-              "dish_id": "220d51aa0cf0",
-              "name": "Blueberry Cheesecake Pie"
+              "dish_id": "90c8f7321c60",
+              "name": "Cherry Cheesecake Pie"
             },
             {
               "dish_id": "5eb4b849a82d",
@@ -2598,7 +2598,7 @@
               "name": "Tuna Salad Sandwich"
             },
             {
-              "dish_id": "1cf11c4e4ad3",
+              "dish_id": "4612c36f6c43",
               "name": "Turkey & Provolone Sandwich"
             },
             {
@@ -2883,6 +2883,10 @@
               "name": "Caesar Salad"
             },
             {
+              "dish_id": "eb5eef822f74",
+              "name": "Celery Sticks"
+            },
+            {
               "dish_id": "546e2b6c4ab6",
               "name": "Cherry Tomatoes"
             },
@@ -2997,6 +3001,10 @@
               "name": "Assorted Cookies"
             },
             {
+              "dish_id": "33e3de3b8d65",
+              "name": "Chocolate Chip Cookie Bar"
+            },
+            {
               "dish_id": "8c43f6de6084",
               "name": "Sugar Cookie Bar"
             }
@@ -3035,10 +3043,6 @@
               "name": "Ballpark Hot Dog Frank"
             },
             {
-              "dish_id": "eb5eef822f74",
-              "name": "Celery Sticks"
-            },
-            {
               "dish_id": "f79fe690be87",
               "name": "Chipotle Mayonnaise"
             },
@@ -3049,10 +3053,6 @@
             {
               "dish_id": "55c4700e37e5",
               "name": "Quick Kimchi Slaw"
-            },
-            {
-              "dish_id": "deb616b73c63",
-              "name": "Sauteed Green Peppers and Onions"
             }
           ]
         },
@@ -3954,7 +3954,7 @@
               "name": "Tuna Salad Sandwich"
             },
             {
-              "dish_id": "1cf11c4e4ad3",
+              "dish_id": "4612c36f6c43",
               "name": "Turkey & Provolone Sandwich"
             },
             {
