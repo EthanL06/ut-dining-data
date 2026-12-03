@@ -166,13 +166,8 @@
         ]
       },
       "wednesday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1030,
-            "close": 2200
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       }
     },
     "meal_times": [
@@ -1317,7 +1312,7 @@
   },
   {
     "id": "d0ba7246-6d27-4861-94d0-d9312c3cf04e",
-    "name": "O's Campus Cafè — GSB",
+    "name": "O's Campus Café — GSB",
     "colloquial_name": null,
     "type": "Food & Drink",
     "description": "O’s Campus Café is a multi-location dining spot on UT Austin’s campus, with cafés inside the Engineering Education & Research Center (EER) and the Peter O’Donnell Building. \n\nIt serves from-scratch breakfast and lunch options like pizza, ramen, made-to-order banh mi, soups, salads, stir-fry, smoothies, and specialty coffee.",
@@ -1402,7 +1397,7 @@
   },
   {
     "id": "67ed5465-34a9-4757-a212-6f914e5aecb8",
-    "name": "O's Campus Cafè — LBJ",
+    "name": "O's Campus Café — LBJ",
     "colloquial_name": null,
     "type": "Food & Drink",
     "description": "O’s Campus Café is a multi-location dining spot on UT Austin’s campus, with cafés inside the Engineering Education & Research Center (EER) and the Peter O’Donnell Building. \n\nIt serves from-scratch breakfast and lunch options like pizza, ramen, made-to-order banh mi, soups, salads, stir-fry, smoothies, and specialty coffee.",
@@ -1487,7 +1482,7 @@
   },
   {
     "id": "5df9c13d-0340-4e78-81cb-92585ac9713e",
-    "name": "O's Campus Cafè — POB",
+    "name": "O's Campus Café — POB",
     "colloquial_name": null,
     "type": "Food & Drink",
     "description": "O’s Campus Café is a multi-location dining spot on UT Austin’s campus, with cafés inside the Engineering Education & Research Center (EER) and the Peter O’Donnell Building. \n\nIt serves from-scratch breakfast and lunch options like pizza, ramen, made-to-order banh mi, soups, salads, stir-fry, smoothies, and specialty coffee.",
@@ -1807,7 +1802,7 @@
         "timeRanges": [
           {
             "open": 930,
-            "close": 1700
+            "close": 2000
           }
         ]
       }
@@ -2051,8 +2046,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1100,
-            "close": 2000
+            "open": 1000,
+            "close": 1700
           }
         ]
       }
@@ -2968,11 +2963,11 @@
   },
   {
     "id": "41986c25-08cd-4574-af2f-6a267916cd4a",
-    "name": "Lucky Lab Coffee",
+    "name": "Lucky Lab Coffee — GDC",
     "colloquial_name": "Lucky Lab",
     "type": "Coffee Shop",
-    "description": "Located in the heart of UT's campus! Online ordering is available when you're on-the-go or take a seat in the GDC lobby for a study session with your favorite treats.",
-    "address": "300 W Dean Keeton St. Austin, TX 78712",
+    "description": "Lucky Lab Coffee in the Gates Dell Complex (GDC). Order ahead online or take a seat in the GDC lobby for a study session with your favorite treats.",
+    "address": "2317 Speedway Austin, TX 78712",
     "latitude": 30.2859903633945,
     "longitude": -97.7363448702623,
     "google_maps_link": "https://www.google.com/maps/place/Gates+Dell+Complex,+2317+Speedway,+Austin,+TX+78712/@30.2862723,-97.7365931,584m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8644b59c98544379:0x1a0c2b90248ca2ed!8m2!3d30.2862723!4d-97.7365931!16s%2Fg%2F1s04fpwff?entry=ttu&g_ep=EgoyMDI1MDEwOC4wIKXMDSoASAFQAw%3D%3D",
@@ -2990,7 +2985,7 @@
         "timeRanges": [
           {
             "open": 730,
-            "close": 1500
+            "close": 1700
           }
         ]
       },
@@ -3005,12 +3000,7 @@
       },
       "sunday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3023,12 +3013,7 @@
       },
       "saturday": {
         "isClosed": true,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1000
-          }
-        ]
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": false,
@@ -3053,7 +3038,7 @@
   },
   {
     "id": "bf57b1a1-d7f1-4c0f-ac66-8bdb2f240dcc",
-    "name": "Moontower Cafè",
+    "name": "Moontower Café",
     "colloquial_name": null,
     "type": "Coffee Shop",
     "description": "Moontower Café is a cozy, full-service café located inside UT Austin’s McCombs School of Business (Rowling Hall), adjacent to the AT&T Hotel & Conference Center. It offers a warm study- and meeting-friendly atmosphere with comfy seating and a welcoming vibe.\n\n The menu features fresh breakfast and lunch fare—espresso drinks, coffee, smoothies, soups, sandwiches, and light bites—often praised for its quality ingredients and campus convenience.",
@@ -3138,7 +3123,7 @@
   },
   {
     "id": "266222aa-046a-41a8-96b4-5b614665c17e",
-    "name": "One Twenty 5 Cafè",
+    "name": "One Twenty 5 Café",
     "colloquial_name": null,
     "type": "Coffee Shop",
     "description": " One Twenty 5 Café offers made-to-order coffee drinks and grab-and-go staples that will keep you fueled and caffeinated while you’re on the go. Items in the refrigerators are available for purchase at the Spirit Gift Shop or Front Desk when the café is closed.\n\nLocated on the hotel side lobby level (Level L), across from The Spirit Gift Shop.",
@@ -3558,8 +3543,8 @@
     "type": "Coffee Shop",
     "description": "Power your day with quick bites and Ruta Maya coffee at this conveniently located coffee shop in Welch Hall.\n\nPair a beverage made from shade-grown Arabica beans with a grab and go item to fuel up for your next class or study session.",
     "address": "105 E 24th St, Austin, TX 78712",
-    "latitude": 30.2865437575541,
-    "longitude": -97.7375021808865,
+    "latitude": 30.28578,
+    "longitude": -97.73743,
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Up+and+Atom+105+E+24th+St+Austin+TX+78712",
     "apple_maps_link": "https://maps.apple.com/?address=105%20E%2024th%20St,%20Austin,%20TX%2078712",
     "image": "https://housing.utexas.edu/sites/default/files/styles/utexas_image_style_450w_300h/public/2022-10/878_up_and_atom_680x454.png.webp?itok=Wkka8edw'",
@@ -3610,10 +3595,80 @@
         ]
       },
       "wednesday": {
+        "isClosed": true,
+        "timeRanges": []
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "687032b5-296d-43ab-b83e-f1c1efb957d6",
+    "name": "Lucky Lab Coffee — DMC",
+    "colloquial_name": null,
+    "type": "Coffee Shop",
+    "description": "Lucky Lab Coffee in the Dealey Center for New Media (DMC), also known as Cappy's Café. Grab espresso drinks, drip coffee and pastries between classes, or order ahead online.",
+    "address": "300 W Dean Keeton St. Austin, TX 78712",
+    "latitude": 30.29022,
+    "longitude": -97.74063,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.29022,-97.74063",
+    "apple_maps_link": "https://maps.apple.com/?q=Lucky%20Lab%20Coffee%20DMC&ll=30.29022,-97.74063",
+    "image": "https://moody.utexas.edu/sites/default/files/2023-07/cappys-img_0504.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Cash",
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 900,
+            "open": 730,
+            "close": 1500
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
             "close": 1700
           }
         ]
@@ -3782,6 +3837,81 @@
     "meal_times": []
   },
   {
+    "id": "b245b784-561c-459f-9803-700822ee9e64",
+    "name": "Lucky Lab Coffee — JGB",
+    "colloquial_name": null,
+    "type": "Coffee Shop",
+    "description": "Lucky Lab Coffee in the Jackson Geological Sciences Building (JGB). Grab espresso drinks, drip coffee and pastries between classes, or order ahead online.",
+    "address": "2305 Speedway Austin, TX 78712",
+    "latitude": 30.285857,
+    "longitude": -97.735676,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.285857,-97.735676",
+    "apple_maps_link": "https://maps.apple.com/?q=Lucky%20Lab%20Coffee%20JGB&ll=30.285857,-97.735676",
+    "image": "https://d1w7312wesee68.cloudfront.net/fa9ibVRuqupFdRm57KW-vq-cXSQVH6ob5gVav_qv-SY/ext:webp/quality:50/plain/s3://toast-sites-resources-prod/restaurantImages/0602cee3-4893-4c39-94ba-2c8ea4ef05b9/013-2297.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Cash",
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 830,
+            "close": 1500
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 830,
+            "close": 1700
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 830,
+            "close": 1700
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 830,
+            "close": 1700
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 830,
+            "close": 1700
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
     "id": "9e643458-0bb3-4011-825e-bfa0a948d980",
     "name": "Hook ’em Hut – WCP",
     "colloquial_name": null,
@@ -3860,6 +3990,156 @@
           {
             "open": 800,
             "close": 1500
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "1b80dbc9-f3cd-4431-9443-189756a067fa",
+    "name": "Lucky Lab Coffee — CMA",
+    "colloquial_name": null,
+    "type": "Coffee Shop",
+    "description": "Lucky Lab Coffee in the Jesse H. Jones Communication Center (CMA). Grab espresso drinks, drip coffee and pastries between classes, or order ahead online.",
+    "address": "2504 Whitis Ave Austin, TX 78712",
+    "latitude": 30.289414,
+    "longitude": -97.740723,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.289414,-97.740723",
+    "apple_maps_link": "https://maps.apple.com/?q=Lucky%20Lab%20Coffee%20CMA&ll=30.289414,-97.740723",
+    "image": "https://d1w7312wesee68.cloudfront.net/fa9ibVRuqupFdRm57KW-vq-cXSQVH6ob5gVav_qv-SY/ext:webp/quality:50/plain/s3://toast-sites-resources-prod/restaurantImages/0602cee3-4893-4c39-94ba-2c8ea4ef05b9/013-2297.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Cash",
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1500
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 730,
+            "close": 1700
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "49189727-7202-43e2-b77c-5c15b63f41f7",
+    "name": "Guatemala Love",
+    "colloquial_name": null,
+    "type": "Food Truck",
+    "description": "Guatemala Love is a food truck serving Guatemalan food, parked in front of the Perry-Castañeda Library on weekdays.",
+    "address": "21st and Speedway (in front of PCL) Austin, TX 78712",
+    "latitude": 30.28327,
+    "longitude": -97.73785,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.28327,-97.73785",
+    "apple_maps_link": "https://maps.apple.com/?q=Guatemala%20Love&ll=30.28327,-97.73785",
+    "image": "https://universityunions.utexas.edu/sites/default/files/styles/utexas_image_style_450w_300h/public/2023-02/guatemala-love-logo.png?itok=hUTU8IZs",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Cash",
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1500
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1600
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1600
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": true,
+        "timeRanges": []
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1600
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 700,
+            "close": 1600
           }
         ]
       }
