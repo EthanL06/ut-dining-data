@@ -1,0 +1,1991 @@
+{
+  "date": "2025-04-15",
+  "menus": [
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Breakfast",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-16T01:09:39Z",
+      "source": "https://web.archive.org/web/20250416010939/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?locationNum=12&locationName=J2+Dining&naFlag=1&sName=University+Housing+and+Dining",
+      "categories": [
+        {
+          "name": "Breakfast to Order",
+          "items": [
+            {
+              "name": "Diced Ham",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Diced Tomato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Egg & Cheese Omelet",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Egg Whites",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Fresh Spinach",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fried Egg",
+              "flags": [
+                "egg",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Plant Forward Scrambled \"Eggs\"",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sauteed Mushrooms",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sauteed Peppers & Onions",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Scrambled Eggs",
+              "flags": [
+                "egg",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Shredded Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Bakery",
+          "items": [
+            {
+              "name": "Chocolate Brownies with Coffee Icing",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Sour Cream Cake",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Offerings",
+          "items": [
+            {
+              "name": "Balsamic Super Root Vegetables",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Belgian Waffle",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Crispy Bacon",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Pancake Syrup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Peppered Cream Gravy",
+              "flags": [
+                "milk",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Plant-based Breakfast Patty",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Scrambled Eggs",
+              "flags": [
+                "egg",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Southern Buttermilk Biscuit",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Sweet Potato, Kale & Black Bean Taco Fill",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Western Style Potatoes",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "name": "Coconut Sticky Rice",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cranberry & Orange Porridge",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Hot Hearty Oatmeal",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Salad Bar Standard Toppings",
+          "items": [
+            {
+              "name": "Banana",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cantaloupe Melon Wedges",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Coconut Milk Yogurt",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Orange",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Gala Apple",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Honeydew Melon Wedge",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Mango",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Peaches",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Strawberry Cream Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Vanilla Yogurt",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Whipped Cream Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "name": "Beef Picadillo",
+              "flags": [
+                "beef",
+                "halal"
+              ]
+            },
+            {
+              "name": "Breakfast Topping Bar",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Guacamole",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Overnight Oats",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Pico de Gallo",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Refried Pinto Beans",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Southwest Potato & Bean Breakfast Taco",
+              "flags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Lunch",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-16T01:09:39Z",
+      "source": "https://web.archive.org/web/20250416010939/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?locationNum=12&locationName=J2+Dining&naFlag=1&sName=University+Housing+and+Dining",
+      "categories": [
+        {
+          "name": "Baked Potato Bar",
+          "items": [
+            {
+              "name": "Baked Potato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Baked Sweet Potato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Beef Chili w/out Beans",
+              "flags": [
+                "beef",
+                "halal"
+              ]
+            },
+            {
+              "name": "Roasted Italian Broccoli",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Green Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sour Cream",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Whipped Butter",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "name": "Caribbean Vegetable Stew",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "ChickenTortilla Soup",
+              "flags": []
+            },
+            {
+              "name": "Sweet Yeast Roll",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Whipped Butter",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Salad Bar Standard Toppings",
+          "items": [
+            {
+              "name": "Acadian Lettuce Blend",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Banana",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Black Beans",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cantaloupe Melon Wedges",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cherry Tomatoes",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Chopped Romaine Lettuce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Coconut Milk Yogurt",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cucumber Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Orange",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Gala Apple",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Honeydew Melon Wedge",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Mango",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Raw Broccoli Florets",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Carrots",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Shredded Mozzarella Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Green Pepper",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Peaches",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Red Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tofu",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tuna",
+              "flags": [
+                "fish",
+                "soy"
+              ]
+            },
+            {
+              "name": "Vanilla Yogurt",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "name": "Chocolate Ice Cream",
+              "flags": [
+                "milk"
+              ]
+            },
+            {
+              "name": "Chocolate Sprinkles",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Chocolate Syrup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Maraschino Cherries",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Strawberry Topping",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Vanilla Ice Cream",
+              "flags": [
+                "milk"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Salad Bar Specialty Offerings",
+          "items": [
+            {
+              "name": "Antipasto",
+              "flags": [
+                "beef",
+                "milk",
+                "pork"
+              ]
+            },
+            {
+              "name": "Caponata",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Celery Sticks",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Roasted Red Pepper Hummus",
+              "flags": [
+                "sesame_seeds",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Roasted Red Pepper Strips",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Szechwan Pasta Salad",
+              "flags": [
+                "sesame_seeds",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Teardrop Flat Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sweet Sensations",
+          "items": [
+            {
+              "name": "Rainbow Sprinkles Bar",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Snickerdoodle Cookies",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GRILL SPECIAL",
+          "items": [
+            {
+              "name": "Cilantro Lime Rice",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fish Taco Base",
+              "flags": []
+            },
+            {
+              "name": "Lime Wedges",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Mahi Mahi for Tacos",
+              "flags": [
+                "fish"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Comfort Line",
+          "items": [
+            {
+              "name": "Macaroni & Cheese",
+              "flags": [
+                "milk",
+                "tree_nuts",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Peppered Cream Gravy",
+              "flags": [
+                "milk",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Roasted Baby Carrots",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Smothered Green Beans w/ Bacon",
+              "flags": [
+                "pork",
+                "soy"
+              ]
+            },
+            {
+              "name": "Southern Buttermilk Biscuit",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Southern Fried Chicken",
+              "flags": [
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TexMex Favorites",
+          "items": [
+            {
+              "name": "6\" Corn Tortilla",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Avocado Tomatillo Salsa",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Beef Taco Filling",
+              "flags": [
+                "beef",
+                "halal"
+              ]
+            },
+            {
+              "name": "Chile Con Queso",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pico de Gallo",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Refried Beans",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Jalapeno Pepper",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tortilla Chips",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Display Line",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Banana Pepper Rings",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Egg-free Mayonnaise",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Tomato Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Honey Wheat Bread",
+              "flags": [
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mayonnaise",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Mustard",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Potato Chip w/Trail Dust Seasoning",
+              "flags": [
+                "milk",
+                "soy"
+              ]
+            },
+            {
+              "name": "Shredded Romaine",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Provolone Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Red Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Roast Turkey Breast",
+              "flags": []
+            },
+            {
+              "name": "Sriracha Mayonnaise",
+              "flags": [
+                "egg",
+                "sesame_seeds",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Thinly Sliced Ham",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "White Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vegan Line",
+          "items": [
+            {
+              "name": "Grilled Yellow Squash",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Italian Plant-based Ragout",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Penne Pasta",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Seasoned Lentils",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The Texas Grill",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Black Bean Quinoa Veggie Patty",
+              "flags": [
+                "halal",
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Grilled Chicken Sandwich",
+              "flags": [
+                "halal",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Hamburger",
+              "flags": [
+                "beef",
+                "halal",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Steak Cut French Fries",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Swiss Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Toppings for Burgers",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza Station",
+          "items": [
+            {
+              "name": "Breadstick",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cheese Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Italian Sausage",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Margherita Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Marinara Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Penne Pasta",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Plant-based \"Cheese\" Pizza",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Veggie Lovers Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "name": "Black Beans & Rice",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Buffalo Cauliflower Bites",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Jerk Chicken",
+              "flags": []
+            },
+            {
+              "name": "Pineapple Mango Salsa",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Roasted Corn",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "J2 Dining",
+      "location_id": "feb48836-df0e-4bbe-bdc8-b0a64df9c086",
+      "meal": "Dinner",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-16T01:09:39Z",
+      "source": "https://web.archive.org/web/20250416010939/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?locationNum=12&locationName=J2+Dining&naFlag=1&sName=University+Housing+and+Dining",
+      "categories": [
+        {
+          "name": "Baked Potato Bar",
+          "items": [
+            {
+              "name": "Baked Potato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Baked Sweet Potato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Beef Chili w/out Beans",
+              "flags": [
+                "beef",
+                "halal"
+              ]
+            },
+            {
+              "name": "Roasted Italian Broccoli",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Green Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sour Cream",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Whipped Butter",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "name": "Caribbean Vegetable Stew",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "ChickenTortilla Soup",
+              "flags": []
+            },
+            {
+              "name": "Sweet Yeast Roll",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Whipped Butter",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Salad Bar Standard Toppings",
+          "items": [
+            {
+              "name": "Acadian Lettuce Blend",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Banana",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Black Beans",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cantaloupe Melon Wedges",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cherry Tomatoes",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Chopped Romaine Lettuce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Coconut Milk Yogurt",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cucumber Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Orange",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Gala Apple",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Honeydew Melon Wedge",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Mango",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Raw Broccoli Florets",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Carrots",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Shredded Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Shredded Mozzarella Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Green Pepper",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Peaches",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Red Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tofu",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tuna",
+              "flags": [
+                "fish",
+                "soy"
+              ]
+            },
+            {
+              "name": "Vanilla Yogurt",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Yogurt Bar",
+          "items": [
+            {
+              "name": "Chocolate Ice Cream",
+              "flags": [
+                "milk"
+              ]
+            },
+            {
+              "name": "Chocolate Sprinkles",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Chocolate Syrup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Maraschino Cherries",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Strawberry Topping",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Vanilla Ice Cream",
+              "flags": [
+                "milk"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Salad Bar Specialty Offerings",
+          "items": [
+            {
+              "name": "Antipasto",
+              "flags": [
+                "beef",
+                "milk",
+                "pork"
+              ]
+            },
+            {
+              "name": "Caponata",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Celery Sticks",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Roasted Red Pepper Hummus",
+              "flags": [
+                "sesame_seeds",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Roasted Red Pepper Strips",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Szechwan Pasta Salad",
+              "flags": [
+                "sesame_seeds",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Teardrop Flat Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Main Entrees",
+          "items": [
+            {
+              "name": "Bamboo Shoot Strips",
+              "flags": []
+            },
+            {
+              "name": "Diced Chicken Thigh",
+              "flags": []
+            },
+            {
+              "name": "Ramen Broth",
+              "flags": [
+                "sesame_seeds",
+                "soy"
+              ]
+            },
+            {
+              "name": "Shredded Green Cabbage",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tofu",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Whole Kernel Corn",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Yaki Soba Noodle",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sweet Sensations",
+          "items": [
+            {
+              "name": "Frosted Fudge Brownie",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Rainbow Sprinkles Bar",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "White Cake w/ Buttercream Icing",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GRILL SPECIAL",
+          "items": [
+            {
+              "name": "Cilantro Lime Rice",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fish Taco Base",
+              "flags": []
+            },
+            {
+              "name": "Lime Wedges",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Mahi Mahi for Tacos",
+              "flags": [
+                "fish"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Comfort Line",
+          "items": [
+            {
+              "name": "Broccoli Spears",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Chimichurri Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Corn on the Cob",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Loaded Mashed Potatoes",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "London Broil",
+              "flags": [
+                "beef",
+                "soy"
+              ]
+            },
+            {
+              "name": "Peas & Carrots",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TexMex Favorites",
+          "items": [
+            {
+              "name": "6\" Corn Tortilla",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Avocado Tomatillo Salsa",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Beef Taco Filling",
+              "flags": [
+                "beef",
+                "halal"
+              ]
+            },
+            {
+              "name": "Chile Con Queso",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pico de Gallo",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Refried Beans",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Jalapeno Pepper",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tortilla Chips",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Display Line",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Banana Pepper Rings",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Egg-free Mayonnaise",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Tomato Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Honey Wheat Bread",
+              "flags": [
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mayonnaise",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Mustard",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Potato Chip w/Trail Dust Seasoning",
+              "flags": [
+                "milk",
+                "soy"
+              ]
+            },
+            {
+              "name": "Shredded Romaine",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Provolone Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sliced Red Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Roast Turkey Breast",
+              "flags": []
+            },
+            {
+              "name": "Sriracha Mayonnaise",
+              "flags": [
+                "egg",
+                "sesame_seeds",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Thinly Sliced Ham",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "White Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vegan Line",
+          "items": [
+            {
+              "name": "Ancient Grains and Kale",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "California Mixed Vegetables",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Grilled Pesto Tofu",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Tuscan White Beans",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The Texas Grill",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Black Bean Quinoa Veggie Patty",
+              "flags": [
+                "halal",
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Grilled Chicken Sandwich",
+              "flags": [
+                "halal",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Hamburger",
+              "flags": [
+                "beef",
+                "halal",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Steak Cut French Fries",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Swiss Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Toppings for Burgers",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza Station",
+          "items": [
+            {
+              "name": "Breadstick",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cheese Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Italian Sausage",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Margherita Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Marinara Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Penne Pasta",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Plant-based \"Cheese\" Pizza",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Veggie Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FAST Line",
+          "items": [
+            {
+              "name": "Chimichurri Roasted Potatoes",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Carrots, Celery & Cucumber",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Hamburger",
+              "flags": [
+                "beef"
+              ]
+            },
+            {
+              "name": "Peas & Carrots",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

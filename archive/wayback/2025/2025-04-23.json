@@ -1,0 +1,753 @@
+{
+  "date": "2025-04-23",
+  "menus": [
+    {
+      "location": "Cypress Bend Cafe",
+      "location_id": "29708e40-624a-4ae2-b391-43855055a880",
+      "meal": "Breakfast",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-23T23:57:05Z",
+      "source": "https://web.archive.org/web/20250423235705/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=08&locationName=Cypress+Bend+Cafe+&naFlag=1",
+      "categories": [
+        {
+          "name": "Breakfast Entrees",
+          "items": [
+            {
+              "name": "Bacon Egg & Cheese Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Bacon, Egg & Cheese Burrito",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Bacon, Egg & Cheese Breakfast Taco",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Bean & Cheese Breakfast Taco",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Brisket, Egg & Cheese Burrito w/ Arbol Sauce",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chorizo Egg & Cheese Breakfast Taco",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chorizo, Egg & Cheese Burrito",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Ham Egg & Cheese Breakfast Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Plant Based Sausage Breakfast Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Plant Based Sausage Breakfast Burrito",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "name": "Chocolate Chip Brownie",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chocolate Croissant",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cinnamon Coffee Cake",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cinnamon Roll Homemade",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Fresh Butter Croissant",
+              "flags": [
+                "egg",
+                "milk",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Ham and Swiss Cheese Croissant",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Lemon Blueberry Scone",
+              "flags": [
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Spinach & Feta Bistro Pastry",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Strawberry Cream Cheese Danish",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Triple Chocolate Cookie",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go Salads",
+          "items": [
+            {
+              "name": "Caprese Chicken Focaccia Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "tree_nuts",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chamoy Fruit Cup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Hummus Snack Box",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mango & Granola Vanilla Yogurt Parfait",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mediterranean Quinoa Bowl",
+              "flags": []
+            },
+            {
+              "name": "Overnight Oats w/ Blueberries",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Peanut Butter & Jelly Sandwich",
+              "flags": [
+                "peanuts",
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Protein Snack Box",
+              "flags": [
+                "egg",
+                "milk"
+              ]
+            },
+            {
+              "name": "Rainbow Fruit Cup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sonora Chicken Wrap",
+              "flags": [
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Strawberry Spinach Salad w/ Grilled Chicken",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts"
+              ]
+            },
+            {
+              "name": "Tex Mex Bowl",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Cypress Bend Cafe",
+      "location_id": "29708e40-624a-4ae2-b391-43855055a880",
+      "meal": "Lunch",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-23T23:57:05Z",
+      "source": "https://web.archive.org/web/20250423235705/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=08&locationName=Cypress+Bend+Cafe+&naFlag=1",
+      "categories": [
+        {
+          "name": "Grill Entrees",
+          "items": [
+            {
+              "name": "Beef Patty",
+              "flags": []
+            },
+            {
+              "name": "Black Bean Burger",
+              "flags": [
+                "egg",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Caprese Grilled Cheese Sandwich",
+              "flags": []
+            },
+            {
+              "name": "Chicken Parmesan Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Grilled Chicken Tender Sandwich",
+              "flags": [
+                "egg",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Hamburger",
+              "flags": [
+                "beef",
+                "egg",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Hot Italian Sandwich",
+              "flags": [
+                "beef",
+                "milk",
+                "pork",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "House-Made Chicken Tenders",
+              "flags": [
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Nashville Hot Chicken Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Tater Tot Nachos w/ Beef Brisket",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Turkey Burger",
+              "flags": [
+                "egg",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Turkey Patty",
+              "flags": []
+            }
+          ]
+        },
+        {
+          "name": "Grill Sides",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Bacon",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Fried Egg",
+              "flags": [
+                "egg",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Fried Jalapenos",
+              "flags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Guacamole",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Pepper Jack Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Queso Blanco",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Sauteed Onions",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sweet Potato Fries",
+              "flags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Tater Tots",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Waffle Fries",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lunch Special",
+          "items": [
+            {
+              "name": "Buffalo Chicken Snack Wrap",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chicken Snack Wrap",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grill Specials",
+          "items": [
+            {
+              "name": "Barbeque Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Buffalo Sauce",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Jester City Market",
+      "location_id": "1707eb50-3d85-47ec-b04f-397c6a872614",
+      "meal": "Lunch/Dinner",
+      "date_from_capture_time": true,
+      "captured_at": "2025-04-24T00:51:43Z",
+      "source": "https://web.archive.org/web/20250424005143/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=05&locationName=Jester+City+Market&naFlag=1",
+      "categories": [
+        {
+          "name": "COLD GRAB & GO",
+          "items": [
+            {
+              "name": "Caprese Chicken Focaccia Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "tree_nuts",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chamoy Fruit Cup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Cheese Bistro Snack Box",
+              "flags": [
+                "milk",
+                "peanuts",
+                "sesame_seeds",
+                "soy",
+                "tree_nuts",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Classic Italian Focaccia Sandwich",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "pork",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Egg Salad Sandwich",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Gluten Free Chicken Bacon Cheddar Sandwich",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy"
+              ]
+            },
+            {
+              "name": "Greek Chicken Bowl",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Hummus Snack Box",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mango & Granola Vanilla Yogurt Parfait",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mediterranean Quinoa Bowl",
+              "flags": []
+            },
+            {
+              "name": "Mediterranean Style Sweet Potato & Hummus Wrap",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Overnight Oats w/ Blueberries",
+              "flags": [
+                "soy",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Peanut Butter & Jelly Sandwich",
+              "flags": [
+                "peanuts",
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Protein Snack Box",
+              "flags": [
+                "egg",
+                "milk"
+              ]
+            },
+            {
+              "name": "Rainbow Fruit Cup",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sonora Chicken Wrap",
+              "flags": [
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Spring Roll Bowl",
+              "flags": [
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Strawberry Spinach Salad w/ Grilled Chicken",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts"
+              ]
+            },
+            {
+              "name": "Strawberry Wheatberry Salad",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Tex Mex Bowl",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Tuna Pasta Salad, Egg Salad, Grapes & Crackers",
+              "flags": [
+                "egg",
+                "fish",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Whole Grain Ham & Swiss Sandwich",
+              "flags": [
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

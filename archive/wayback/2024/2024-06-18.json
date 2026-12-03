@@ -1,0 +1,803 @@
+{
+  "date": "2024-06-18",
+  "menus": [
+    {
+      "location": "Jesta' Pizza",
+      "location_id": "640f2995-7a36-44e0-9962-2114596470f8",
+      "meal": "Lunch",
+      "date_from_capture_time": true,
+      "captured_at": "2024-06-18T09:57:51Z",
+      "source": "https://web.archive.org/web/20240618095751/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=26&locationName=Jesta%27+Pizza&naFlag=1",
+      "categories": [
+        {
+          "name": "Toppings",
+          "items": [
+            {
+              "name": "Artichoke Hearts",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Beef Crumbles",
+              "flags": [
+                "beef",
+                "soy"
+              ]
+            },
+            {
+              "name": "Canadian Ham Slices",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Chicken Breast Strip",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Crispy Chopped Bacon Filling",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Diced Green Pepper",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Diced Tomato",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Feta Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Fresh Basil",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Fresh Spinach",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Gouda Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Italian Pork Sausage",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Jalapeno Pepper Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Jesta Cheese Blend",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Mushrooms",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Pepperoni Slices",
+              "flags": [
+                "beef",
+                "pork"
+              ]
+            },
+            {
+              "name": "Pineapple Tidbits",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Red Onion",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Ripe Olives",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sriracha Chicken Bites",
+              "flags": [
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Vegan \"Beef\" Crumbles",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Vegan \"Mozzarella Cheese\"",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza Crusts",
+          "items": [
+            {
+              "name": "Pizza Crust 10\"",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pizza Crust 16\"",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza Sauces",
+          "items": [
+            {
+              "name": "Alfredo Sauce",
+              "flags": [
+                "milk"
+              ]
+            },
+            {
+              "name": "BBQ Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Chipotle Pesto Sauce",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Tomato Sauce",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Finishing Sauces",
+          "items": [
+            {
+              "name": "Garlic Parmasan Sauce",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Red Hot Sauce",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sides",
+          "items": [
+            {
+              "name": "Cheesy Breadsticks",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Jesta Wings - 12 Pieces",
+              "flags": [
+                "soy"
+              ]
+            },
+            {
+              "name": "Jesta Wings - 8 Pieces",
+              "flags": [
+                "soy"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Jesta Specials",
+          "items": [
+            {
+              "name": "Caprese Grilled Cheese Sandwich",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cheese Pizza 16\"",
+              "flags": [
+                "egg",
+                "milk",
+                "sesame_seeds",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cheese Pizza",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Meat Lovers Pizza 10\"",
+              "flags": [
+                "beef",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pepperoni Pizza 16\"",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "pork",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pepperoni Pizza",
+              "flags": [
+                "beef",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "White Mac and Cheese",
+              "flags": [
+                "milk",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "name": "Cinnamon Breadsticks",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Littlefield Patio Cafe",
+      "location_id": "2828735d-a58d-4505-b781-13b4c72c4515",
+      "meal": "Breakfast",
+      "date_from_capture_time": true,
+      "captured_at": "2024-06-18T07:52:31Z",
+      "source": "https://web.archive.org/web/20240618075231/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=19&locationName=Littlefield+Patio+Cafe&naFlag=1",
+      "categories": [
+        {
+          "name": "Breakfast Offerings",
+          "items": [
+            {
+              "name": "Bacon, Egg & Cheese Breakfast Taco",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Bean & Cheese Breakfast Taco",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chorizo & Egg Breakfast Taco",
+              "flags": [
+                "egg",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Egg & Cheese Croissant",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Egg, Sausage & Cheese Croissant",
+              "flags": [
+                "egg",
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Potato, Egg & Cheese Breakfast Taco",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "name": "Blueberry Muffin",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Chocolate Chip Cookies 3 per bag",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Cinnamon Coffee Cake",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Ham and Cheese Croissant",
+              "flags": [
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Spinach & Feta Bistro Pastry",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Strawberry Cream Cheese Danish",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "tree_nuts",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Vegan Croissant",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go",
+          "items": [
+            {
+              "name": "Chocolate & Raspberry Coconut Yogurt Parfait",
+              "flags": [
+                "tree_nuts",
+                "vegan"
+              ]
+            },
+            {
+              "name": "Pineapple Fruit Cup",
+              "flags": [
+                "vegan"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Littlefield Patio Cafe",
+      "location_id": "2828735d-a58d-4505-b781-13b4c72c4515",
+      "meal": "Lunch",
+      "date_from_capture_time": true,
+      "captured_at": "2024-06-18T07:52:31Z",
+      "source": "https://web.archive.org/web/20240618075231/https://hf-foodpro.austin.utexas.edu/foodpro/shortmenu.aspx?sName=University+Housing+and+Dining&locationNum=19&locationName=Littlefield+Patio+Cafe&naFlag=1",
+      "categories": [
+        {
+          "name": "Grill",
+          "items": [
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "French Fries",
+              "flags": [
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Fresh Tomato Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Halal Grilled Chicken Breast",
+              "flags": []
+            },
+            {
+              "name": "Shredded Romaine",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Spicy Black Bean Burger",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Deli & Soup",
+          "items": [
+            {
+              "name": "12\" Spinach Tortilla",
+              "flags": [
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            },
+            {
+              "name": "American Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Applewood Smoked Turkey Breast",
+              "flags": []
+            },
+            {
+              "name": "Baby Swiss Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Cheddar Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Chicken Salad",
+              "flags": [
+                "egg",
+                "soy"
+              ]
+            },
+            {
+              "name": "Fresh Tomato Slices",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Ham Slices",
+              "flags": [
+                "pork"
+              ]
+            },
+            {
+              "name": "Mayonnaise",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Multi Grain Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Mustard",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Salami Slices",
+              "flags": [
+                "beef",
+                "pork"
+              ]
+            },
+            {
+              "name": "Shredded Romaine",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Pickles",
+              "flags": [
+                "vegan"
+              ]
+            },
+            {
+              "name": "Sliced Provolone Cheese",
+              "flags": [
+                "milk",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Swiss Cheese Slices",
+              "flags": [
+                "milk",
+                "soy",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Tuna Salad",
+              "flags": [
+                "egg",
+                "fish",
+                "soy"
+              ]
+            },
+            {
+              "name": "Turkey Club",
+              "flags": [
+                "milk",
+                "pork",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "White Bread",
+              "flags": [
+                "milk",
+                "soy",
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza",
+          "items": [
+            {
+              "name": "Cheese Pizza",
+              "flags": [
+                "egg",
+                "milk",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Pepperoni Pizza",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "pork",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go Salads",
+          "items": [
+            {
+              "name": "Almond & Blueberry Kale Side Salad w/ Balsamic",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Mediterranean Garden Salad",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts",
+                "vegetarian"
+              ]
+            },
+            {
+              "name": "Strawberry Spinach Salad w/ Grilled Chicken",
+              "flags": [
+                "milk",
+                "soy",
+                "tree_nuts"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grab & Go",
+          "items": [
+            {
+              "name": "Classic Italian Focaccia Sandwich",
+              "flags": [
+                "beef",
+                "egg",
+                "milk",
+                "pork",
+                "sesame_seeds",
+                "soy",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Egg Salad Sandwich",
+              "flags": [
+                "egg",
+                "soy",
+                "vegetarian",
+                "wheat"
+              ]
+            },
+            {
+              "name": "Gluten Free Turkey & Provolone Sandwich",
+              "flags": [
+                "milk"
+              ]
+            },
+            {
+              "name": "Mediterranean Style Vegan Wrap",
+              "flags": [
+                "vegan",
+                "wheat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
