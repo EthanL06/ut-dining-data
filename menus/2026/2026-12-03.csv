@@ -65,11 +65,11 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-03,Cypress Bend Cafe,29708e40-624a-4ae2-b391-43855055a880,Lunch,Add-ons,d258306a0aed,Hidden Valley Ranch Dressing
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,01dda8c2c5dc,Brazilian Black Beans
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,1a6c7d97d843,Chickpeas with Tomatoes
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,2c9bb0fba0c8,Chuckwagon Corn
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,41bb9282b3df,Cowboy Tofu Scrambled
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,1f3075a30413,Plant-based Breakfast Patty
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,5a3e847c52ca,Donut Holes
+2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Plant Based,21faa12e6eb2,Sauteed Zucchini
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,ea90e1940e90,Lemon Blueberry Scone
+2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Bakery,8c43f6de6084,Sugar Cookie Bar
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,c4f74f32758c,"6"" Flour Tortilla"
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,9ca698de531a,Country Style Gravy
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Breakfast Offerings,f5754f3532ea,French Toast
@@ -85,7 +85,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,03c86a88afda,Cantaloupe
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,0e0f43ce88bc,Coconut Milk Yogurt
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,adce70e127e5,Fresh Orange
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,b4d13369a55c,Fresh Strawberries
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,54eb1f19e1c9,Gala Apple
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,da083e11d7c6,Mango
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,Yogurt Bar,d39573738a5d,Sliced Peaches
@@ -97,7 +96,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,96be46d275e0,Southwestern Roasted Potatoes
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,a00bcac2e0c4,Beef Chili w/out Beans
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -156,11 +154,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Comfort Table,133cabde727c,Southern Fried Chicken
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,9f7708f4bb89,Caribbean Black Beans
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,7d76d7e0c765,Chile Con Queso
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,4fc419e638ae,Corn
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,14644ebd9baa,Lime Wedges
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,3652b631a44c,Nacho Toppings
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,6471882f6e69,Pork Al Pastor
-2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,d95b396ed2e3,Steamed White Rice
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,2a2564cf2191,Tortilla Chips
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,a36fc1be2660,Asian Spiced Noodles
 2026-12-03,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,95249e88d180,General Tso's Tofu
@@ -299,7 +294,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,fbdbdf4b22fe,Jasmine Rice
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,2cd1c54e55c1,Korean BBQ Sauce
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,00202150c98c,Lemongrass Beef Stir Fry
-2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,718c4abb24bf,Udon Noodles
+2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,b15d15f045d9,Rice Stick Noodles
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Wok,b8b4d2e38849,Vegetable Spring Rolls
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,7e6e2454b06f,Andouille Sausage
 2026-12-03,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Lunch,JCL Comfort Table,06c49ecc2c2d,Breaded Fried Okra
