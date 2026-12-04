@@ -334,20 +334,16 @@
               "name": "Beans de Charro"
             },
             {
-              "dish_id": "9455ee58d0a3",
-              "name": "Buffalo Tofu Scramble"
+              "dish_id": "fb86a313bcbd",
+              "name": "Edamame"
             },
             {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
             },
             {
-              "dish_id": "8d2d1687f6f7",
-              "name": "Purple Rice & Quinoa"
-            },
-            {
-              "dish_id": "443c9632b7cb",
-              "name": "Steamed Edamame w/ Roasted Mushrooms"
+              "dish_id": "2448be8318a8",
+              "name": "Singapore Vegetables"
             }
           ]
         },
@@ -357,6 +353,14 @@
             {
               "dish_id": "7ed2decadd52",
               "name": "Assorted Danish"
+            },
+            {
+              "dish_id": "b7ee649e435b",
+              "name": "Chocolate Chip Bar"
+            },
+            {
+              "dish_id": "a2602102c8cd",
+              "name": "Vegan Lemon Coffeecake Muffin"
             },
             {
               "dish_id": "df4904b981b4",
@@ -380,6 +384,10 @@
               "name": "Country Style Gravy"
             },
             {
+              "dish_id": "15a8ff2e61b6",
+              "name": "Diced Chicken"
+            },
+            {
               "dish_id": "a7a60d0d53cf",
               "name": "French Toast Sticks"
             },
@@ -394,6 +402,10 @@
             {
               "dish_id": "8bb163c43a25",
               "name": "Pancake Syrup"
+            },
+            {
+              "dish_id": "9dcb076a626c",
+              "name": "Pork Carnitas"
             },
             {
               "dish_id": "81b4e7dfb8fa",
@@ -442,12 +454,16 @@
               "name": "Gala Apple"
             },
             {
-              "dish_id": "11d42f90ace1",
-              "name": "Plain Greek Yogurt"
+              "dish_id": "6b6870095022",
+              "name": "Honeydew"
             },
             {
-              "dish_id": "20cf16c8735b",
-              "name": "Raspberries"
+              "dish_id": "da083e11d7c6",
+              "name": "Mango"
+            },
+            {
+              "dish_id": "11d42f90ace1",
+              "name": "Plain Greek Yogurt"
             },
             {
               "dish_id": "079dc4ba6a90",
@@ -784,10 +800,6 @@
               "name": "Couscous Quinoa Pilaf"
             },
             {
-              "dish_id": "ad5f86814a80",
-              "name": "Fresh Sauteed Kale"
-            },
-            {
               "dish_id": "e7bd9e804ff5",
               "name": "Pesto Chicken"
             },
@@ -800,10 +812,6 @@
         {
           "name": "Craft and Crave Chilled",
           "items": [
-            {
-              "dish_id": "e4f9f734ae2a",
-              "name": "Fresh Arugula"
-            },
             {
               "dish_id": "f687535961c0",
               "name": "Kalamata Olives"
@@ -2181,12 +2189,8 @@
           "name": "Breakfast Bakery",
           "items": [
             {
-              "dish_id": "7ed2decadd52",
-              "name": "Assorted Danish"
-            },
-            {
-              "dish_id": "5a3e847c52ca",
-              "name": "Donut Holes"
+              "dish_id": "df4904b981b4",
+              "name": "Vegan Pumpkin Muffin"
             }
           ]
         },
