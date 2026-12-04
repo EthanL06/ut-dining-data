@@ -1809,6 +1809,10 @@
           "name": "Craft and Crave",
           "items": [
             {
+              "dish_id": "646b5bd780f5",
+              "name": "Beef Taco"
+            },
+            {
               "dish_id": "1e8c4df375e9",
               "name": "Cilantro Lime Rice"
             },
@@ -1819,10 +1823,6 @@
             {
               "dish_id": "6abfedc6a0db",
               "name": "Southwest Black Beans"
-            },
-            {
-              "dish_id": "a7e98b6e9677",
-              "name": "Turkey Taco Filling"
             }
           ]
         },
