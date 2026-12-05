@@ -361,12 +361,20 @@
               "name": "Chicken Fried Steak Strips"
             },
             {
+              "dish_id": "f7cafcc3e9e7",
+              "name": "Chicken Picatta"
+            },
+            {
               "dish_id": "3e14cd1ed64e",
               "name": "Green Chile Gravy"
             },
             {
               "dish_id": "18a397f5121d",
               "name": "Homestyle Mashed Potatoes"
+            },
+            {
+              "dish_id": "44434ff224be",
+              "name": "Sauteed Green Beans w/ Red Chili Sauce"
             },
             {
               "dish_id": "76019c7a7b33",
@@ -388,6 +396,10 @@
             {
               "dish_id": "c7e313a8e630",
               "name": "Grilled Kale \"Hoppin' John\""
+            },
+            {
+              "dish_id": "44434ff224be",
+              "name": "Sauteed Green Beans w/ Red Chili Sauce"
             }
           ]
         },
@@ -675,8 +687,8 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "db0431a14c99",
-              "name": "Fried Green Beans"
+              "dish_id": "c1dbf32ed146",
+              "name": "Breaded Fried Okra"
             },
             {
               "dish_id": "273516fbd97c",
@@ -1207,12 +1219,12 @@
               "name": "Baked Chicken Crispitos"
             },
             {
-              "dish_id": "8b85f1db933a",
-              "name": "Corn on the Cob"
+              "dish_id": "f668a4855f39",
+              "name": "Beans de Charro"
             },
             {
-              "dish_id": "14c094d83edb",
-              "name": "Refried Beans"
+              "dish_id": "8b85f1db933a",
+              "name": "Corn on the Cob"
             },
             {
               "dish_id": "3b3afd2204d4",
@@ -1240,12 +1252,12 @@
               "name": "General Tso Cauliflower"
             },
             {
-              "dish_id": "bc1f575ce18d",
-              "name": "Miso Eggplant Steaks"
-            },
-            {
               "dish_id": "8c3bdb052a4a",
               "name": "Sesame Plant Based Stir Fry"
+            },
+            {
+              "dish_id": "8d9131378b52",
+              "name": "Spiced Apples"
             },
             {
               "dish_id": "e856231e8836",
@@ -1513,10 +1525,6 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "67dd2286c750",
-              "name": "Farfalle Pasta"
-            },
-            {
               "dish_id": "23e33d5511a9",
               "name": "Garlic Breadsticks"
             },
@@ -1527,6 +1535,10 @@
             {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "8304efb34d56",
+              "name": "Shell Pasta"
             }
           ]
         },
@@ -1570,6 +1582,10 @@
               "name": "Baby Carrots"
             },
             {
+              "dish_id": "f668a4855f39",
+              "name": "Beans de Charro"
+            },
+            {
               "dish_id": "d49a302ec726",
               "name": "Breaded Chicken Tender"
             },
@@ -1586,8 +1602,20 @@
               "name": "Fried Sidewinder Potatoes"
             },
             {
+              "dish_id": "e9cd600f33e2",
+              "name": "Harissa Roasted Vegetables"
+            },
+            {
               "dish_id": "d258306a0aed",
               "name": "Hidden Valley Ranch Dressing"
+            },
+            {
+              "dish_id": "752ff7694467",
+              "name": "Rosemary Chicken"
+            },
+            {
+              "dish_id": "e856231e8836",
+              "name": "Vegetable Lo Mein"
             }
           ]
         },
