@@ -74,8 +74,13 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,d0118aca9b97,Tri-Color Fusilli Noodles
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,b96cdd22ad96,Turkey Meatballs
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,557bf4d2ab46,Assorted Cookies
+2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,479da22d52e0,Blueberry Cookie Bar
+2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,6d22ef173810,Chocolate Cake w/ Chocolate Icing
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,1a880e6f215c,Chocolate Cupcake
+2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,41cf2b241df3,Coconut Blonde Brownies
+2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,4093f9f48efb,Lemon Drop Cupcake
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,1381213d71ef,Sour Cream Cake
+2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,246d45cfd2fb,Yellow Cupcake w/ Chocolate Icing
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,f2df28a8b7e2,Italian Sausage
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,c49c9f23feb3,Marinara Sauce
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,b5a13b4be30d,Sauteed Peppers & Onions
@@ -113,7 +118,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,8ec9a91c6016,Okra & Tomatoes
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,168bfff36115,Crispy Chopped Bacon
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -126,7 +130,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,109df4d46e25,Chopped Hard Boiled Eggs
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,33fd28825e0c,Chopped Romaine Lettuce
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,e636261236ad,Cucumber Slices
-2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,a5d7e4fb1cab,Kidney Beans
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,5e787e387199,Raw Broccoli Florets
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,ba89bbf45776,Roasted Red Pepper Strips
 2026-12-06,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,7cba68057675,Shredded Carrots
@@ -325,12 +328,12 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,81b4e7dfb8fa,Scrambled Eggs
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1455b0333fef,Western Style Potatoes
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,4e6bb67349e0,Baked Potato
+2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,20cb704b0e0e,Bulgogi Barbecue Beef Strips
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,97ab89ce6497,Chile Con Queso
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,e190fe219c32,Shredded Cheddar Cheese
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,aaf8a12541fa,Sliced Green Onion
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,10bbd17ac5b3,Sour Cream
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,601efb823e20,Tortilla Chips
-2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,fefadbda716c,Turkey Taco Filling
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,045f8b73d403,Whipped Margarine
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,2b89a0a5ecaf,Cheese Pizza
 2026-12-06,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,f5a98710c8dc,Pepperoni Pizza
