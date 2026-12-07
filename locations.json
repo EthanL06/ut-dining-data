@@ -45,7 +45,7 @@
           },
           {
             "open": 1630,
-            "close": 2200
+            "close": 2100
           }
         ]
       },
@@ -219,7 +219,7 @@
           },
           {
             "open": 1630,
-            "close": 2200
+            "close": 2100
           }
         ]
       },
@@ -324,13 +324,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1700,
-            "close": 2359
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -2894,13 +2889,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3464,13 +3454,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
