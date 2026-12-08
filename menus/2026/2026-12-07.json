@@ -500,6 +500,23 @@
       "meal": "Lunch",
       "categories": [
         {
+          "name": "Additional Offerings",
+          "items": [
+            {
+              "dish_id": "9ca698de531a",
+              "name": "Country Style Gravy"
+            },
+            {
+              "dish_id": "81b4e7dfb8fa",
+              "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "81b7e0475c33",
+              "name": "Tater Tots"
+            }
+          ]
+        },
+        {
           "name": "Baked Potato Bar",
           "items": [
             {
@@ -511,8 +528,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "707752f0b5e7",
+              "name": "Braised Beef Tips"
             },
             {
               "dish_id": "8af96e768556",
@@ -663,8 +680,16 @@
               "name": "Celery Sticks"
             },
             {
+              "dish_id": "7e86c160d9e2",
+              "name": "Deli Sliced Roast Turkey Breast"
+            },
+            {
               "dish_id": "dcb499a77c3c",
               "name": "Hummus"
+            },
+            {
+              "dish_id": "ffed66b00b95",
+              "name": "Mayonnaise"
             },
             {
               "dish_id": "9e66325036e7",
@@ -673,6 +698,14 @@
             {
               "dish_id": "be8f198beed9",
               "name": "Red Bliss Potato Salad"
+            },
+            {
+              "dish_id": "ec95da38f19e",
+              "name": "Sliced Ham"
+            },
+            {
+              "dish_id": "30bf89fa55e9",
+              "name": "Sriracha Mayonnaise"
             },
             {
               "dish_id": "203c83813828",
@@ -696,16 +729,8 @@
               "name": "Garlic Breadsticks"
             },
             {
-              "dish_id": "c3ddf64a04bd",
-              "name": "Italian Meatballs"
-            },
-            {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
-            },
-            {
-              "dish_id": "da8ba6d49490",
-              "name": "Penne Pasta"
             }
           ]
         },
@@ -719,6 +744,10 @@
             {
               "dish_id": "85f2880b2838",
               "name": "Chai Blondie"
+            },
+            {
+              "dish_id": "e973a7f3dcd9",
+              "name": "Oatmeal Cookie Sandwich"
             },
             {
               "dish_id": "0f1c2af764b6",
@@ -742,10 +771,6 @@
               "name": "Guacamole"
             },
             {
-              "dish_id": "94c676b7c1b6",
-              "name": "Homemade Roasted Salsa"
-            },
-            {
               "dish_id": "ad06727b5b57",
               "name": "Pico de Gallo"
             },
@@ -763,6 +788,14 @@
           "name": "Comfort Table",
           "items": [
             {
+              "dish_id": "69869ba54a85",
+              "name": "BBQ Chicken Drumsticks"
+            },
+            {
+              "dish_id": "707752f0b5e7",
+              "name": "Braised Beef Tips"
+            },
+            {
               "dish_id": "ccf779879112",
               "name": "Cauliflower and Raisin Curry"
             },
@@ -777,10 +810,6 @@
             {
               "dish_id": "4e926b13b050",
               "name": "Naan"
-            },
-            {
-              "dish_id": "f2ebd455c661",
-              "name": "Tandoori Style Chicken"
             }
           ]
         },
@@ -788,12 +817,16 @@
           "name": "Craft and Crave",
           "items": [
             {
-              "dish_id": "cb7794111c39",
-              "name": "Garlic Edamame"
-            },
-            {
               "dish_id": "f1450e75fee9",
               "name": "Green beans w/ Chili Crisp"
+            },
+            {
+              "dish_id": "0c88d524693b",
+              "name": "Sauteed Zucchini"
+            },
+            {
+              "dish_id": "3c68ff9c7267",
+              "name": "Shredded Red Cabbage"
             },
             {
               "dish_id": "7473784af333",
@@ -813,12 +846,12 @@
               "name": "Diced Cucumber"
             },
             {
-              "dish_id": "9225d77db39f",
-              "name": "Diced Red Onion"
-            },
-            {
               "dish_id": "73b8cbca4d5e",
               "name": "Diced Tomato"
+            },
+            {
+              "dish_id": "8bf7ac2f3f44",
+              "name": "Green Beans"
             },
             {
               "dish_id": "d0298d5a2784",
@@ -885,6 +918,10 @@
             {
               "dish_id": "028714e95328",
               "name": "Roasted Italian Vegetables"
+            },
+            {
+              "dish_id": "093e0324da64",
+              "name": "Sauteed Sliced Mushrooms"
             }
           ]
         },
@@ -962,6 +999,10 @@
           "name": "FAST Line",
           "items": [
             {
+              "dish_id": "d6d3dce3d6d6",
+              "name": "Baked Chicken Tender"
+            },
+            {
               "dish_id": "3f8b1776b314",
               "name": "Chicken and Butternut Squash Curry"
             },
@@ -972,10 +1013,6 @@
             {
               "dish_id": "b91dcbbdaf49",
               "name": "Jasmine Rice"
-            },
-            {
-              "dish_id": "bf421703c494",
-              "name": "Roasted Curried Cauliflower"
             }
           ]
         }
@@ -998,8 +1035,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "707752f0b5e7",
+              "name": "Braised Beef Tips"
             },
             {
               "dish_id": "8af96e768556",
@@ -1204,6 +1241,10 @@
               "name": "Chai Blondie"
             },
             {
+              "dish_id": "41cf2b241df3",
+              "name": "Coconut Blonde Brownies"
+            },
+            {
               "dish_id": "0f1c2af764b6",
               "name": "Red Velvet Cake w/ Cream Cheese Icing"
             }
@@ -1219,14 +1260,6 @@
             {
               "dish_id": "9cd525cebf6d",
               "name": "Achiote Pork"
-            },
-            {
-              "dish_id": "1ea75a49d916",
-              "name": "Guacamole"
-            },
-            {
-              "dish_id": "94c676b7c1b6",
-              "name": "Homemade Roasted Salsa"
             },
             {
               "dish_id": "ad06727b5b57",
@@ -1246,8 +1279,8 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "4001d930bce2",
-              "name": "Chicken Satay"
+              "dish_id": "707752f0b5e7",
+              "name": "Braised Beef Tips"
             },
             {
               "dish_id": "b7388768644e",
@@ -1256,10 +1289,6 @@
             {
               "dish_id": "4e926b13b050",
               "name": "Naan"
-            },
-            {
-              "dish_id": "e4ae0d6a248c",
-              "name": "Peanut Sauce"
             },
             {
               "dish_id": "e207c65daeb6",
@@ -1275,16 +1304,12 @@
           "name": "Craft and Crave",
           "items": [
             {
-              "dish_id": "cb7794111c39",
-              "name": "Garlic Edamame"
-            },
-            {
               "dish_id": "f1450e75fee9",
               "name": "Green beans w/ Chili Crisp"
             },
             {
-              "dish_id": "7473784af333",
-              "name": "Singapore Chili Shrimp"
+              "dish_id": "f36c9cfbb20c",
+              "name": "Seafood Blend"
             },
             {
               "dish_id": "34765687bf57",
@@ -1300,16 +1325,12 @@
               "name": "Diced Cucumber"
             },
             {
-              "dish_id": "9225d77db39f",
-              "name": "Diced Red Onion"
-            },
-            {
               "dish_id": "73b8cbca4d5e",
               "name": "Diced Tomato"
             },
             {
-              "dish_id": "d0298d5a2784",
-              "name": "Nori Seaweed"
+              "dish_id": "9e005a2cd08c",
+              "name": "Shredded Red Cabbage"
             },
             {
               "dish_id": "57cf8e00ec9e",
@@ -2020,10 +2041,6 @@
         {
           "name": "Plant Point",
           "items": [
-            {
-              "dish_id": "0d857c9a57e5",
-              "name": "Balsamic Herb Roasted Tomatoes"
-            },
             {
               "dish_id": "9eb719c601ef",
               "name": "Fresh Garlic & Basil Fettuccini"
