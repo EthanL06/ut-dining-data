@@ -504,6 +504,31 @@
       "meal": "Lunch",
       "categories": [
         {
+          "name": "Additional Offerings",
+          "items": [
+            {
+              "dish_id": "9ca698de531a",
+              "name": "Country Style Gravy"
+            },
+            {
+              "dish_id": "de2f75b94838",
+              "name": "Sausage Patty"
+            },
+            {
+              "dish_id": "81b4e7dfb8fa",
+              "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "932c0cf6437e",
+              "name": "Southern Buttermilk Biscuit"
+            },
+            {
+              "dish_id": "1455b0333fef",
+              "name": "Western Style Potatoes"
+            }
+          ]
+        },
+        {
           "name": "Baked Potato Bar",
           "items": [
             {
@@ -659,12 +684,12 @@
               "name": "Baby Carrots"
             },
             {
-              "dish_id": "7ba11ea67878",
-              "name": "Celery Sticks"
-            },
-            {
               "dish_id": "50975e01c29c",
               "name": "Chicken Caesar Salad"
+            },
+            {
+              "dish_id": "7e86c160d9e2",
+              "name": "Deli Sliced Roast Turkey Breast"
             },
             {
               "dish_id": "d4425ab862ec",
@@ -673,6 +698,10 @@
             {
               "dish_id": "c5e1507a50c8",
               "name": "Roasted Red Pepper Hummus"
+            },
+            {
+              "dish_id": "ec95da38f19e",
+              "name": "Sliced Ham"
             },
             {
               "dish_id": "706c8e623f53",
@@ -721,8 +750,16 @@
               "name": "Caramel Cheesecake Bar"
             },
             {
+              "dish_id": "14f6d3c5b539",
+              "name": "Dutch Chocolate Brownies with Icing"
+            },
+            {
               "dish_id": "5d58f7e385cc",
               "name": "Rainbow Sprinkles Bar"
+            },
+            {
+              "dish_id": "0f1c2af764b6",
+              "name": "Red Velvet Cake w/ Cream Cheese Icing"
             }
           ]
         },
@@ -732,6 +769,10 @@
             {
               "dish_id": "a4eb252b1029",
               "name": "Meatballs w/ Marinara"
+            },
+            {
+              "dish_id": "49c1e73d9bc5",
+              "name": "Sauteed Burgundy Mushrooms & Onions"
             },
             {
               "dish_id": "34e970fa3d81",
@@ -830,8 +871,8 @@
               "name": "Corn and Bean Chili"
             },
             {
-              "dish_id": "43b86de9c029",
-              "name": "Dorito Nacho Cheese Chips"
+              "dish_id": "c0541471192b",
+              "name": "Crushed Fritos"
             },
             {
               "dish_id": "3652b631a44c",
@@ -851,12 +892,12 @@
               "name": "Asian Spiced Noodles"
             },
             {
-              "dish_id": "0b1ab5cbc6a7",
-              "name": "Korean Braised Tofu"
+              "dish_id": "df4c22b8997d",
+              "name": "Bulgogi Fable Mushrooms"
             },
             {
-              "dish_id": "eede0953de61",
-              "name": "Korean Bulgogi Mushroom Strips"
+              "dish_id": "7cf1ddda1e69",
+              "name": "Hearts of Palm Panko Crusted Cake"
             },
             {
               "dish_id": "b888ac9c9f01",
@@ -1093,6 +1134,10 @@
               "name": "Fresh Orange"
             },
             {
+              "dish_id": "7bf14d945820",
+              "name": "Fruit Cocktail"
+            },
+            {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
             },
@@ -1172,12 +1217,28 @@
           "name": "Desserts",
           "items": [
             {
-              "dish_id": "8a31a3f8313d",
-              "name": "Caramel Cheesecake Bar"
+              "dish_id": "557bf4d2ab46",
+              "name": "Assorted Cookies"
+            },
+            {
+              "dish_id": "85f2880b2838",
+              "name": "Chai Blondie"
+            },
+            {
+              "dish_id": "f2d8522b3a3c",
+              "name": "Chocolate Chip Cake w/ Icing"
             },
             {
               "dish_id": "5d58f7e385cc",
               "name": "Rainbow Sprinkles Bar"
+            },
+            {
+              "dish_id": "1381213d71ef",
+              "name": "Sour Cream Cake"
+            },
+            {
+              "dish_id": "fc596e690956",
+              "name": "Sugar Cookie"
             }
           ]
         },
@@ -1193,12 +1254,12 @@
               "name": "Shredded Mozzarella Cheese"
             },
             {
-              "dish_id": "4f9bd466ff59",
-              "name": "Spicy Curly Fries"
+              "dish_id": "50b9e6a2b6b4",
+              "name": "Tater Tots"
             },
             {
-              "dish_id": "ca9601e905b7",
-              "name": "Steak Bun"
+              "dish_id": "d1c17d27fe74",
+              "name": "White Hamburger Bun"
             }
           ]
         },
@@ -1234,6 +1295,10 @@
         {
           "name": "Craft and Crave",
           "items": [
+            {
+              "dish_id": "1cb264758da0",
+              "name": "Basmati Rice"
+            },
             {
               "dish_id": "8d581ba48a67",
               "name": "Mediterranean Chicken"
@@ -1289,10 +1354,6 @@
               "name": "Corn and Bean Chili"
             },
             {
-              "dish_id": "43b86de9c029",
-              "name": "Dorito Nacho Cheese Chips"
-            },
-            {
               "dish_id": "3652b631a44c",
               "name": "Nacho Toppings"
             },
@@ -1305,10 +1366,6 @@
         {
           "name": "Plant Point",
           "items": [
-            {
-              "dish_id": "7094fa018acd",
-              "name": "6\" Corn Tortilla"
-            },
             {
               "dish_id": "009d4c2ae8dc",
               "name": "Chipotle Portobello Mushrooms"
@@ -1401,16 +1458,28 @@
               "name": "Beef Chili with Beans"
             },
             {
+              "dish_id": "33f426c87e8d",
+              "name": "Corn & Black Bean Salsa"
+            },
+            {
+              "dish_id": "48840d9d54a4",
+              "name": "Diced Onion"
+            },
+            {
               "dish_id": "f2290bddab36",
               "name": "Fast Line Chili Bar Topping"
             },
             {
-              "dish_id": "f3950c1ef8cf",
-              "name": "Roasted Corn"
+              "dish_id": "8bf7ac2f3f44",
+              "name": "Green Beans"
             },
             {
-              "dish_id": "bd254ef07d02",
-              "name": "Southwestern Cole Slaw Prep"
+              "dish_id": "8a52385c8bc0",
+              "name": "Jalapeno Pepper Slices"
+            },
+            {
+              "dish_id": "f3950c1ef8cf",
+              "name": "Roasted Corn"
             }
           ]
         }
@@ -3126,12 +3195,16 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "7414ac270ca9",
-              "name": "Chicken Alfredo Pasta Bake"
+              "dish_id": "ea58c99b5024",
+              "name": "Baby Kale"
             },
             {
               "dish_id": "23e33d5511a9",
               "name": "Garlic Breadsticks"
+            },
+            {
+              "dish_id": "0504b4684313",
+              "name": "Homemade Mac and Cheese"
             },
             {
               "dish_id": "f5ca630c5c16",
