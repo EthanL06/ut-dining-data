@@ -484,6 +484,31 @@
       "meal": "Lunch",
       "categories": [
         {
+          "name": "Additional Offerings",
+          "items": [
+            {
+              "dish_id": "235dfa3fdf1c",
+              "name": "Biscuit"
+            },
+            {
+              "dish_id": "715c803f1db3",
+              "name": "Crispy Bacon"
+            },
+            {
+              "dish_id": "8e7d53769869",
+              "name": "Peppered Cream Gravy"
+            },
+            {
+              "dish_id": "81b4e7dfb8fa",
+              "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "98973173eefb",
+              "name": "Shredded Hash Browns"
+            }
+          ]
+        },
+        {
           "name": "Baked Potato Bar",
           "items": [
             {
@@ -639,6 +664,14 @@
               "name": "Baby Carrots"
             },
             {
+              "dish_id": "01c5c70fc804",
+              "name": "Chimichurri Sauce"
+            },
+            {
+              "dish_id": "b0c10f3fbfbb",
+              "name": "Dried Apricots"
+            },
+            {
               "dish_id": "1e1885e20905",
               "name": "Horiatiki Salad"
             },
@@ -647,8 +680,20 @@
               "name": "Hummus"
             },
             {
+              "dish_id": "0e0615a18d8d",
+              "name": "Mayonnaise"
+            },
+            {
               "dish_id": "9e66325036e7",
               "name": "Ranch Style Dip"
+            },
+            {
+              "dish_id": "cfa9f201cbdf",
+              "name": "Salami Slices"
+            },
+            {
+              "dish_id": "ec95da38f19e",
+              "name": "Sliced Ham"
             },
             {
               "dish_id": "203c83813828",
@@ -756,8 +801,8 @@
           "name": "Craft and Crave",
           "items": [
             {
-              "dish_id": "0234bdb3c7d8",
-              "name": "Roasted Curry Green Beans"
+              "dish_id": "ec4ac5378141",
+              "name": "Korean Style Green Beans"
             },
             {
               "dish_id": "cca6c08f9ec9",
@@ -843,8 +888,8 @@
               "name": "Basmati Rice"
             },
             {
-              "dish_id": "404544e97ad8",
-              "name": "Chana Masala"
+              "dish_id": "b41613b3ed7d",
+              "name": "Roasted Italian Vegetables"
             },
             {
               "dish_id": "cb5b7a390d44",
@@ -1174,6 +1219,10 @@
             {
               "dish_id": "fab50180d4e3",
               "name": "Snickerdoodle Bar"
+            },
+            {
+              "dish_id": "0eff8de60bda",
+              "name": "Yellow Cake w/ Chocolate Icing"
             }
           ]
         },
@@ -2439,8 +2488,8 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "67dd2286c750",
-              "name": "Farfalle Pasta"
+              "dish_id": "e422e37ae5e6",
+              "name": "Elbow Pasta"
             },
             {
               "dish_id": "23e33d5511a9",
