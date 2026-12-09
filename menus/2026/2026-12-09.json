@@ -42,7 +42,7 @@
               "name": "French Toast"
             },
             {
-              "dish_id": "43dfbd803176",
+              "dish_id": "43ef96413dcf",
               "name": "Ham Egg & Cheese Breakfast Sandwich"
             },
             {
@@ -334,6 +334,10 @@
               "name": "Chipotle Meatless Chorizo with Fajita Vegetables"
             },
             {
+              "dish_id": "ec4ac5378141",
+              "name": "Korean Style Green Beans"
+            },
+            {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
             },
@@ -344,10 +348,6 @@
             {
               "dish_id": "c8aeb9ad9cc8",
               "name": "Roasted Italian Vegetables"
-            },
-            {
-              "dish_id": "4276feb86ed8",
-              "name": "Veggie Breakfast Scramble"
             }
           ]
         },
@@ -372,6 +372,10 @@
               "name": "Country Style Gravy"
             },
             {
+              "dish_id": "715c803f1db3",
+              "name": "Crispy Bacon"
+            },
+            {
               "dish_id": "7f9b14714718",
               "name": "Hard Boiled Egg"
             },
@@ -390,10 +394,6 @@
             {
               "dish_id": "98973173eefb",
               "name": "Shredded Hash Browns"
-            },
-            {
-              "dish_id": "7a72b40d6fab",
-              "name": "Sliced Breakfast Ham"
             },
             {
               "dish_id": "932c0cf6437e",
@@ -426,10 +426,6 @@
               "name": "Blueberries"
             },
             {
-              "dish_id": "03c86a88afda",
-              "name": "Cantaloupe"
-            },
-            {
               "dish_id": "69d4334f9b71",
               "name": "Fresh Cubed Pineapple"
             },
@@ -444,6 +440,10 @@
             {
               "dish_id": "0d02b95aa5c7",
               "name": "Mandarin Oranges"
+            },
+            {
+              "dish_id": "da083e11d7c6",
+              "name": "Mango"
             },
             {
               "dish_id": "11d42f90ace1",
@@ -495,8 +495,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "40fc7ccf990e",
+              "name": "Korean BBQ Beef"
             },
             {
               "dish_id": "8af96e768556",
@@ -639,10 +639,6 @@
               "name": "Baby Carrots"
             },
             {
-              "dish_id": "7ba11ea67878",
-              "name": "Celery Sticks"
-            },
-            {
               "dish_id": "1e1885e20905",
               "name": "Horiatiki Salad"
             },
@@ -672,16 +668,16 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "6f36985df296",
-              "name": "Farfalle Pasta"
-            },
-            {
               "dish_id": "23e33d5511a9",
               "name": "Garlic Breadsticks"
             },
             {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "d0118aca9b97",
+              "name": "Tri-Color Fusilli Noodles"
             },
             {
               "dish_id": "b96cdd22ad96",
@@ -810,12 +806,24 @@
               "name": "Chile Con Queso"
             },
             {
+              "dish_id": "1ea75a49d916",
+              "name": "Guacamole"
+            },
+            {
               "dish_id": "3652b631a44c",
               "name": "Nacho Toppings"
             },
             {
+              "dish_id": "7d2a72f2360b",
+              "name": "Pico de Gallo"
+            },
+            {
               "dish_id": "3d7324c3a176",
               "name": "Pork Carnitas"
+            },
+            {
+              "dish_id": "f078b2ff3ff5",
+              "name": "Salsa Verde"
             },
             {
               "dish_id": "3cb1ffec0be6",
@@ -934,12 +942,12 @@
               "name": "Jerk Chicken"
             },
             {
-              "dish_id": "cc387872e350",
-              "name": "Oven Baked Root Vegetables"
-            },
-            {
               "dish_id": "c1a1f8f36bec",
               "name": "Roasted Jerk Vegetables"
+            },
+            {
+              "dish_id": "edce636b47bc",
+              "name": "Roasted Sweet Potatoes"
             }
           ]
         }
