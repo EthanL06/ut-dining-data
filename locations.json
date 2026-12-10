@@ -2082,6 +2082,90 @@
     "meal_times": []
   },
   {
+    "id": "322b6d57-10ab-4aaa-93a7-27bcddec40e2",
+    "name": "Tikka House Express",
+    "colloquial_name": null,
+    "type": "Food & Drink",
+    "description": "An Indian counter upstairs in Dobie serving tikka masala, curry combos with rice and naan, and mango lassi.",
+    "address": "2021 Guadalupe St. Austin, TX 78712",
+    "latitude": 30.283327,
+    "longitude": -97.7413436,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.283327,-97.7413436",
+    "apple_maps_link": "https://maps.apple.com/?q=Tikka%20House%20Express&ll=30.283327,-97.7413436",
+    "image": "https://yrmylgizphirqqkzgbth.supabase.co/storage/v1/object/public/location-images/tikka-house-express.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2100
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
     "id": "b7ee00fe-027c-45bf-ab65-72a4ed1fb32f",
     "name": "Tower Burgers and Fries",
     "colloquial_name": "Tower Burger",
@@ -4314,6 +4398,310 @@
           {
             "open": 1100,
             "close": 1700
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "1fa49dec-effb-4179-9788-5242ac3f23ef",
+    "name": "Pinch",
+    "colloquial_name": null,
+    "type": "Food Truck",
+    "description": "A walk-up truck in the Dobie lot serving bento boxes with rice, veggies and your choice of fried chicken, teriyaki or tofu. Open late.",
+    "address": "2011 Whitis Ave Austin, TX 78705",
+    "latitude": 30.2835689,
+    "longitude": -97.7403352,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.2835689,-97.7403352",
+    "apple_maps_link": "https://maps.apple.com/?q=Pinch&ll=30.2835689,-97.7403352",
+    "image": "https://yrmylgizphirqqkzgbth.supabase.co/storage/v1/object/public/location-images/pinch.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "57886a77-958d-4ce6-8a26-86dad2789dff",
+    "name": "Gyro Delicious",
+    "colloquial_name": null,
+    "type": "Food Truck",
+    "description": "A Mediterranean truck in the Dobie lot serving gyros, kabob plates, falafel and gyro over rice. Open late.",
+    "address": "2011 Whitis Ave Austin, TX 78705",
+    "latitude": 30.2835837,
+    "longitude": -97.7404989,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.2835837,-97.7404989",
+    "apple_maps_link": "https://maps.apple.com/?q=Gyro%20Delicious&ll=30.2835837,-97.7404989",
+    "image": "https://yrmylgizphirqqkzgbth.supabase.co/storage/v1/object/public/location-images/gyro-delicious.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 0,
+            "close": 200
+          },
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1030,
+            "close": 2359
+          }
+        ]
+      }
+    },
+    "meal_times": []
+  },
+  {
+    "id": "2fd4a699-667c-4c2e-b34c-6d1a3f5107e7",
+    "name": "Pastissimo Pastatruck",
+    "colloquial_name": null,
+    "type": "Food Truck",
+    "description": "A pasta truck in the Dobie lot where you build your own bowl of pasta, sauce and toppings.",
+    "address": "2011 Whitis Ave Austin, TX 78705",
+    "latitude": 30.2835792,
+    "longitude": -97.7404061,
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=30.2835792,-97.7404061",
+    "apple_maps_link": "https://maps.apple.com/?q=Pastissimo%20Pastatruck&ll=30.2835792,-97.7404061",
+    "image": "https://yrmylgizphirqqkzgbth.supabase.co/storage/v1/object/public/location-images/pastissimo.jpg",
+    "has_menus": false,
+    "temporarily_closed": false,
+    "methods_of_payment": [
+      "Credit/Debit"
+    ],
+    "regular_service_hours": {
+      "friday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "monday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "sunday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "tuesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "saturday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "thursday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
+          }
+        ]
+      },
+      "wednesday": {
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 1100,
+            "close": 2359
           }
         ]
       }

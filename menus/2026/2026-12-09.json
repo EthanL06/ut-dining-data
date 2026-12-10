@@ -1004,6 +1004,15 @@
       "meal": "Dinner",
       "categories": [
         {
+          "name": "Miscellaneous",
+          "items": [
+            {
+              "dish_id": "5261878e65c9",
+              "name": "Chicken Strips"
+            }
+          ]
+        },
+        {
           "name": "Baked Potato Bar",
           "items": [
             {
@@ -1015,8 +1024,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "613ec9997afa",
+              "name": "Corn and Bean Chili"
             },
             {
               "dish_id": "8af96e768556",
@@ -1163,6 +1172,10 @@
               "name": "Celery Sticks"
             },
             {
+              "dish_id": "01c5c70fc804",
+              "name": "Chimichurri Sauce"
+            },
+            {
               "dish_id": "1e1885e20905",
               "name": "Horiatiki Salad"
             },
@@ -1171,8 +1184,20 @@
               "name": "Hummus"
             },
             {
+              "dish_id": "0e0615a18d8d",
+              "name": "Mayonnaise"
+            },
+            {
               "dish_id": "9e66325036e7",
               "name": "Ranch Style Dip"
+            },
+            {
+              "dish_id": "cfa9f201cbdf",
+              "name": "Salami Slices"
+            },
+            {
+              "dish_id": "ec95da38f19e",
+              "name": "Sliced Ham"
             },
             {
               "dish_id": "203c83813828",
@@ -1217,6 +1242,10 @@
               "name": "Apple Streusel Pie"
             },
             {
+              "dish_id": "f2d8522b3a3c",
+              "name": "Chocolate Chip Cake w/ Icing"
+            },
+            {
               "dish_id": "fab50180d4e3",
               "name": "Snickerdoodle Bar"
             },
@@ -1252,6 +1281,10 @@
             {
               "dish_id": "f490d919fc1d",
               "name": "Honey BBQ Sauce"
+            },
+            {
+              "dish_id": "6452b741159e",
+              "name": "Panko Crusted Plant-based Crab Cakes"
             }
           ]
         },
@@ -1259,20 +1292,24 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "3925f222c3ec",
-              "name": "Orzo Pilaf"
+              "dish_id": "87723f7ed072",
+              "name": "Dinner Roll"
             },
             {
-              "dish_id": "6c8b2e2e5a6b",
-              "name": "Peas & Carrots"
+              "dish_id": "ca18c671f984",
+              "name": "Mashed Yukon Gold Potatoes w/ Skin"
+            },
+            {
+              "dish_id": "ac55c69c7ba6",
+              "name": "Pesto Grilled Eggplant"
+            },
+            {
+              "dish_id": "32f7e4c3ba10",
+              "name": "Spiced Roasted Chickpeas"
             },
             {
               "dish_id": "d62176f87ae3",
               "name": "Turkey Pasta Carbonara"
-            },
-            {
-              "dish_id": "0bdbb97e4ed9",
-              "name": "Winter Vegetable Blend"
             }
           ]
         },
@@ -1355,16 +1392,12 @@
               "name": "Cajun Corn"
             },
             {
-              "dish_id": "169c693a3fb3",
-              "name": "Caribbean Curry Beans"
+              "dish_id": "3e9395588906",
+              "name": "Plant-based \"Fish\" Fillet"
             },
             {
               "dish_id": "f06fd72be042",
               "name": "Turnip Greens"
-            },
-            {
-              "dish_id": "e4875fa6ca9d",
-              "name": "Vegetable Jambalaya"
             }
           ]
         },
@@ -2557,16 +2590,16 @@
               "name": "Buttered Parsley New Potatoes"
             },
             {
-              "dish_id": "3f0532871288",
-              "name": "Cauliflower Lemonaise"
-            },
-            {
               "dish_id": "5e175da6e1d5",
               "name": "Manicotti w/ Tomato Sauce"
             },
             {
               "dish_id": "b499452f8911",
               "name": "Roasted Brussels Sprouts"
+            },
+            {
+              "dish_id": "670d738e4385",
+              "name": "Roasted Cauliflower"
             },
             {
               "dish_id": "752ff7694467",
@@ -2652,8 +2685,8 @@
               "name": "Baked Potato Soup"
             },
             {
-              "dish_id": "8215afce3db3",
-              "name": "Butternut Squash Soup"
+              "dish_id": "a9ad62bb44d7",
+              "name": "Cream of Mushroom Soup"
             },
             {
               "dish_id": "af67257f0714",
@@ -2758,6 +2791,10 @@
               "name": "Cantaloupe"
             },
             {
+              "dish_id": "b0a583b57036",
+              "name": "Coconut Milk Yogurt"
+            },
+            {
               "dish_id": "69d4334f9b71",
               "name": "Fresh Cubed Pineapple"
             },
@@ -2766,20 +2803,16 @@
               "name": "Fresh Orange"
             },
             {
+              "dish_id": "7bf14d945820",
+              "name": "Fruit Cocktail"
+            },
+            {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
             },
             {
-              "dish_id": "ca78715c1dce",
-              "name": "Mandarin Oranges"
-            },
-            {
               "dish_id": "382e1a953795",
               "name": "Plain Greek Yogurt"
-            },
-            {
-              "dish_id": "716b4d172535",
-              "name": "Vanilla Yogurt"
             }
           ]
         },
@@ -2825,10 +2858,6 @@
           "name": "Action Station",
           "items": [
             {
-              "dish_id": "ccf7c2319913",
-              "name": "Chicken Thigh for Stir Fry"
-            },
-            {
               "dish_id": "0b52ae9d8b00",
               "name": "Vegetable Egg Roll"
             },
@@ -2854,8 +2883,8 @@
               "name": "Roasted Ginger Bok Choy"
             },
             {
-              "dish_id": "206fb893eac7",
-              "name": "Yaki Soba Noodle"
+              "dish_id": "469ad1388d51",
+              "name": "Wild and Long Grain Rice"
             }
           ]
         },
