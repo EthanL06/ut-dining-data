@@ -174,7 +174,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,JCL Dining,de91ad3b-8fac-4494-9629-a6bb25eea48b,Dinner,JCL Salad Bar,9ae12a201c10,Sliced Red Onion
 2026-12-12,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: SALADS,259ffaba96c8,Greek Yogurt w/ Blueberry Compote & Granola
 2026-12-12,Jester City Market,1707eb50-3d85-47ec-b04f-397c6a872614,Lunch/Dinner,GRAB & GO: SALADS,90e7f80b1bcd,Melon Fruit Cup
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Bakery,5a3e847c52ca,Donut Holes
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Bakery,90c755c6d6c8,Blueberry Coffee Cake
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Breakfast Bakery,fd78da8f2f82,Cinnamon Sugar Donuts
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Soup n Co.,7c4d0074d63e,Hot Hearty Oatmeal
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,1d79f5dff792,Banana
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Yogurt Bar,326a62aebfc3,Blueberries
@@ -193,14 +194,14 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Craft and Crave,7bf02df26907,Sweet Potato Tater Tots
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Craft and Crave,4276feb86ed8,Veggie Breakfast Scramble
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,a1338d67ea9c,Breaded Zucchini Slices
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,db0431a14c99,Fried Green Beans
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,fe5a6f37a381,King Ranch Chicken
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,089d6e076de5,Ranch Style Chili Beans
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,76019c7a7b33,Southern Stewed Squash with Bacon
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,cf19b1b5f464,Roasted Butternut Squash
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,1afc48083690,Baked Sesame Tofu
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,b0ed0f604d4a,Garlic Chili Cauliflower
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,19d5f98958e8,Mediterranean Sweet Potatoes
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,c8fb4bf0ce9e,Roasted Italian Broccoli
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,5f1bdeccd85e,Roasted Sriracha Chickpeas
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,7cfdef48a75d,Sauteed Red Cabbage
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,e59b92a23ffe,Sesame Ginger Dressing
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,24637279fcb0,Steamed Quinoa
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,0459049872c5,American Cheese Slices
@@ -209,12 +210,14 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,4de9811ef42d,Fried Sidewinder Potatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,910e9989d82b,Halal Grilled Chicken
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,808671cb871d,Hamburger Patty
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,76b693e476ee,Hot Dog
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,61ca014f53e3,Hotdog Bun
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,325ee2e8a571,Shredded Romaine
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,525e1307a4a1,Sliced Onion
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,dd668da93ced,White Hamburger Bun
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,cd6a286b84f3,Caldo de Res
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,af67257f0714,Dinner Roll
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,865d6ca2e110,Potato & Leek Soup
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,dbd5c1fe6407,Irish Seafood Chowder
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,1e02d8ab2c84,Black Beans
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,546e2b6c4ab6,Cherry Tomatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Garden Bar,109df4d46e25,Chopped Hard Boiled Eggs
@@ -240,6 +243,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,382e1a953795,Plain Greek Yogurt
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,557bf4d2ab46,Assorted Cookies
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,1e8c6d05db69,Banana Foster Cupcake with Icing
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,ab913144af4e,Fudge Brownie
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,cd776491d0bb,Funnel Cake
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1d8e80bd8a43,"6"" Flour Tortilla"
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,b99cdc37a243,Housemade Buttermilk Pancakes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1f3075a30413,Plant-based Breakfast Patty
@@ -268,28 +273,30 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,093e0324da64,Sauteed Sliced Mushrooms
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,e65b89ae7805,Sauteed Zucchini
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,e5d7660f1fc2,Smoked Beef & Pork Rope Sausage
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,7a1677b1e5d4,Baked Scalloped Potatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,d3d4fb572683,Belgian Glazed Carrots
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,1c6d3d3bf90c,Chicken Fried Steak Strips
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,5578816639ba,Breaded Veal Parmesan
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,9ca698de531a,Country Style Gravy
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,d164e74b0994,Garlic Texas Toast
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,18a397f5121d,Homestyle Mashed Potatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,cb9d37489684,Key Biscayne Vegetables
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,407aa6f8a2ba,Brown Sugar Baked Beans
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,815f52ecb94b,Butternut Pasta
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,48104f791608,Fire Roasted Corn and Jalapeno
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,3361804f721b,Plant-based BBQ Mushrooms
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,8d2d1687f6f7,Purple Rice & Quinoa
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,0459049872c5,American Cheese Slices
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,09219306274d,Black Bean Quinoa Veggie Patty
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,ccc2d09da89c,Fresh Tomato Slices
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,4de9811ef42d,Fried Sidewinder Potatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,910e9989d82b,Halal Grilled Chicken
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,808671cb871d,Hamburger Patty
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,76b693e476ee,Hot Dog
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,61ca014f53e3,Hotdog Bun
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,325ee2e8a571,Shredded Romaine
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,525e1307a4a1,Sliced Onion
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,dd668da93ced,White Hamburger Bun
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,cd6a286b84f3,Caldo de Res
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,af67257f0714,Dinner Roll
-2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,865d6ca2e110,Potato & Leek Soup
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Soup n Co.,dbd5c1fe6407,Irish Seafood Chowder
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,1e02d8ab2c84,Black Beans
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,546e2b6c4ab6,Cherry Tomatoes
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Garden Bar,109df4d46e25,Chopped Hard Boiled Eggs
@@ -314,6 +321,8 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,54eb1f19e1c9,Gala Apple
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Yogurt Bar,382e1a953795,Plain Greek Yogurt
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,1e8c6d05db69,Banana Foster Cupcake with Icing
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,ab913144af4e,Fudge Brownie
+2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,cd776491d0bb,Funnel Cake
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,f421a7fa7a67,Zesty Lemon Cake
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,f52becf66745,Beef Taco
 2026-12-12,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,b458ed6d2442,Fire Roasted Corn and Jalapeno

@@ -342,10 +342,6 @@
               "name": "Plant-based Breakfast Patty"
             },
             {
-              "dish_id": "8d2d1687f6f7",
-              "name": "Purple Rice & Quinoa"
-            },
-            {
               "dish_id": "443c9632b7cb",
               "name": "Steamed Edamame w/ Roasted Mushrooms"
             }
@@ -368,16 +364,12 @@
               "name": "6\" Flour Tortilla"
             },
             {
-              "dish_id": "22b20a9e063e",
-              "name": "Bacon"
+              "dish_id": "ae01dff770de",
+              "name": "Ancient Grains and Kale"
             },
             {
               "dish_id": "9ca698de531a",
               "name": "Country Style Gravy"
-            },
-            {
-              "dish_id": "a7a60d0d53cf",
-              "name": "French Toast Sticks"
             },
             {
               "dish_id": "7f9b14714718",
@@ -398,6 +390,14 @@
             {
               "dish_id": "932c0cf6437e",
               "name": "Southern Buttermilk Biscuit"
+            },
+            {
+              "dish_id": "a1b72c7329eb",
+              "name": "Turkey Sausage Patty"
+            },
+            {
+              "dish_id": "65cbf9382677",
+              "name": "Waffles"
             }
           ]
         },
@@ -438,16 +438,12 @@
               "name": "Gala Apple"
             },
             {
+              "dish_id": "121a1146a888",
+              "name": "Honeydew"
+            },
+            {
               "dish_id": "11d42f90ace1",
               "name": "Plain Greek Yogurt"
-            },
-            {
-              "dish_id": "20cf16c8735b",
-              "name": "Raspberries"
-            },
-            {
-              "dish_id": "079dc4ba6a90",
-              "name": "Sliced Canned Pears"
             },
             {
               "dish_id": "f0605e411ff7",
@@ -624,10 +620,6 @@
             {
               "dish_id": "11d42f90ace1",
               "name": "Plain Greek Yogurt"
-            },
-            {
-              "dish_id": "20cf16c8735b",
-              "name": "Raspberries"
             },
             {
               "dish_id": "079dc4ba6a90",
@@ -864,6 +856,10 @@
               "name": "Fresh Tomato Slices"
             },
             {
+              "dish_id": "c337d5e0d940",
+              "name": "Golden Battered French Fries"
+            },
+            {
               "dish_id": "910e9989d82b",
               "name": "Halal Grilled Chicken"
             },
@@ -878,10 +874,6 @@
             {
               "dish_id": "525e1307a4a1",
               "name": "Sliced Onion"
-            },
-            {
-              "dish_id": "0f741fab8006",
-              "name": "Steak Cut French Fries"
             },
             {
               "dish_id": "7fca8b6e2df6",
@@ -1595,6 +1587,10 @@
           "name": "Breakfast Bakery",
           "items": [
             {
+              "dish_id": "5a3e847c52ca",
+              "name": "Donut Holes"
+            },
+            {
               "dish_id": "c78ee58290e2",
               "name": "Vegan Pear Coffee Cake Muffin"
             }
@@ -1675,8 +1671,12 @@
               "name": "Buffalo Tofu Scramble"
             },
             {
-              "dish_id": "a7a60d0d53cf",
-              "name": "French Toast Sticks"
+              "dish_id": "28c87ba58718",
+              "name": "Chorizo & Egg Scramble"
+            },
+            {
+              "dish_id": "02e4ee3ae472",
+              "name": "French Style Waffles"
             },
             {
               "dish_id": "d110fae426b7",
@@ -1703,12 +1703,12 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "17c69f931dbb",
-              "name": "Cajun Corn"
+              "dish_id": "ae01dff770de",
+              "name": "Ancient Grains and Kale"
             },
             {
-              "dish_id": "a085c17652e4",
-              "name": "Dirty Rice"
+              "dish_id": "c1dbf32ed146",
+              "name": "Breaded Fried Okra"
             },
             {
               "dish_id": "f671347f3e8e",
@@ -1752,8 +1752,8 @@
               "name": "Garlic Edamame"
             },
             {
-              "dish_id": "af29ee7a7509",
-              "name": "Roasted Asian Blend Vegetables"
+              "dish_id": "b888ac9c9f01",
+              "name": "Roasted Ginger Bok Choy"
             }
           ]
         },
@@ -1791,6 +1791,10 @@
             {
               "dish_id": "0f741fab8006",
               "name": "Steak Cut French Fries"
+            },
+            {
+              "dish_id": "13e17fc0bdad",
+              "name": "Turkey Burger"
             },
             {
               "dish_id": "dd668da93ced",
@@ -1945,6 +1949,10 @@
           "name": "Desserts",
           "items": [
             {
+              "dish_id": "cd776491d0bb",
+              "name": "Funnel Cake"
+            },
+            {
               "dish_id": "a0a8b3f194f4",
               "name": "Red Velvet Cake with Vanilla Icing"
             },
@@ -2006,6 +2014,10 @@
             {
               "dish_id": "9455ee58d0a3",
               "name": "Buffalo Tofu Scramble"
+            },
+            {
+              "dish_id": "28c87ba58718",
+              "name": "Chorizo & Egg Scramble"
             },
             {
               "dish_id": "a7a60d0d53cf",
@@ -2255,6 +2267,10 @@
             {
               "dish_id": "4c0258b8c0a7",
               "name": "Roasted Okra & Tomatoes w/ Curry Lime"
+            },
+            {
+              "dish_id": "e761718b1360",
+              "name": "Vegetable Samosa"
             }
           ]
         },
@@ -2409,6 +2425,10 @@
               "name": "Sliced Black Olives"
             },
             {
+              "dish_id": "0fc4321e2370",
+              "name": "Sliced Green Olives"
+            },
+            {
               "dish_id": "cba3d0b12ffa",
               "name": "Sliced Green Pepper"
             },
@@ -2479,6 +2499,10 @@
               "name": "Chocolate Cupcake with Vanilla Buttercream"
             },
             {
+              "dish_id": "cd776491d0bb",
+              "name": "Funnel Cake"
+            },
+            {
               "dish_id": "a0a8b3f194f4",
               "name": "Red Velvet Cake with Vanilla Icing"
             }
@@ -2513,8 +2537,20 @@
           "name": "Craft and Crave",
           "items": [
             {
+              "dish_id": "50ac2690baa6",
+              "name": "Asian Vegetable Mix"
+            },
+            {
+              "dish_id": "ebdd7b22295d",
+              "name": "Bulgogi Barbecue Beef Strips"
+            },
+            {
               "dish_id": "3497bbdbc74b",
               "name": "Italian Beef Stew"
+            },
+            {
+              "dish_id": "38f4834b5703",
+              "name": "Lotus Leaf Bao Bun"
             },
             {
               "dish_id": "1d8e876e308b",
@@ -2527,6 +2563,10 @@
             {
               "dish_id": "4619c8eab3e2",
               "name": "Shell Pasta"
+            },
+            {
+              "dish_id": "0a432698931e",
+              "name": "Udon Noodles"
             }
           ]
         },

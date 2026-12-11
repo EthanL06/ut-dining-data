@@ -347,7 +347,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Action Station,bf5cfee31b78,Migas
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Action Station,6fba4a4e39c6,Refried Beans
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,087f23c48655,Blackened Catfish
-2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,835579c45336,Braised Mixed Greens
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,298177d7207d,Caribbean Vegetables
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,da56f7b6b82d,Green and Gold Squash
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,761a0569d38b,Lemon Pepper Chicken
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,b362be9c9082,Trinity Potatoes
@@ -357,15 +357,18 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,eb378c2f0a6b,Gobi Aloo (Cauliflower & Potatoes)
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,58d7442d17ef,Pita Bread
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,59c4920a8673,Roasted Curried Cauliflower
-2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,b4542759f971,Sambharo Cabbage
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,d666d2cae954,Vegetable Tikki Croquette
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,0459049872c5,American Cheese Slices
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,ef5b17bbf2be,California Veggie Patty
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,ccc2d09da89c,Fresh Tomato Slices
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,6a920c1380ba,Gyro Meat
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,910e9989d82b,Halal Grilled Chicken
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,808671cb871d,Hamburger Patty
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,dcb499a77c3c,Hummus
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,a0cc11b8c35c,Seasoned French Fries
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,325ee2e8a571,Shredded Romaine
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,525e1307a4a1,Sliced Onion
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,f251cfe51837,Tzatziki Sauce
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,dd668da93ced,White Hamburger Bun
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,36ea258b42f0,Chicken Noodle Soup
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Soup n Co.,c579b74bc303,Corn Chowder
@@ -397,6 +400,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,d39573738a5d,Sliced Peaches
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Yogurt Bar,716b4d172535,Vanilla Yogurt
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,557bf4d2ab46,Assorted Cookies
+2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,cd776491d0bb,Funnel Cake
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Desserts,4093f9f48efb,Lemon Drop Cupcake
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,8d0d3aec5de3,Baby Carrots
 2026-12-14,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Mezze,7ba11ea67878,Celery Sticks
