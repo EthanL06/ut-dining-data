@@ -96,7 +96,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Breakfast,FAST Line,dbf1884d37f8,Shredded Hash Browns
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,168bfff36115,Crispy Chopped Bacon
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,40fc7ccf990e,Korean BBQ Beef
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -121,7 +121,9 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,03c86a88afda,Cantaloupe
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,69d4334f9b71,Fresh Cubed Pineapple
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,adce70e127e5,Fresh Orange
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,c6ef87c44954,Fresh Red Grapes
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,54eb1f19e1c9,Gala Apple
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,6b6870095022,Honeydew
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,11d42f90ace1,Plain Greek Yogurt
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,079dc4ba6a90,Sliced Canned Pears
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
@@ -137,8 +139,11 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,c3ddf64a04bd,Italian Meatballs
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,9cd36193f184,Marinara Sauce
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Pasta,d0118aca9b97,Tri-Color Fusilli Noodles
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,a0a8b3f194f4,Red Velvet Cake with Vanilla Icing
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,0ba0f12c444d,Pear Crisp
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,fab50180d4e3,Snickerdoodle Bar
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,8c43f6de6084,Sugar Cookie Bar
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,050e877a3ee1,Sugar Cookie Sandwich
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Desserts,c78ee58290e2,Vegan Pear Coffee Cake Muffin
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,e72754fff214,Ginger Garlic Jasmine Rice
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,dc10fcbe4811,Tandoori Chicken
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Action Station,941e8e42e3f1,Teardrop Naan Bread
@@ -154,13 +159,12 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,23fed94af2d6,Artichoke Hearts
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,33b0e507e8cb,Baby Spinach
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,1b24db3f2754,Lemon Wedges
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,19e5aa303586,Red Pepper Flakes
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Craft and Crave Chilled,e98aab7696cf,Shredded Parmesan Cheese
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,7d76d7e0c765,Chile Con Queso
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,3652b631a44c,Nacho Toppings
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,3d7324c3a176,Pork Carnitas
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,e3e68468d72e,Southwestern Black Beans
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,2a2564cf2191,Tortilla Chips
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,ff49fbbac799,Tortilla Chips
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,TexMex Favorites,78348254eb70,Tostada Shell
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,d3d4fb572683,Belgian Glazed Carrots
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,Plant Point,296887237dea,Grilled Pesto Tofu
@@ -188,7 +192,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,a75a1845f3da,Smoked Beef & Pork Rope Sausage
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,168bfff36115,Crispy Chopped Bacon
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,dfbdc6fd264f,Pork Carnitas
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -249,11 +253,12 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,1b24db3f2754,Lemon Wedges
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,19e5aa303586,Red Pepper Flakes
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,e98aab7696cf,Shredded Parmesan Cheese
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,2a20151d77d4,Beef Taco
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,7d76d7e0c765,Chile Con Queso
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,3652b631a44c,Nacho Toppings
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,3d7324c3a176,Pork Carnitas
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,e3e68468d72e,Southwestern Black Beans
-2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,2a2564cf2191,Tortilla Chips
+2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,ff49fbbac799,Tortilla Chips
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,78348254eb70,Tostada Shell
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,e510142c3d0c,Curry Lime Edamame
 2026-12-11,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,63b8443b0b51,Ginger Garlic Jasmine Rice
@@ -335,10 +340,10 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Craft and Crave,1f3075a30413,Plant-based Breakfast Patty
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Breakfast,Craft and Crave,81b4e7dfb8fa,Scrambled Eggs
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,ae01dff770de,Ancient Grains and Kale
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,c1dbf32ed146,Breaded Fried Okra
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,f671347f3e8e,HM Breaded Fried Catfish
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,1243a586e00f,Hushpuppies
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,3d38596156e8,Jerk Chicken
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,18594b888798,Roasted Corn Kernels
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Comfort Table,238e485c3474,Seasoned Collard Greens
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,02d61e099761,Asian Spiced Noodles
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,34e4b4f6f392,Baked Teriyaki Tofu
@@ -347,7 +352,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,4f9ccccfb10f,Garlic Edamame
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Plant Point,b888ac9c9f01,Roasted Ginger Bok Choy
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,0459049872c5,American Cheese Slices
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,ef5b17bbf2be,California Veggie Patty
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,09219306274d,Black Bean Quinoa Veggie Patty
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,ccc2d09da89c,Fresh Tomato Slices
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,910e9989d82b,Halal Grilled Chicken
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Texas Grill,808671cb871d,Hamburger Patty
@@ -399,16 +404,17 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,d7c3629192c9,Chicken & Cheese Quesadilla
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Action Station,73c0dea031bb,Green Chile Cheese Quesadilla
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1d8e80bd8a43,"6"" Flour Tortilla"
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,71487ca0a926,Bacon
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,9455ee58d0a3,Buffalo Tofu Scramble
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,28c87ba58718,Chorizo & Egg Scramble
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,a7a60d0d53cf,French Toast Sticks
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,b8859ac7f86b,French Toast
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,d110fae426b7,Hash Brown Patty
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1f3075a30413,Plant-based Breakfast Patty
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,81b4e7dfb8fa,Scrambled Eggs
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,a1b72c7329eb,Turkey Sausage Patty
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Craft and Crave,1455b0333fef,Western Style Potatoes
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,4e6bb67349e0,Baked Potato
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,eaaf5bd96f4e,Chicken w/  Mole
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,97ab89ce6497,Chile Con Queso
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,3d7324c3a176,Pork Carnitas
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,e190fe219c32,Shredded Cheddar Cheese
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,aaf8a12541fa,Sliced Green Onion
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,TexMex,10bbd17ac5b3,Sour Cream
@@ -439,10 +445,10 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pizza,1a9721f619ab,"Plant-based ""Cheese"" Pizza"
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,482c53704a8f,Alfredo Sauce
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,7414ac270ca9,Chicken Alfredo Pasta Bake
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,67dd2286c750,Farfalle Pasta
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,23e33d5511a9,Garlic Breadsticks
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,c3ddf64a04bd,Italian Meatballs
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,9cd36193f184,Marinara Sauce
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,Pasta,8304efb34d56,Shell Pasta
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,a4e9e54dd683,Balsamic Grilled Artichokes
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,6323f43bdc01,Garlic & Herb Grilled Eggplant
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,6ef4c7714c91,Gluten-Free Penne Pasta
@@ -452,9 +458,11 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Lunch,FAST Pantry,2ed2c221faa1,Purple Rice & Quinoa
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,d819ac79d7cd,Basmati Rice
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,7fb05545005a,Chana Aloo
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,91bdc6af4178,Chicken Tikka Masala
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,487e8527eb5a,Kalua Pork
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,23bc20035906,Pita Pocket
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,4c0258b8c0a7,Roasted Okra & Tomatoes w/ Curry Lime
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,4ba377282e9f,Rosemary Beef Stew
+2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,6701f2bd2f61,Rotisserie Chicken
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,e761718b1360,Vegetable Samosa
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,f977256a9b92,Broccoli w/ Red Peppers
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,8f18623ccca4,Corn on the Cob
@@ -522,7 +530,6 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,0a432698931e,Udon Noodles
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,4e6bb67349e0,Baked Potato
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,97ab89ce6497,Chile Con Queso
-2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,3d7324c3a176,Pork Carnitas
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,e190fe219c32,Shredded Cheddar Cheese
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,aaf8a12541fa,Sliced Green Onion
 2026-12-11,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,10bbd17ac5b3,Sour Cream
@@ -606,7 +613,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,6a52b660a899,Ham and Cheese Sandwich
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,94f3c7e792dd,Spicy Club Sandwich
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,75cdc58c7bca,The Big Baby
-2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,de80b49417c5,The Italian Sandwich
+2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,e8ae712aa8b8,The Italian Sandwich
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,9f041060cdd9,Toasted Cuban Sandwich
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,40c49992c407,Toasted Grilled Chicken Parm Sandwich
 2026-12-11,Littlefield Patio Cafe,2828735d-a58d-4505-b781-13b4c72c4515,Lunch,Deli & Soup,ea48aaf10e99,Turkey Roastbeef and Bacon Sandwich

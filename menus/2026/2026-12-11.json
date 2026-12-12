@@ -499,8 +499,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "40fc7ccf990e",
+              "name": "Korean BBQ Beef"
             },
             {
               "dish_id": "8af96e768556",
@@ -614,8 +614,16 @@
               "name": "Fresh Orange"
             },
             {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
+            },
+            {
+              "dish_id": "6b6870095022",
+              "name": "Honeydew"
             },
             {
               "dish_id": "11d42f90ace1",
@@ -693,12 +701,24 @@
           "name": "Desserts",
           "items": [
             {
-              "dish_id": "a0a8b3f194f4",
-              "name": "Red Velvet Cake with Vanilla Icing"
+              "dish_id": "0ba0f12c444d",
+              "name": "Pear Crisp"
+            },
+            {
+              "dish_id": "fab50180d4e3",
+              "name": "Snickerdoodle Bar"
+            },
+            {
+              "dish_id": "8c43f6de6084",
+              "name": "Sugar Cookie Bar"
             },
             {
               "dish_id": "050e877a3ee1",
               "name": "Sugar Cookie Sandwich"
+            },
+            {
+              "dish_id": "c78ee58290e2",
+              "name": "Vegan Pear Coffee Cake Muffin"
             }
           ]
         },
@@ -781,10 +801,6 @@
               "name": "Lemon Wedges"
             },
             {
-              "dish_id": "19e5aa303586",
-              "name": "Red Pepper Flakes"
-            },
-            {
               "dish_id": "e98aab7696cf",
               "name": "Shredded Parmesan Cheese"
             }
@@ -810,7 +826,7 @@
               "name": "Southwestern Black Beans"
             },
             {
-              "dish_id": "2a2564cf2191",
+              "dish_id": "ff49fbbac799",
               "name": "Tortilla Chips"
             },
             {
@@ -954,8 +970,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "dfbdc6fd264f",
+              "name": "Pork Carnitas"
             },
             {
               "dish_id": "8af96e768556",
@@ -1253,6 +1269,10 @@
           "name": "TexMex Favorites",
           "items": [
             {
+              "dish_id": "2a20151d77d4",
+              "name": "Beef Taco"
+            },
+            {
               "dish_id": "7d76d7e0c765",
               "name": "Chile Con Queso"
             },
@@ -1269,7 +1289,7 @@
               "name": "Southwestern Black Beans"
             },
             {
-              "dish_id": "2a2564cf2191",
+              "dish_id": "ff49fbbac799",
               "name": "Tortilla Chips"
             },
             {
@@ -1707,10 +1727,6 @@
               "name": "Ancient Grains and Kale"
             },
             {
-              "dish_id": "c1dbf32ed146",
-              "name": "Breaded Fried Okra"
-            },
-            {
               "dish_id": "f671347f3e8e",
               "name": "HM Breaded Fried Catfish"
             },
@@ -1721,6 +1737,10 @@
             {
               "dish_id": "3d38596156e8",
               "name": "Jerk Chicken"
+            },
+            {
+              "dish_id": "18594b888798",
+              "name": "Roasted Corn Kernels"
             },
             {
               "dish_id": "238e485c3474",
@@ -1765,8 +1785,8 @@
               "name": "American Cheese Slices"
             },
             {
-              "dish_id": "ef5b17bbf2be",
-              "name": "California Veggie Patty"
+              "dish_id": "09219306274d",
+              "name": "Black Bean Quinoa Veggie Patty"
             },
             {
               "dish_id": "ccc2d09da89c",
@@ -2008,10 +2028,6 @@
               "name": "6\" Flour Tortilla"
             },
             {
-              "dish_id": "71487ca0a926",
-              "name": "Bacon"
-            },
-            {
               "dish_id": "9455ee58d0a3",
               "name": "Buffalo Tofu Scramble"
             },
@@ -2020,8 +2036,8 @@
               "name": "Chorizo & Egg Scramble"
             },
             {
-              "dish_id": "a7a60d0d53cf",
-              "name": "French Toast Sticks"
+              "dish_id": "b8859ac7f86b",
+              "name": "French Toast"
             },
             {
               "dish_id": "d110fae426b7",
@@ -2034,6 +2050,14 @@
             {
               "dish_id": "81b4e7dfb8fa",
               "name": "Scrambled Eggs"
+            },
+            {
+              "dish_id": "a1b72c7329eb",
+              "name": "Turkey Sausage Patty"
+            },
+            {
+              "dish_id": "1455b0333fef",
+              "name": "Western Style Potatoes"
             }
           ]
         },
@@ -2045,12 +2069,12 @@
               "name": "Baked Potato"
             },
             {
-              "dish_id": "97ab89ce6497",
-              "name": "Chile Con Queso"
+              "dish_id": "eaaf5bd96f4e",
+              "name": "Chicken w/  Mole"
             },
             {
-              "dish_id": "3d7324c3a176",
-              "name": "Pork Carnitas"
+              "dish_id": "97ab89ce6497",
+              "name": "Chile Con Queso"
             },
             {
               "dish_id": "e190fe219c32",
@@ -2188,6 +2212,10 @@
               "name": "Chicken Alfredo Pasta Bake"
             },
             {
+              "dish_id": "67dd2286c750",
+              "name": "Farfalle Pasta"
+            },
+            {
               "dish_id": "23e33d5511a9",
               "name": "Garlic Breadsticks"
             },
@@ -2198,10 +2226,6 @@
             {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
-            },
-            {
-              "dish_id": "8304efb34d56",
-              "name": "Shell Pasta"
             }
           ]
         },
@@ -2257,8 +2281,8 @@
               "name": "Chana Aloo"
             },
             {
-              "dish_id": "91bdc6af4178",
-              "name": "Chicken Tikka Masala"
+              "dish_id": "487e8527eb5a",
+              "name": "Kalua Pork"
             },
             {
               "dish_id": "23bc20035906",
@@ -2267,6 +2291,14 @@
             {
               "dish_id": "4c0258b8c0a7",
               "name": "Roasted Okra & Tomatoes w/ Curry Lime"
+            },
+            {
+              "dish_id": "4ba377282e9f",
+              "name": "Rosemary Beef Stew"
+            },
+            {
+              "dish_id": "6701f2bd2f61",
+              "name": "Rotisserie Chicken"
             },
             {
               "dish_id": "e761718b1360",
@@ -2580,10 +2612,6 @@
             {
               "dish_id": "97ab89ce6497",
               "name": "Chile Con Queso"
-            },
-            {
-              "dish_id": "3d7324c3a176",
-              "name": "Pork Carnitas"
             },
             {
               "dish_id": "e190fe219c32",
@@ -2977,7 +3005,7 @@
               "name": "The Big Baby"
             },
             {
-              "dish_id": "de80b49417c5",
+              "dish_id": "e8ae712aa8b8",
               "name": "The Italian Sandwich"
             },
             {
