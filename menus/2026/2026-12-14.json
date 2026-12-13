@@ -1826,20 +1826,12 @@
               "name": "Fresh Tomato Slices"
             },
             {
-              "dish_id": "6a920c1380ba",
-              "name": "Gyro Meat"
-            },
-            {
               "dish_id": "910e9989d82b",
               "name": "Halal Grilled Chicken"
             },
             {
               "dish_id": "808671cb871d",
               "name": "Hamburger Patty"
-            },
-            {
-              "dish_id": "dcb499a77c3c",
-              "name": "Hummus"
             },
             {
               "dish_id": "a0cc11b8c35c",
@@ -1854,10 +1846,6 @@
               "name": "Sliced Onion"
             },
             {
-              "dish_id": "f251cfe51837",
-              "name": "Tzatziki Sauce"
-            },
-            {
               "dish_id": "dd668da93ced",
               "name": "White Hamburger Bun"
             }
@@ -1867,16 +1855,16 @@
           "name": "Soup n Co.",
           "items": [
             {
-              "dish_id": "36ea258b42f0",
-              "name": "Chicken Noodle Soup"
-            },
-            {
-              "dish_id": "c579b74bc303",
-              "name": "Corn Chowder"
+              "dish_id": "a9ad62bb44d7",
+              "name": "Cream of Mushroom Soup"
             },
             {
               "dish_id": "af67257f0714",
               "name": "Dinner Roll"
+            },
+            {
+              "dish_id": "dbd5c1fe6407",
+              "name": "Irish Seafood Chowder"
             }
           ]
         },
@@ -2033,6 +2021,31 @@
             {
               "dish_id": "203c83813828",
               "name": "Teardrop Naan Bread"
+            }
+          ]
+        },
+        {
+          "name": "Action Station",
+          "items": [
+            {
+              "dish_id": "bf91118e7284",
+              "name": "Falafel Bites"
+            },
+            {
+              "dish_id": "6a920c1380ba",
+              "name": "Gyro Meat"
+            },
+            {
+              "dish_id": "dcb499a77c3c",
+              "name": "Hummus"
+            },
+            {
+              "dish_id": "941e8e42e3f1",
+              "name": "Teardrop Naan Bread"
+            },
+            {
+              "dish_id": "f251cfe51837",
+              "name": "Tzatziki Sauce"
             }
           ]
         },
@@ -2196,10 +2209,6 @@
           "name": "Plant Point",
           "items": [
             {
-              "dish_id": "ef280044b2af",
-              "name": "Dijon Roasted Brussels Sprouts"
-            },
-            {
               "dish_id": "c1c73d9cf5b0",
               "name": "Lentil & Mushroom Bolognese"
             },
@@ -2214,10 +2223,6 @@
             {
               "dish_id": "e39b9817c586",
               "name": "Plant-based \"Chicken\" Parmesan"
-            },
-            {
-              "dish_id": "028714e95328",
-              "name": "Roasted Italian Vegetables"
             }
           ]
         },
