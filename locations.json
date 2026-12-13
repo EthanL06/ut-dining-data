@@ -54,17 +54,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          },
-          {
-            "open": 1630,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -209,17 +200,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          },
-          {
-            "open": 1630,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -421,13 +403,8 @@
         "timeRanges": []
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -699,13 +676,8 @@
         "timeRanges": []
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1100,
-            "close": 1600
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -1562,13 +1534,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1100,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -3331,13 +3298,8 @@
         ]
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1000,
-            "close": 2000
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,
@@ -3722,13 +3684,8 @@
         "timeRanges": []
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
         "isClosed": true,

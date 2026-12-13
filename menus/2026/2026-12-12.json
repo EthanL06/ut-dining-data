@@ -671,20 +671,20 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "8dad402bdd01",
-              "name": "BBQ Brisket Pre Prep Sliced"
-            },
-            {
               "dish_id": "9966bf59f055",
               "name": "BBQ Sauce"
             },
             {
-              "dish_id": "d538fb11cad7",
-              "name": "Cream Corn Style"
+              "dish_id": "e6937721adac",
+              "name": "Baked Tilapia"
             },
             {
-              "dish_id": "565a968ec892",
-              "name": "German Panfried Potatoes"
+              "dish_id": "cf4fc1ad794c",
+              "name": "Potato Chip w/Trail Dust Seasoning"
+            },
+            {
+              "dish_id": "105169e043a5",
+              "name": "Scandinavian Vegetables"
             },
             {
               "dish_id": "16487a5aebd4",
@@ -1413,16 +1413,16 @@
           "name": "Comfort Table",
           "items": [
             {
+              "dish_id": "505fc7f1a778",
+              "name": "Baked Chicken Parmesan"
+            },
+            {
               "dish_id": "7a1677b1e5d4",
               "name": "Baked Scalloped Potatoes"
             },
             {
               "dish_id": "d3d4fb572683",
               "name": "Belgian Glazed Carrots"
-            },
-            {
-              "dish_id": "5578816639ba",
-              "name": "Breaded Veal Parmesan"
             },
             {
               "dish_id": "9ca698de531a",
@@ -1614,10 +1614,6 @@
               "name": "Cantaloupe"
             },
             {
-              "dish_id": "b0a583b57036",
-              "name": "Coconut Milk Yogurt"
-            },
-            {
               "dish_id": "adce70e127e5",
               "name": "Fresh Orange"
             },
@@ -1636,6 +1632,10 @@
             {
               "dish_id": "382e1a953795",
               "name": "Plain Greek Yogurt"
+            },
+            {
+              "dish_id": "716b4d172535",
+              "name": "Vanilla Yogurt"
             }
           ]
         },
