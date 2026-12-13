@@ -10,24 +10,20 @@
           "name": "Breakfast Plant Based",
           "items": [
             {
+              "dish_id": "34e4b4f6f392",
+              "name": "Baked Teriyaki Tofu"
+            },
+            {
               "dish_id": "95d6aac6e4cf",
               "name": "Beans de Charro"
-            },
-            {
-              "dish_id": "b3c1cc71b029",
-              "name": "Chimichurri Tofu Scramble"
-            },
-            {
-              "dish_id": "f9683cbf9356",
-              "name": "Oven Baked Root Vegetables"
             },
             {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
             },
             {
-              "dish_id": "0db1fc494089",
-              "name": "White Northern Beans"
+              "dish_id": "e2724b35d55d",
+              "name": "Roasted Brussels Sprouts"
             }
           ]
         },
@@ -35,12 +31,16 @@
           "name": "Breakfast Bakery",
           "items": [
             {
-              "dish_id": "7ed2decadd52",
-              "name": "Assorted Danish"
+              "dish_id": "86d16c9e186b",
+              "name": "Blueberry Coffee Cake Muffin"
             },
             {
               "dish_id": "f66e4b5f1f49",
               "name": "Peach Coffee Cake"
+            },
+            {
+              "dish_id": "f421a7fa7a67",
+              "name": "Zesty Lemon Cake"
             }
           ]
         },
@@ -106,12 +106,12 @@
               "name": "Banana"
             },
             {
-              "dish_id": "03c86a88afda",
-              "name": "Cantaloupe"
-            },
-            {
               "dish_id": "adce70e127e5",
               "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
             },
             {
               "dish_id": "54eb1f19e1c9",
@@ -191,12 +191,12 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "1ef33c982cf3",
+              "name": "Bok Choy"
             },
             {
-              "dish_id": "8af96e768556",
-              "name": "Roasted Italian Broccoli"
+              "dish_id": "3d7324c3a176",
+              "name": "Pork Carnitas"
             },
             {
               "dish_id": "e190fe219c32",
@@ -283,10 +283,6 @@
             {
               "dish_id": "d29df0f8a7cb",
               "name": "Tuna"
-            },
-            {
-              "dish_id": "960849645539",
-              "name": "Tuna Salad"
             }
           ]
         },
@@ -298,12 +294,12 @@
               "name": "Banana"
             },
             {
-              "dish_id": "03c86a88afda",
-              "name": "Cantaloupe"
-            },
-            {
               "dish_id": "adce70e127e5",
               "name": "Fresh Orange"
+            },
+            {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
             },
             {
               "dish_id": "54eb1f19e1c9",
@@ -320,10 +316,6 @@
             {
               "dish_id": "11d42f90ace1",
               "name": "Plain Greek Yogurt"
-            },
-            {
-              "dish_id": "d39573738a5d",
-              "name": "Sliced Peaches"
             },
             {
               "dish_id": "f0605e411ff7",
@@ -347,10 +339,6 @@
               "name": "Marinara Sauce"
             },
             {
-              "dish_id": "d0118aca9b97",
-              "name": "Tri-Color Fusilli Noodles"
-            },
-            {
               "dish_id": "b96cdd22ad96",
               "name": "Turkey Meatballs"
             }
@@ -364,8 +352,20 @@
               "name": "Assorted Cookies"
             },
             {
-              "dish_id": "b7ee649e435b",
-              "name": "Chocolate Chip Bar"
+              "dish_id": "50dd21d6cba6",
+              "name": "Banana Foster Cupcake"
+            },
+            {
+              "dish_id": "a0a8b3f194f4",
+              "name": "Red Velvet Cake with Vanilla Icing"
+            },
+            {
+              "dish_id": "fab50180d4e3",
+              "name": "Snickerdoodle Bar"
+            },
+            {
+              "dish_id": "a9f727fbd6cc",
+              "name": "Vegan Peach Crisp"
             }
           ]
         },
@@ -481,10 +481,6 @@
               "name": "Halal Grilled Chicken"
             },
             {
-              "dish_id": "808671cb871d",
-              "name": "Hamburger Patty"
-            },
-            {
               "dish_id": "102d8879f9db",
               "name": "Shredded Romaine"
             },
@@ -508,10 +504,6 @@
             {
               "dish_id": "2b89a0a5ecaf",
               "name": "Cheese Pizza"
-            },
-            {
-              "dish_id": "906e18bfd4f1",
-              "name": "Chicken Alfredo Penne Bake"
             },
             {
               "dish_id": "f5a98710c8dc",
@@ -1400,6 +1392,10 @@
             {
               "dish_id": "b7ee649e435b",
               "name": "Chocolate Chip Bar"
+            },
+            {
+              "dish_id": "ab913144af4e",
+              "name": "Fudge Brownie"
             },
             {
               "dish_id": "cd776491d0bb",
