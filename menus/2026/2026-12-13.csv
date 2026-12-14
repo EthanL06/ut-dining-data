@@ -115,18 +115,18 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,8bf7ac2f3f44,Green Beans
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,9f4ad0e0546c,Roasted Cauliflower
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Lunch,FAST Line,ca8f105742c5,Sloppy Joe Sandwich
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,43bdd0520403,Blended Burger Patty
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,73b8cbca4d5e,Diced Tomato
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,a07c4fb4b0ae,Feta Cheese
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,e4f9f734ae2a,Fresh Arugula
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,f5aa21b5cb64,Greek Lemon Garlic Meatballs
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,4eabd87b4e51,Herbed Couscous
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,7b3e58bf3cd2,Honey Ginger Roasted Brussels Sprouts
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,f5ca630c5c16,Italian Sausage
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,a4ebd3b71bb7,Lemon Basil Vinaigrette Dressing
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,7d188ca5f5ce,Pickled Spiced Beets
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Additional Offerings,3933e36195c0,Roasted Yellow Italian Cauliflower
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,4e6bb67349e0,Baked Potato
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,21bd64d76800,Baked Sweet Potato
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,ae9b3d2eadc4,Pork Carnitas
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,fee405553c10,Beef Picadillo
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,8af96e768556,Roasted Italian Broccoli
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,e190fe219c32,Shredded Cheddar Cheese
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Baked Potato Bar,9d335601dcad,Sliced Green Onion
@@ -150,6 +150,7 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Garden Bar,960849645539,Tuna Salad
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,1d79f5dff792,Banana
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,adce70e127e5,Fresh Orange
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,c6ef87c44954,Fresh Red Grapes
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,54eb1f19e1c9,Gala Apple
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,da083e11d7c6,Mango
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,11d42f90ace1,Plain Greek Yogurt
@@ -157,31 +158,33 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Yogurt Bar,f0605e411ff7,Vanilla Yogurt
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,482c53704a8f,Alfredo Sauce
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,23e33d5511a9,Garlic Breadsticks
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,f5ca630c5c16,Italian Sausage
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,9cd36193f184,Marinara Sauce
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Pasta,d0118aca9b97,Tri-Color Fusilli Noodles
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,b7ee649e435b,Chocolate Chip Bar
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,4491ce5c9e7e,Chocolate Oreo Cloud Cake
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,f66e4b5f1f49,Peach Coffee Cake
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,a0a8b3f194f4,Red Velvet Cake with Vanilla Icing
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Desserts,bdc0523be575,Sugar Cookies
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,1c827552f2a3,Beef Burrito
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,0480f82b3c82,Beef Chili
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,5b09ad5139a5,Chile Con Queso
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Action Station,ad06727b5b57,Pico de Gallo
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,d819ac79d7cd,Basmati Rice
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,3ce0519928eb,Chicken Tikka Masala with Vegetables
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,b92987750ce4,Beef Picadillo
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,4e926b13b050,Naan
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,4c0258b8c0a7,Roasted Okra & Tomatoes w/ Curry Lime
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Comfort Table,e761718b1360,Vegetable Samosa
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave,608fcf082642,Plant-based Meatballs
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Craft and Crave Chilled,e4f9f734ae2a,Fresh Arugula
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,7d76d7e0c765,Chile Con Queso
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,3652b631a44c,Nacho Toppings
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,ff49fbbac799,Tortilla Chips
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,TexMex Favorites,43007b1ebe95,White Chicken Chili
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,6bf61c5c7ef7,Corn
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,685fbe620bd0,Curry Coconut Mixed Vegetables
-2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,0b1ab5cbc6a7,Korean Braised Tofu
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,21a33f7929cb,Mediterranean Roasted Veggies
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,e59b92a23ffe,Sesame Ginger Dressing
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,Plant Point,24637279fcb0,Steamed Quinoa
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,d249eecbede2,American Cheese Slices
+2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,43bdd0520403,Blended Burger Patty
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,ef5b17bbf2be,California Veggie Patty
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,9e4d0386c587,Fresh Tomato Slices
 2026-12-13,J2 Dining,feb48836-df0e-4bbe-bdc8-b0a64df9c086,Dinner,The Texas Grill,910e9989d82b,Halal Grilled Chicken
@@ -327,13 +330,13 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,a044ad50e515,Lemon Basil Rice
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,61de9e8e8f69,Sauteed Balsamic Mushrooms
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,b5667cdfb110,Sauteed Red Peppers and Purple Onions
-2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,15985315b2db,Tortellini w/ Pesto Sauce
+2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Comfort Table,0c6ae0aec7c6,Whole Baby Carrots
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,bfe01e588dfe,Basmati Rice
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,9eeacf23f93e,Caribbean Vegetables
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,7665cdfca224,Chana Aloo
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,58d7442d17ef,Pita Bread
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,cb899a98ab38,Seasoned Lentils
-2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,2d04fa2195d4,Tofu Saag
+2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Plant Point,780c6dbc2f13,Sesame Fried Tofu
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,0459049872c5,American Cheese Slices
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,d3b4f0f8ea50,BRATS AND KRAUT
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Texas Grill,ef5b17bbf2be,California Veggie Patty
@@ -374,11 +377,11 @@ date,location,location_id,meal,category,dish_id,dish_name
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,cd776491d0bb,Funnel Cake
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Desserts,273bc1b390c8,Oreo Midnight Cake
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,d819ac79d7cd,Basmati Rice
-2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,f2ebd455c661,Tandoori Style Chicken
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,941e8e42e3f1,Teardrop Naan Bread
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Action Station,4e539e00b42e,Tomato Chutney
+2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,Craft and Crave,1c827552f2a3,Beef Burrito
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,4e6bb67349e0,Baked Potato
-2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,1c827552f2a3,Beef Burrito
+2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,3f9678646db7,Bulgogi Pork
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,97ab89ce6497,Chile Con Queso
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,e190fe219c32,Shredded Cheddar Cheese
 2026-12-13,Kins Dining,b39abf07-d72f-4d91-9a7f-a447e04ad0c2,Dinner,TexMex,aaf8a12541fa,Sliced Green Onion

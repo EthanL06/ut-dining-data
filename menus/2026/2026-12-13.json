@@ -588,10 +588,6 @@
           "name": "Additional Offerings",
           "items": [
             {
-              "dish_id": "43bdd0520403",
-              "name": "Blended Burger Patty"
-            },
-            {
               "dish_id": "73b8cbca4d5e",
               "name": "Diced Tomato"
             },
@@ -600,16 +596,20 @@
               "name": "Feta Cheese"
             },
             {
+              "dish_id": "e4f9f734ae2a",
+              "name": "Fresh Arugula"
+            },
+            {
+              "dish_id": "f5aa21b5cb64",
+              "name": "Greek Lemon Garlic Meatballs"
+            },
+            {
               "dish_id": "4eabd87b4e51",
               "name": "Herbed Couscous"
             },
             {
               "dish_id": "7b3e58bf3cd2",
               "name": "Honey Ginger Roasted Brussels Sprouts"
-            },
-            {
-              "dish_id": "f5ca630c5c16",
-              "name": "Italian Sausage"
             },
             {
               "dish_id": "a4ebd3b71bb7",
@@ -637,8 +637,8 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "ae9b3d2eadc4",
-              "name": "Pork Carnitas"
+              "dish_id": "fee405553c10",
+              "name": "Beef Picadillo"
             },
             {
               "dish_id": "8af96e768556",
@@ -748,6 +748,10 @@
               "name": "Fresh Orange"
             },
             {
+              "dish_id": "c6ef87c44954",
+              "name": "Fresh Red Grapes"
+            },
+            {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
             },
@@ -781,6 +785,10 @@
               "name": "Garlic Breadsticks"
             },
             {
+              "dish_id": "f5ca630c5c16",
+              "name": "Italian Sausage"
+            },
+            {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
             },
@@ -794,12 +802,20 @@
           "name": "Desserts",
           "items": [
             {
-              "dish_id": "b7ee649e435b",
-              "name": "Chocolate Chip Bar"
-            },
-            {
               "dish_id": "4491ce5c9e7e",
               "name": "Chocolate Oreo Cloud Cake"
+            },
+            {
+              "dish_id": "f66e4b5f1f49",
+              "name": "Peach Coffee Cake"
+            },
+            {
+              "dish_id": "a0a8b3f194f4",
+              "name": "Red Velvet Cake with Vanilla Icing"
+            },
+            {
+              "dish_id": "bdc0523be575",
+              "name": "Sugar Cookies"
             }
           ]
         },
@@ -832,8 +848,8 @@
               "name": "Basmati Rice"
             },
             {
-              "dish_id": "3ce0519928eb",
-              "name": "Chicken Tikka Masala with Vegetables"
+              "dish_id": "b92987750ce4",
+              "name": "Beef Picadillo"
             },
             {
               "dish_id": "4e926b13b050",
@@ -846,24 +862,6 @@
             {
               "dish_id": "e761718b1360",
               "name": "Vegetable Samosa"
-            }
-          ]
-        },
-        {
-          "name": "Craft and Crave",
-          "items": [
-            {
-              "dish_id": "608fcf082642",
-              "name": "Plant-based Meatballs"
-            }
-          ]
-        },
-        {
-          "name": "Craft and Crave Chilled",
-          "items": [
-            {
-              "dish_id": "e4f9f734ae2a",
-              "name": "Fresh Arugula"
             }
           ]
         },
@@ -900,8 +898,8 @@
               "name": "Curry Coconut Mixed Vegetables"
             },
             {
-              "dish_id": "0b1ab5cbc6a7",
-              "name": "Korean Braised Tofu"
+              "dish_id": "21a33f7929cb",
+              "name": "Mediterranean Roasted Veggies"
             },
             {
               "dish_id": "e59b92a23ffe",
@@ -919,6 +917,10 @@
             {
               "dish_id": "d249eecbede2",
               "name": "American Cheese Slices"
+            },
+            {
+              "dish_id": "43bdd0520403",
+              "name": "Blended Burger Patty"
             },
             {
               "dish_id": "ef5b17bbf2be",
@@ -1663,8 +1665,8 @@
               "name": "Sauteed Red Peppers and Purple Onions"
             },
             {
-              "dish_id": "15985315b2db",
-              "name": "Tortellini w/ Pesto Sauce"
+              "dish_id": "0c6ae0aec7c6",
+              "name": "Whole Baby Carrots"
             }
           ]
         },
@@ -1692,8 +1694,8 @@
               "name": "Seasoned Lentils"
             },
             {
-              "dish_id": "2d04fa2195d4",
-              "name": "Tofu Saag"
+              "dish_id": "780c6dbc2f13",
+              "name": "Sesame Fried Tofu"
             }
           ]
         },
@@ -1886,16 +1888,21 @@
               "name": "Basmati Rice"
             },
             {
-              "dish_id": "f2ebd455c661",
-              "name": "Tandoori Style Chicken"
-            },
-            {
               "dish_id": "941e8e42e3f1",
               "name": "Teardrop Naan Bread"
             },
             {
               "dish_id": "4e539e00b42e",
               "name": "Tomato Chutney"
+            }
+          ]
+        },
+        {
+          "name": "Craft and Crave",
+          "items": [
+            {
+              "dish_id": "1c827552f2a3",
+              "name": "Beef Burrito"
             }
           ]
         },
@@ -1907,8 +1914,8 @@
               "name": "Baked Potato"
             },
             {
-              "dish_id": "1c827552f2a3",
-              "name": "Beef Burrito"
+              "dish_id": "3f9678646db7",
+              "name": "Bulgogi Pork"
             },
             {
               "dish_id": "97ab89ce6497",
