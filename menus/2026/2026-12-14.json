@@ -330,6 +330,14 @@
           "name": "Breakfast Plant Based",
           "items": [
             {
+              "dish_id": "b3c1cc71b029",
+              "name": "Chimichurri Tofu Scramble"
+            },
+            {
+              "dish_id": "da56f7b6b82d",
+              "name": "Green and Gold Squash"
+            },
+            {
               "dish_id": "d121660b5a19",
               "name": "Lentil and Mushroom Ragu"
             },
@@ -338,22 +346,18 @@
               "name": "Pea-Chorizo, Sweet Potato & Kale Taco Filling"
             },
             {
-              "dish_id": "601fe5847ddd",
-              "name": "Pesto Tofu Scramble"
-            },
-            {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
-            },
-            {
-              "dish_id": "c8aeb9ad9cc8",
-              "name": "Roasted Italian Vegetables"
             }
           ]
         },
         {
           "name": "Breakfast Bakery",
           "items": [
+            {
+              "dish_id": "7ed2decadd52",
+              "name": "Assorted Danish"
+            },
             {
               "dish_id": "86d16c9e186b",
               "name": "Blueberry Coffee Cake Muffin"
@@ -446,10 +450,6 @@
               "name": "Plain Greek Yogurt"
             },
             {
-              "dish_id": "d39573738a5d",
-              "name": "Sliced Peaches"
-            },
-            {
               "dish_id": "f0605e411ff7",
               "name": "Vanilla Yogurt"
             }
@@ -507,16 +507,16 @@
               "name": "Baked Sweet Potato"
             },
             {
-              "dish_id": "168bfff36115",
-              "name": "Crispy Chopped Bacon"
+              "dish_id": "5be8189f4581",
+              "name": "Hot Beef for Italian Sandwiches"
             },
             {
               "dish_id": "8af96e768556",
               "name": "Roasted Italian Broccoli"
             },
             {
-              "dish_id": "e190fe219c32",
-              "name": "Shredded Cheddar Cheese"
+              "dish_id": "941ddd540fd3",
+              "name": "Shredded Monterey Jack Cheese"
             },
             {
               "dish_id": "9d335601dcad",
@@ -684,20 +684,20 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "23e33d5511a9",
-              "name": "Garlic Breadsticks"
+              "dish_id": "1e364ac57943",
+              "name": "Diced Chicken"
             },
             {
-              "dish_id": "c3ddf64a04bd",
-              "name": "Italian Meatballs"
+              "dish_id": "23e33d5511a9",
+              "name": "Garlic Breadsticks"
             },
             {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
             },
             {
-              "dish_id": "da8ba6d49490",
-              "name": "Penne Pasta"
+              "dish_id": "d0118aca9b97",
+              "name": "Tri-Color Fusilli Noodles"
             }
           ]
         },
@@ -734,6 +734,10 @@
               "name": "Potato Slider Bun"
             },
             {
+              "dish_id": "31a457df97bb",
+              "name": "Sauteed Diced Peppers & Onions"
+            },
+            {
               "dish_id": "d365f95eb9b5",
               "name": "Sliced Provolone Cheese"
             },
@@ -747,34 +751,34 @@
           "name": "Comfort Table",
           "items": [
             {
-              "dish_id": "6eb6d5afbc4d",
-              "name": "Chuckwagon Corn"
+              "dish_id": "b62a0648c313",
+              "name": "Bolillo Sandwich Roll"
             },
             {
               "dish_id": "f2ac8c9bf005",
               "name": "DJ's Baked Lemon Tilapia"
             },
             {
-              "dish_id": "a04c0816862c",
-              "name": "French Baguette"
+              "dish_id": "9e61855ab042",
+              "name": "Ginger Carrots"
             },
             {
               "dish_id": "2ae83e8f1164",
               "name": "Lavender Rice Pilaf"
             },
             {
-              "dish_id": "d04918ee1d69",
-              "name": "Roasted Baby Carrots w/ Thyme"
+              "dish_id": "028714e95328",
+              "name": "Roasted Italian Vegetables"
+            },
+            {
+              "dish_id": "162cb2a7f481",
+              "name": "Roasted Yellow Italian Cauliflower"
             }
           ]
         },
         {
           "name": "Craft and Crave",
           "items": [
-            {
-              "dish_id": "cb7794111c39",
-              "name": "Garlic Edamame"
-            },
             {
               "dish_id": "26ed891f0b48",
               "name": "Ginger Garlic Jasmine Rice"
@@ -784,8 +788,8 @@
               "name": "Lemongrass Chicken Thigh"
             },
             {
-              "dish_id": "24ff2edd65d3",
-              "name": "Sauteed Vegatbles w/Red Chili Sauce"
+              "dish_id": "63378c20619d",
+              "name": "Roasted Brussels Sprouts"
             }
           ]
         },
@@ -898,6 +902,10 @@
             {
               "dish_id": "808671cb871d",
               "name": "Hamburger Patty"
+            },
+            {
+              "dish_id": "e711c51d9999",
+              "name": "Mushroom Blended Burger"
             },
             {
               "dish_id": "102d8879f9db",
@@ -1611,16 +1619,16 @@
               "name": "6\" Flour Tortilla"
             },
             {
-              "dish_id": "bfe2380ef567",
-              "name": "Pesto Tofu Scramble"
-            },
-            {
               "dish_id": "1f3075a30413",
               "name": "Plant-based Breakfast Patty"
             },
             {
               "dish_id": "c8aeb9ad9cc8",
               "name": "Roasted Italian Vegetables"
+            },
+            {
+              "dish_id": "1acee80123b5",
+              "name": "Tofu Scramble"
             },
             {
               "dish_id": "4276feb86ed8",
@@ -1631,6 +1639,10 @@
         {
           "name": "Breakfast Bakery",
           "items": [
+            {
+              "dish_id": "86d16c9e186b",
+              "name": "Blueberry Coffee Cake Muffin"
+            },
             {
               "dish_id": "a00dfa262bb6",
               "name": "Coconut Streusel Coffee Cake"
@@ -1781,6 +1793,10 @@
           "name": "Plant Point",
           "items": [
             {
+              "dish_id": "4fa7d728eea6",
+              "name": "Ancient Grains and Kale"
+            },
+            {
               "dish_id": "bfe01e588dfe",
               "name": "Basmati Rice"
             },
@@ -1797,12 +1813,8 @@
               "name": "Gobi Aloo (Cauliflower & Potatoes)"
             },
             {
-              "dish_id": "58d7442d17ef",
-              "name": "Pita Bread"
-            },
-            {
-              "dish_id": "59c4920a8673",
-              "name": "Roasted Curried Cauliflower"
+              "dish_id": "8b20b93729ab",
+              "name": "Key Biscayne Vegetables"
             },
             {
               "dish_id": "d666d2cae954",
@@ -1912,10 +1924,6 @@
               "name": "Raw Broccoli Florets"
             },
             {
-              "dish_id": "be8f198beed9",
-              "name": "Red Bliss Potato Salad"
-            },
-            {
               "dish_id": "7cba68057675",
               "name": "Shredded Carrots"
             },
@@ -1934,10 +1942,6 @@
             {
               "dish_id": "d03c517d53fa",
               "name": "Stuffed Olives"
-            },
-            {
-              "dish_id": "6603a1ed93c1",
-              "name": "Tomato Basil & Bowtie Salad"
             }
           ]
         },
@@ -1961,20 +1965,12 @@
               "name": "Fresh Orange"
             },
             {
-              "dish_id": "c6ef87c44954",
-              "name": "Fresh Red Grapes"
-            },
-            {
               "dish_id": "54eb1f19e1c9",
               "name": "Gala Apple"
             },
             {
               "dish_id": "382e1a953795",
               "name": "Plain Greek Yogurt"
-            },
-            {
-              "dish_id": "d39573738a5d",
-              "name": "Sliced Peaches"
             },
             {
               "dish_id": "716b4d172535",
@@ -1988,10 +1984,6 @@
             {
               "dish_id": "557bf4d2ab46",
               "name": "Assorted Cookies"
-            },
-            {
-              "dish_id": "cd776491d0bb",
-              "name": "Funnel Cake"
             },
             {
               "dish_id": "4093f9f48efb",
@@ -2032,10 +2024,6 @@
               "name": "Falafel Bites"
             },
             {
-              "dish_id": "6a920c1380ba",
-              "name": "Gyro Meat"
-            },
-            {
               "dish_id": "dcb499a77c3c",
               "name": "Hummus"
             },
@@ -2046,6 +2034,52 @@
             {
               "dish_id": "f251cfe51837",
               "name": "Tzatziki Sauce"
+            }
+          ]
+        },
+        {
+          "name": "Craft and Crave",
+          "items": [
+            {
+              "dish_id": "7a061ac99345",
+              "name": "Pork Strips for Stir Fry"
+            },
+            {
+              "dish_id": "155f63c86963",
+              "name": "Rice Stick Noodles"
+            },
+            {
+              "dish_id": "0c88d524693b",
+              "name": "Sauteed Zucchini"
+            },
+            {
+              "dish_id": "6f8f095cf0d9",
+              "name": "Vegetable Broth"
+            }
+          ]
+        },
+        {
+          "name": "Craft and Crave Cold",
+          "items": [
+            {
+              "dish_id": "95d6b1f53ecf",
+              "name": "Baby Corn"
+            },
+            {
+              "dish_id": "1c61aa79e300",
+              "name": "Bamboo Shoot Strips"
+            },
+            {
+              "dish_id": "1e3f31596900",
+              "name": "Korean Pickled Cucumbers"
+            },
+            {
+              "dish_id": "1cc766dd946d",
+              "name": "Sliced Jalapeno Pepper"
+            },
+            {
+              "dish_id": "1a256eb8d0bd",
+              "name": "Marinated Boiled Egg"
             }
           ]
         },
@@ -2119,10 +2153,6 @@
               "name": "Alfredo Sauce"
             },
             {
-              "dish_id": "01a86ac5d23a",
-              "name": "Fresh Pasta Bake"
-            },
-            {
               "dish_id": "23e33d5511a9",
               "name": "Garlic Breadsticks"
             },
@@ -2133,6 +2163,10 @@
             {
               "dish_id": "9cd36193f184",
               "name": "Marinara Sauce"
+            },
+            {
+              "dish_id": "173c7e2b5735",
+              "name": "Meat Lover's Pasta Bake"
             },
             {
               "dish_id": "7681c5d822e7",

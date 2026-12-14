@@ -32,17 +32,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          },
-          {
-            "open": 1630,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -178,17 +169,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          },
-          {
-            "open": 1630,
-            "close": 2100
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -390,13 +372,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2359
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": true,
@@ -1516,13 +1493,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1300,
-            "close": 1700
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3280,13 +3252,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1000,
-            "close": 1900
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": false,
@@ -3671,13 +3638,8 @@
         ]
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1200,
-            "close": 2200
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
         "isClosed": true,
@@ -3844,67 +3806,32 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "monday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "sunday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "tuesday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "saturday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 900,
-            "close": 1400
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "thursday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "wednesday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       }
     },
     "meal_times": []
