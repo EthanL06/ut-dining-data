@@ -2090,10 +2090,6 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 0,
-            "close": 400
-          },
-          {
             "open": 1000,
             "close": 1800
           }
@@ -2108,7 +2104,7 @@
           },
           {
             "open": 1000,
-            "close": 2359
+            "close": 1800
           }
         ]
       },
@@ -2117,7 +2113,7 @@
         "timeRanges": [
           {
             "open": 1000,
-            "close": 2359
+            "close": 1800
           }
         ]
       },
@@ -2142,10 +2138,6 @@
       "wednesday": {
         "isClosed": false,
         "timeRanges": [
-          {
-            "open": 0,
-            "close": 400
-          },
           {
             "open": 1000,
             "close": 1800
@@ -2192,8 +2184,13 @@
         "timeRanges": []
       },
       "tuesday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 800,
+            "close": 1400
+          }
+        ]
       },
       "saturday": {
         "isClosed": true,
@@ -2250,11 +2247,7 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 800,
-            "close": 1030
-          },
-          {
-            "open": 1100,
+            "open": 700,
             "close": 1400
           }
         ]
