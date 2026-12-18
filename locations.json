@@ -2127,13 +2127,8 @@
         ]
       },
       "thursday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1000,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "wednesday": {
         "isClosed": false,
