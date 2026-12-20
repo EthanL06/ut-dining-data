@@ -2078,13 +2078,8 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 1000,
-            "close": 1800
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "monday": {
         "isClosed": false,
