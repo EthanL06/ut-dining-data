@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-06",
+  "menus": [
+    {
+      "location": "Jesta' Pizza",
+      "location_id": "640f2995-7a36-44e0-9962-2114596470f8",
+      "meal": "Lunch",
+      "categories": [
+        {
+          "name": "Toppings",
+          "items": [
+            {
+              "dish_id": "182efbf0b4bc",
+              "name": "Beef Crumbles"
+            },
+            {
+              "dish_id": "c7eaab734d62",
+              "name": "Diced Bacon"
+            },
+            {
+              "dish_id": "5839520f4f26",
+              "name": "Diced Chicken"
+            },
+            {
+              "dish_id": "b2ebf2b03755",
+              "name": "Diced Green Pepper"
+            },
+            {
+              "dish_id": "9225d77db39f",
+              "name": "Diced Red Onion"
+            },
+            {
+              "dish_id": "083afce9a69d",
+              "name": "Five Cheese Blend"
+            },
+            {
+              "dish_id": "757078e93cd9",
+              "name": "Fresh Spinach"
+            },
+            {
+              "dish_id": "08aa41dbedca",
+              "name": "Housemade Sriracha Chicken"
+            },
+            {
+              "dish_id": "05db127b0c8b",
+              "name": "Italian Pork Sausage"
+            },
+            {
+              "dish_id": "b930c19da570",
+              "name": "Minced Garlic"
+            },
+            {
+              "dish_id": "e881e96eca4b",
+              "name": "Mushrooms"
+            },
+            {
+              "dish_id": "9a82aeda0acc",
+              "name": "Pepperoni Slices"
+            },
+            {
+              "dish_id": "1d570c817b8b",
+              "name": "Pineapple Tidbits"
+            },
+            {
+              "dish_id": "00b7b71b6f15",
+              "name": "Plant Based Chorizo Crumbles"
+            },
+            {
+              "dish_id": "f9febb41528a",
+              "name": "Plant-based Mozzarella Cheese"
+            },
+            {
+              "dish_id": "d096f63e2286",
+              "name": "Sliced Black Olives"
+            },
+            {
+              "dish_id": "43df2488af05",
+              "name": "Thinly Sliced Ham"
+            }
+          ]
+        },
+        {
+          "name": "Pizza Crusts",
+          "items": [
+            {
+              "dish_id": "16298ec46100",
+              "name": "Pizza Crust 10\""
+            },
+            {
+              "dish_id": "5288efde14e1",
+              "name": "Pizza Crust 16\""
+            }
+          ]
+        },
+        {
+          "name": "Pizza Sauces",
+          "items": [
+            {
+              "dish_id": "e6a73c694f5b",
+              "name": "Alfredo Sauce"
+            },
+            {
+              "dish_id": "5b75ed464220",
+              "name": "BBQ Sauce"
+            },
+            {
+              "dish_id": "8471ce8932f8",
+              "name": "Tomato Sauce"
+            }
+          ]
+        },
+        {
+          "name": "Finishing Sauces",
+          "items": [
+            {
+              "dish_id": "c82e9dab424e",
+              "name": "Red Hot Sauce"
+            },
+            {
+              "dish_id": "5561341f9e9d",
+              "name": "Sweet Chili Garlic Sauce"
+            }
+          ]
+        },
+        {
+          "name": "Sides",
+          "items": [
+            {
+              "dish_id": "1efc63d14b23",
+              "name": "Bacon Mac and Cheese"
+            },
+            {
+              "dish_id": "50354721c45f",
+              "name": "Chicken Five Cheese Alfredo Pasta"
+            },
+            {
+              "dish_id": "8e28e97660a6",
+              "name": "Chicken Mac and Cheese"
+            },
+            {
+              "dish_id": "23503c026ec9",
+              "name": "Garlic Cheese Bread"
+            },
+            {
+              "dish_id": "a8c2ba26bcfc",
+              "name": "Italian Meatball Sub Sandwich"
+            },
+            {
+              "dish_id": "b44bf8c0e304",
+              "name": "Jesta Wings - 10 Pieces"
+            },
+            {
+              "dish_id": "065ef6342909",
+              "name": "Jesta Wings - 6 Pieces"
+            },
+            {
+              "dish_id": "ec46ae576d7a",
+              "name": "Mac and Cheese"
+            },
+            {
+              "dish_id": "c56502354b5e",
+              "name": "Pasta & Spicy Marinara Sauce"
+            },
+            {
+              "dish_id": "88acbaeae76e",
+              "name": "Pasta Meatball Marinara"
+            },
+            {
+              "dish_id": "c36e4605301a",
+              "name": "Vegetable Mac and Cheese"
+            }
+          ]
+        },
+        {
+          "name": "Jesta Specials",
+          "items": [
+            {
+              "dish_id": "6258d99e0733",
+              "name": "Cheese Pizza 16\""
+            },
+            {
+              "dish_id": "2a72bcc3959d",
+              "name": "Cheese Pizza"
+            },
+            {
+              "dish_id": "58d66327d889",
+              "name": "Pepperoni Pizza 16\""
+            },
+            {
+              "dish_id": "2b1c4209bef4",
+              "name": "Pepperoni Pizza"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
