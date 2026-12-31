@@ -2006,8 +2006,8 @@
         "isClosed": false,
         "timeRanges": [
           {
-            "open": 1000,
-            "close": 1800
+            "open": 1100,
+            "close": 1700
           }
         ]
       },
@@ -2121,13 +2121,8 @@
         ]
       },
       "wednesday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 800,
-            "close": 1400
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       }
     },
     "meal_times": []
@@ -2181,13 +2176,8 @@
         ]
       },
       "wednesday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 700,
-            "close": 1400
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       }
     },
     "meal_times": []
