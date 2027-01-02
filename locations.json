@@ -19,8 +19,17 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 900,
+            "close": 1400
+          },
+          {
+            "open": 1630,
+            "close": 2100
+          }
+        ]
       },
       "monday": {
         "isClosed": true,
@@ -146,8 +155,17 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": true,
-        "timeRanges": []
+        "isClosed": false,
+        "timeRanges": [
+          {
+            "open": 900,
+            "close": 1400
+          },
+          {
+            "open": 1630,
+            "close": 2100
+          }
+        ]
       },
       "monday": {
         "isClosed": true,
@@ -2092,13 +2110,8 @@
     ],
     "regular_service_hours": {
       "friday": {
-        "isClosed": false,
-        "timeRanges": [
-          {
-            "open": 800,
-            "close": 1400
-          }
-        ]
+        "isClosed": true,
+        "timeRanges": []
       },
       "monday": {
         "isClosed": true,
